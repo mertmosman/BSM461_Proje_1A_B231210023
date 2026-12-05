@@ -1,0 +1,13 @@
+﻿# dogrula.py + dogrula_spark.py ciktisi - 2026-12-02T22:51:12
+
+  ✅  Kafka  · yaz → oku                             yazılan mesaj geri okundu
+  ✅  S3     · kovalar ve yaz → oku                  kovalar: ham, islenmis, tablolar · yaz/oku çalışıyor
+  ✅  DuckDB · s3:// üzerinden Parquet               DuckDB s3:// üzerinden Parquet yazdı ve okudu (1 satır)
+  ➖  Elasticsearch (yalnızca --profile arama ile)   kapalı — açmak için: docker compose --profile arama up -d
+  ➖  MongoDB (yalnızca --profile servis ile)        kapalı — açmak için: docker compose --profile servis up -d
+
+  🎉 Çekirdek kit çalışıyor.
+✅ Spark → S3 Parquet yazdı ve okudu (1000 satır)
+✅ Delta Lake: 4 sürüm · zaman yolculuğu (sürüm 0) 1000 satır
+✅ Spark → Kafka okudu ('kit-dogrulama' konusunda 3 mesaj)
+🎉 Spark tarafı çalışıyor.

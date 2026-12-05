@@ -1,0 +1,84 @@
+{
+  "gecmis": [
+    {
+      "version": 0,
+      "timestamp": "2026-12-04 12:30:26",
+      "operation": "WRITE",
+      "mode": "Overwrite",
+      "numOutputRows": "2992873",
+      "numFiles": "112",
+      "numOutputBytes": "55993966"
+    },
+    {
+      "version": 1,
+      "timestamp": "2026-12-04 12:31:41",
+      "operation": "WRITE",
+      "mode": "Overwrite",
+      "numOutputRows": "2992890",
+      "numFiles": "112",
+      "numOutputBytes": "49442905"
+    },
+    {
+      "version": 2,
+      "timestamp": "2026-12-04 12:39:34",
+      "operation": "WRITE",
+      "mode": "Overwrite",
+      "numOutputRows": "2992890",
+      "numFiles": "112",
+      "numOutputBytes": "49442905"
+    }
+  ],
+  "satir": {
+    "0": 2992873,
+    "1": 2992890,
+    "2": 2992890
+  },
+  "v1_eksi_v0": 17,
+  "v0_eksi_v1": 0,
+  "kayip_satirlarin_ayni_ms_ikizi_olan": 17,
+  "kayip_ornek": [
+    {
+      "olay_zamani": "2026-11-20T14:45:07.813Z",
+      "sensor_id": "sensor-005",
+      "bolge": "Doğu Anadolu",
+      "sicaklik": 16.48,
+      "nem": 59.7,
+      "titresim": 0.21
+    },
+    {
+      "olay_zamani": "2026-11-28T01:31:54.741Z",
+      "sensor_id": "sensor-042",
+      "bolge": "Marmara",
+      "sicaklik": 14.77,
+      "nem": 50.1,
+      "titresim": 0.101
+    },
+    {
+      "olay_zamani": "2026-11-21T08:43:33.282Z",
+      "sensor_id": "sensor-045",
+      "bolge": "İç Anadolu",
+      "sicaklik": 19.96,
+      "nem": 56.4,
+      "titresim": 0.177
+    },
+    {
+      "olay_zamani": "2026-11-21T22:33:49.403Z",
+      "sensor_id": "sensor-057",
+      "bolge": "Ege",
+      "sicaklik": 22.61,
+      "nem": 49.2,
+      "titresim": 0.124
+    },
+    {
+      "olay_zamani": "2026-11-28T00:26:17.779Z",
+      "sensor_id": "sensor-067",
+      "bolge": "Karadeniz",
+      "sicaklik": 11.59,
+      "nem": 59.2,
+      "titresim": 0.2
+    }
+  ],
+  "v2_eksi_v1": 0,
+  "v1_eksi_v2": 0,
+  "timestampAsOf_v0_satir": 2992873
+}

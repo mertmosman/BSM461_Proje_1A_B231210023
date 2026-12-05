@@ -1,0 +1,14 @@
+17:22:47 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+17:22:47 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+17:22:47 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+AKIS BASLADI 17:22:47 konu=sensorler-kirilma etiket=kirilma
+17:22:49 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2055 milliseconds
+17:22:50 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2782 milliseconds
+17:22:54 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 4241 milliseconds
+17:22:58 {'uyari': (41408, 0), 'susan': (42203, 0), 'sayim_30': (0, 0)} A2 olay: 1
+17:23:00 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 12893 milliseconds
+17:23:08 {'uyari': (41408, 0), 'susan': (42203, 0), 'sayim_30': (42203, 0)} A2 olay: 1
+17:23:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 10031 milliseconds
+17:23:18 {'uyari': (41408, 0), 'susan': (42203, 0), 'sayim_30': (42203, 0)} A2 olay: 1
+17:23:28 {'uyari': (41408, 0), 'susan': (42203, 0), 'sayim_30': (42203, 0)} A2 olay: 1
+AKIS BITTI 17:23:38

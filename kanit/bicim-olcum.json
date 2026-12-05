@@ -1,0 +1,71 @@
+{
+  "sablon": "iot",
+  "tekrar": 3,
+  "json": {
+    "bayt": 430765599,
+    "dosya": 14,
+    "ort_dosya_bayt": 30768971
+  },
+  "kirli": {
+    "satir": 3000000,
+    "farkli_satir": 2994088,
+    "tekrar_fazlasi": 5912,
+    "kirli_satir": 6006,
+    "eksik": {
+      "sensor_id": 571,
+      "bolge": 633,
+      "sicaklik": 565,
+      "nem": 554,
+      "titresim": 568
+    },
+    "bos": {
+      "sensor_id": 630,
+      "bolge": 608,
+      "sicaklik": 634,
+      "nem": 611,
+      "titresim": 632
+    }
+  },
+  "parquet": {
+    "snappy": {
+      "bayt": 42132076,
+      "dosya": 14,
+      "yazma_s": 9.13,
+      "json_bolu_parquet": 10.22
+    },
+    "zstd": {
+      "bayt": 36586224,
+      "dosya": 14,
+      "yazma_s": 4.15,
+      "json_bolu_parquet": 11.77
+    },
+    "gzip": {
+      "bayt": 36473723,
+      "dosya": 14,
+      "yazma_s": 5.02,
+      "json_bolu_parquet": 11.81
+    }
+  },
+  "sorgu": {
+    "json": [
+      1.0713796615600586,
+      1.4594471454620361,
+      1.0969641208648682
+    ],
+    "snappy": [
+      0.34093332290649414,
+      0.3597855567932129,
+      0.31772899627685547
+    ],
+    "zstd": [
+      0.3180229663848877,
+      0.33295369148254395,
+      0.31232619285583496
+    ],
+    "gzip": [
+      0.49416685104370117,
+      0.28826260566711426,
+      0.30428433418273926
+    ]
+  }
+}

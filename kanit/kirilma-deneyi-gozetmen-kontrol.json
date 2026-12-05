@@ -1,0 +1,100 @@
+{
+  "konu": "sensorler-kirilma2",
+  "etiket": "kirilma2",
+  "ham_mesaj": 59102,
+  "tekil_olay": 58984,
+  "tekrar_mesaj": 118,
+  "bolum_mesaj": {
+    "0": 9985,
+    "1": 9745,
+    "2": 11786,
+    "3": 10395,
+    "4": 7474,
+    "5": 9717
+  },
+  "bolum_en_dolu_div_ort": 1.197,
+  "gec_1s_ustu": 2914,
+  "gec_oran": 0.0494,
+  "gec_s_yuzdelik_gec_olanlar": {
+    "p50": 913.928,
+    "p95": 1695.517,
+    "p99": 1776.646,
+    "p100": 1799.523
+  },
+  "gec_120s_ustu": 2764,
+  "gec_1800s_ustu": 0,
+  "sayim_30dk": {
+    "sayilan": 58984,
+    "sayima_girmeyen": 0,
+    "sayima_girmeyen_oran": 0.0,
+    "ham_mesaja_gore_fark": 118,
+    "fazla_sayilan_grup": 0,
+    "eksik_sayilan_grup": 0,
+    "grup": 3303
+  },
+  "A1": {
+    "uyari_mesaj": 166,
+    "tekil_uyari": 166,
+    "kaynakta_tekil_anomali": 166,
+    "uyarisi_olmayan_anomali": 0,
+    "gecikme_s": {
+      "p50": 1.694,
+      "p95": 97.409,
+      "p99": 111.214,
+      "p100": 112.447
+    },
+    "gecikme_5s_ustu": 63,
+    "ilk_30s_sonrasi_gecikme_s": {
+      "p50": 1.736,
+      "p95": 98.172,
+      "p99": 111.214,
+      "p100": 112.447
+    },
+    "dakika_bazinda": {
+      "0": {
+        "n": 35,
+        "p50": 1.64,
+        "max": 10.27,
+        "5s_ustu": 4
+      },
+      "1": {
+        "n": 25,
+        "p50": 91.21,
+        "max": 112.45,
+        "5s_ustu": 13
+      },
+      "2": {
+        "n": 35,
+        "p50": 61.34,
+        "max": 83.21,
+        "5s_ustu": 35
+      },
+      "3": {
+        "n": 33,
+        "p50": 1.34,
+        "max": 26.28,
+        "5s_ustu": 11
+      },
+      "4": {
+        "n": 38,
+        "p50": 0.79,
+        "max": 1.83,
+        "5s_ustu": 0
+      }
+    }
+  },
+  "A2": {
+    "esik_s": 15,
+    "gercek_sessizlik": 1,
+    "gercek_sessizlik_60s_ustu": 0,
+    "tespit": 1,
+    "dogru_tespit": 1,
+    "yanlis_alarm": 0,
+    "kacan": 0,
+    "kacan_ornek": [],
+    "tespit_gecikmesi_s_son_olcumden": {
+      "p50": 17.78,
+      "max": 17.78
+    }
+  }
+}

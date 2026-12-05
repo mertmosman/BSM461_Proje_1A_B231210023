@@ -1,0 +1,5 @@
+üretici başladı 13:23:30 UTC
+SIGINT gonderildi 13:25:31 UTC
+yeniden başlatıldı 13:26:16 UTC
+ikinci çalıştırma bitti 13:29:42 UTC
+✓ toplam 59.024 olay

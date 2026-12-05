@@ -1,0 +1,30 @@
+{
+ "uygulama": "local-1796479724443",
+ "not": "spark-ui-gorev-dagilim-{27,29}.png ekran görüntülerinin alındığı çalıştırma (2026-12-05, toplu_is.py --bekle). Tablo 7.4 ayrı bir çalıştırmadan (spark-ui-gorev-dagilim.json).",
+ "asamalar": {
+  "27": {
+   "gorev": 14,
+   "sure_ms_min_p25_medyan_p75_max": [
+    869,
+    3256,
+    3314,
+    3347,
+    3357
+   ],
+   "spill_bellek_bayt": 489988872,
+   "spill_disk_bayt": 98354509
+  },
+  "29": {
+   "gorev": 8,
+   "sure_ms_min_p25_medyan_p75_max": [
+    3870,
+    5015,
+    5791,
+    5948,
+    7570
+   ],
+   "spill_bellek_bayt": 889186432,
+   "spill_disk_bayt": 214592509
+  }
+ }
+}

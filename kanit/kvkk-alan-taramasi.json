@@ -1,0 +1,48 @@
+{
+ "ham_satir": 3000000,
+ "anahtar_kumeleri": [
+  {
+   "alanlar": "bolge,nem,olay_zamani,sensor_id,sicaklik,titresim",
+   "satir": 2997109
+  },
+  {
+   "alanlar": "nem,olay_zamani,sensor_id,sicaklik,titresim",
+   "satir": 633
+  },
+  {
+   "alanlar": "bolge,nem,olay_zamani,sicaklik,titresim",
+   "satir": 571
+  },
+  {
+   "alanlar": "bolge,nem,olay_zamani,sensor_id,sicaklik",
+   "satir": 568
+  },
+  {
+   "alanlar": "bolge,nem,olay_zamani,sensor_id,titresim",
+   "satir": 565
+  },
+  {
+   "alanlar": "bolge,olay_zamani,sensor_id,sicaklik,titresim",
+   "satir": 554
+  }
+ ],
+ "sure_s": 1.3,
+ "sensorler_csv_sutunlar": [
+  "sensor_id",
+  "bolge",
+  "model",
+  "kurulum_yili"
+ ],
+ "sensorler_csv_satir": 200,
+ "ip_eposta_deseni_iceren_satir": 0,
+ "bolge_degerleri": [
+  "Akdeniz",
+  "Doğu Anadolu",
+  "Ege",
+  "Güneydoğu",
+  "Karadeniz",
+  "Marmara",
+  "İç Anadolu",
+  null
+ ]
+}

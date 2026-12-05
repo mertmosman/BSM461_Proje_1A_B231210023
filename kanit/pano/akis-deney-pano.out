@@ -1,0 +1,83 @@
+Created topic sensorler-pano.
+Created topic uyarilar-pano.
+✓ toplam 59.025 olay
+{
+ "konu": "sensorler-pano",
+ "etiket": "pano",
+ "ham_mesaj": 59157,
+ "tekil_olay": 59025,
+ "tekrar_mesaj": 132,
+ "bolum_mesaj": {
+  "0": 10051,
+  "1": 9695,
+  "2": 12090,
+  "3": 10459,
+  "4": 7385,
+  "5": 9477
+ },
+ "bolum_en_dolu_div_ort": 1.226,
+ "gec_1s_ustu": 2974,
+ "gec_oran": 0.05039,
+ "gec_s_yuzdelik_gec_olanlar": {
+  "p50": 931.505,
+  "p95": 1713.668,
+  "p99": 1785.442,
+  "p100": 1799.928
+ },
+ "gec_120s_ustu": 2820,
+ "gec_1800s_ustu": 0,
+ "sayim_30dk": {
+  "sayilan": 59025,
+  "sayima_girmeyen": 0,
+  "sayima_girmeyen_oran": 0.0,
+  "ham_mesaja_gore_fark": 132,
+  "fazla_sayilan_grup": 0,
+  "eksik_sayilan_grup": 0,
+  "grup": 3341
+ },
+ "sayim_2dk": {
+  "sayilan": 56465,
+  "sayima_girmeyen": 2560,
+  "sayima_girmeyen_oran": 0.04337,
+  "ham_mesaja_gore_fark": 2692,
+  "fazla_sayilan_grup": 0,
+  "eksik_sayilan_grup": 2081,
+  "grup": 3341
+ },
+ "A1": {
+  "uyari_mesaj": 161,
+  "tekil_uyari": 161,
+  "kaynakta_tekil_anomali": 161,
+  "uyarisi_olmayan_anomali": 0,
+  "gecikme_s": {
+   "p50": 1.029,
+   "p95": 3.887,
+   "p99": 10.294,
+   "p100": 11.298
+  },
+  "gecikme_5s_ustu": 7,
+  "ilk_30s_sonrasi_gecikme_s": {
+   "p50": 1.028,
+   "p95": 3.559,
+   "p99": 3.887,
+   "p100": 4.009
+  },
+  "dakika_bazinda": {
+   "0": {
+    "n": 44,
+    "p50": 1.28,
+    "max": 11.3,
+    "5s_ustu": 7
+   },
+   "1": {
+    "n": 27,
+    "p50": 1.03,
+    "max": 3.56,
+    "5s_ustu": 0
+   },
+   "2": {
+    "n": 25,
+    "p50": 1.15,
+    "max": 3.81,
+    "5s_ustu": 0
+   },

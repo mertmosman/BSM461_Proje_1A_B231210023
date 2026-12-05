@@ -1,0 +1,35 @@
+# Ham veri depoya konmaz (yönerge Bölüm 7): üretici --grup kodu ile aynı veriyi yeniden üretir
+veri/
+*.jsonl
+# kanıt dosyaları (ornek-olaylar.jsonl, pano/izlem.jsonl) depoya girer
+!kanit/**/*.jsonl
+*.parquet
+spark-warehouse/
+checkpoint/
+_checkpoint*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Rapor çıktıları (PDF SABIS'e yüklenir, repoya değil)
+rapor/*.pdf
+
+# Ders yönergesi (repoda gerekmez)
+Proje-Odevi.pdf
+Proje-Odevi.md
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+rapor/pdf/
+
+# Çalışma notları (teslime girmez)
+rapor/DENETIM-*.md
+rapor/TESLIM-*.md
+rapor/SUNUM-NOTLARI.md
+rapor/yedek/

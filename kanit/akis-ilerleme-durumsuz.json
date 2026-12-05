@@ -1,0 +1,34 @@
+{
+ "etiket": "durumsuz",
+ "konu": "sensorler-durumsuz",
+ "esik_s": 15,
+ "yazildi": "2026-12-04T13:43:20",
+ "sorgular": {
+  "uyari": {
+   "yigin": 285,
+   "girdi_satir": 59266,
+   "watermark_ile_dusen": 0,
+   "son_watermark": null,
+   "yigin_suresi_ms_ort": 618,
+   "en_yuksek_islenen_satir_s": 3456.1403508771928,
+   "durum_satiri_son": []
+  },
+  "susan": {
+   "yigin": 148,
+   "girdi_satir": 59266,
+   "watermark_ile_dusen": 0,
+   "son_watermark": null,
+   "yigin_suresi_ms_ort": 1151,
+   "en_yuksek_islenen_satir_s": 6284.810126582279,
+   "durum_satiri_son": []
+  }
+ },
+ "A2_olaylar": [
+  {
+   "sensor_id": "sensor-076",
+   "durum": "sustu",
+   "son_olcum": 1796391599.02,
+   "tespit": 1796391616.6429796
+  }
+ ]
+}

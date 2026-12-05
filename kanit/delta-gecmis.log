@@ -1,0 +1,13 @@
+﻿|version|          timestamp|operation|                          operationParameters|                                            operationMetrics|
+|      2|2026-12-04 12:39:34|    WRITE|{mode -> Overwrite, partitionBy -> ["tarih"]}|{numFiles -> 112, numOutputRows -> 2992890, numOutputByte...|
+|      1|2026-12-04 12:31:41|    WRITE|{mode -> Overwrite, partitionBy -> ["tarih"]}|{numFiles -> 112, numOutputRows -> 2992890, numOutputByte...|
+|      0|2026-12-04 12:30:26|    WRITE|{mode -> Overwrite, partitionBy -> ["tarih"]}|{numFiles -> 112, numOutputRows -> 2992873, numOutputByte...|
+sürüm → satır: {0: 2992873, 1: 2992890, 2: 2992890}
+v1'de olup v0'da olmayan: 17 | ters yön: 0 | aynı ms'de ikizi olan: 17
+   {'olay_zamani': '2026-11-20T14:45:07.813Z', 'sensor_id': 'sensor-005', 'bolge': 'Doğu Anadolu', 'sicaklik': 16.48, 'nem': 59.7, 'titresim': 0.21}
+   {'olay_zamani': '2026-11-28T01:31:54.741Z', 'sensor_id': 'sensor-042', 'bolge': 'Marmara', 'sicaklik': 14.77, 'nem': 50.1, 'titresim': 0.101}
+   {'olay_zamani': '2026-11-21T08:43:33.282Z', 'sensor_id': 'sensor-045', 'bolge': 'İç Anadolu', 'sicaklik': 19.96, 'nem': 56.4, 'titresim': 0.177}
+   {'olay_zamani': '2026-11-21T22:33:49.403Z', 'sensor_id': 'sensor-057', 'bolge': 'Ege', 'sicaklik': 22.61, 'nem': 49.2, 'titresim': 0.124}
+   {'olay_zamani': '2026-11-28T00:26:17.779Z', 'sensor_id': 'sensor-067', 'bolge': 'Karadeniz', 'sicaklik': 11.59, 'nem': 59.2, 'titresim': 0.2}
+v1 ↔ v2 fark: 0 0
+timestampAsOf 2026-12-04 12:30:26 → 2992873

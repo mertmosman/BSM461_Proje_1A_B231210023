@@ -1,0 +1,2 @@
+﻿{'konu': 'uyarilar-kart', 'okuma1_mesaj': 1606, 'okuma1_sonra_belge': 1606, 'okuma2_mesaj': 1606, 'okuma2_sonra_belge': 1606}
+{"konu": "uyarilar-kart", "okuma1_mesaj": 1606, "okuma1_sonra_belge": 1606, "okuma2_mesaj": 1606, "okuma2_sonra_belge": 1606, "explain": {"plan": "FETCH", "alt": "IXSCAN", "taranan_belge": 1600, "donen": 1600}, "P5_turlar": [{"p50": 0.774, "p99": 7.354, "max": 19.498}, {"p50": 0.481, "p99": 5.908, "max": 9.054}, {"p50": 0.463, "p99": 4.671, "max": 8.769}], "P5_p99_ort_ms": 5.978}

@@ -1,0 +1,84 @@
+{
+ "etiket": "gec03",
+ "konu": "sensorler-gec03",
+ "esik_s": 15,
+ "yazildi": "2026-12-04T13:22:46",
+ "sorgular": {
+  "uyari": {
+   "yigin": 130,
+   "girdi_satir": 59129,
+   "watermark_ile_dusen": 0,
+   "son_watermark": "2026-12-04T12:51:45.838Z",
+   "yigin_suresi_ms_ort": 2294,
+   "en_yuksek_islenen_satir_s": 954.6925566343042,
+   "durum_satiri_son": [
+    1467
+   ]
+  },
+  "susan": {
+   "yigin": 150,
+   "girdi_satir": 59129,
+   "watermark_ile_dusen": 0,
+   "son_watermark": null,
+   "yigin_suresi_ms_ort": 899,
+   "en_yuksek_islenen_satir_s": 2541.4012738853503,
+   "durum_satiri_son": []
+  },
+  "sayim_30": {
+   "yigin": 33,
+   "girdi_satir": 59129,
+   "watermark_ile_dusen": 0,
+   "son_watermark": "2026-12-04T12:51:45.838Z",
+   "yigin_suresi_ms_ort": 6635,
+   "en_yuksek_islenen_satir_s": 437.55555555555554,
+   "durum_satiri_son": [
+    5914,
+    59016
+   ]
+  },
+  "sayim_2": {
+   "yigin": 33,
+   "girdi_satir": 59129,
+   "watermark_ile_dusen": 15354,
+   "son_watermark": "2026-12-04T13:19:45.838Z",
+   "yigin_suresi_ms_ort": 6108,
+   "en_yuksek_islenen_satir_s": 538.4615384615385,
+   "durum_satiri_son": [
+    600,
+    33505
+   ]
+  }
+ },
+ "A2_olaylar": [
+  {
+   "sensor_id": "sensor-057",
+   "durum": "sustu",
+   "son_olcum": 1796389658.358,
+   "tespit": 1796390217.0669472
+  },
+  {
+   "sensor_id": "sensor-057",
+   "durum": "geri dondu (743 s sessiz)",
+   "son_olcum": 1796390401.451,
+   "tespit": 1796390402.5955327
+  },
+  {
+   "sensor_id": "sensor-152",
+   "durum": "sustu",
+   "son_olcum": 1796390399.446,
+   "tespit": 1796390416.5536673
+  },
+  {
+   "sensor_id": "sensor-119",
+   "durum": "sustu",
+   "son_olcum": 1796390432.573,
+   "tespit": 1796390448.5894349
+  },
+  {
+   "sensor_id": "sensor-119",
+   "durum": "geri dondu (18 s sessiz)",
+   "son_olcum": 1796390450.632,
+   "tespit": 1796390452.675611
+  }
+ ]
+}

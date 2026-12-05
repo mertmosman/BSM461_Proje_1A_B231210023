@@ -1,0 +1,110 @@
+{
+  "7": {
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 14,
+    "girdi_bayt": 430765599,
+    "cikti_bayt": 0,
+    "shuffle_okuma": 0,
+    "shuffle_yazma": 112109004,
+    "sure_ms_min_p25_p50_p75_max": [
+      551.0,
+      1507.0,
+      1553.0,
+      1605.0,
+      1643.0
+    ],
+    "shuffle_okuma_kayit": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "shuffle_yazma_kayit": [
+      213736.0,
+      213759.0,
+      213773.0,
+      213800.0,
+      213828.0
+    ],
+    "gc_ms": [
+      19.0,
+      99.0,
+      106.0,
+      106.0,
+      106.0
+    ]
+  },
+  "27": {
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 14,
+    "girdi_bayt": 430765599,
+    "cikti_bayt": 0,
+    "shuffle_okuma": 0,
+    "shuffle_yazma": 120556555,
+    "sure_ms_min_p25_p50_p75_max": [
+      790.0,
+      2751.0,
+      2767.0,
+      2812.0,
+      2827.0
+    ],
+    "shuffle_okuma_kayit": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "shuffle_yazma_kayit": [
+      213736.0,
+      213759.0,
+      213773.0,
+      213800.0,
+      213828.0
+    ],
+    "gc_ms": [
+      16.0,
+      193.0,
+      193.0,
+      193.0,
+      193.0
+    ]
+  },
+  "29": {
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 8,
+    "girdi_bayt": 0,
+    "cikti_bayt": 49442905,
+    "shuffle_okuma": 120556555,
+    "shuffle_yazma": 0,
+    "sure_ms_min_p25_p50_p75_max": [
+      3686.0,
+      4672.0,
+      5146.0,
+      6048.0,
+      6137.0
+    ],
+    "shuffle_okuma_kayit": [
+      373871.0,
+      373888.0,
+      374075.0,
+      374323.0,
+      374784.0
+    ],
+    "shuffle_yazma_kayit": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gc_ms": [
+      151.0,
+      171.0,
+      177.0,
+      185.0,
+      185.0
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "etiket": "hafif",
+ "konu": "sensorler-hafif",
+ "esik_s": 15,
+ "yazildi": "2026-12-04T13:36:42",
+ "sorgular": {
+  "uyari": {
+   "yigin": 140,
+   "girdi_satir": 59187,
+   "watermark_ile_dusen": 0,
+   "son_watermark": "2026-12-04T13:05:44.386Z",
+   "yigin_suresi_ms_ort": 2134,
+   "en_yuksek_islenen_satir_s": 1116.9125993189557,
+   "durum_satiri_son": [
+    1646
+   ]
+  },
+  "susan": {
+   "yigin": 153,
+   "girdi_satir": 59187,
+   "watermark_ile_dusen": 0,
+   "son_watermark": null,
+   "yigin_suresi_ms_ort": 554,
+   "en_yuksek_islenen_satir_s": 2588.2352941176473,
+   "durum_satiri_son": []
+  }
+ },
+ "A2_olaylar": []
+}

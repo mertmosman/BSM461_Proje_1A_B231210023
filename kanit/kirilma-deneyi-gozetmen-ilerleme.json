@@ -1,0 +1,46 @@
+{
+ "etiket": "kirilma2",
+ "konu": "sensorler-kirilma2",
+ "esik_s": 15,
+ "yazildi": "2026-12-04T17:57:06",
+ "sorgular": {
+  "uyari": {
+   "yigin": 98,
+   "girdi_satir": 41337,
+   "watermark_ile_dusen": 0,
+   "son_watermark": null,
+   "yigin_suresi_ms_ort": 764,
+   "en_yuksek_islenen_satir_s": 16152.639087018546,
+   "durum_satiri_son": []
+  },
+  "susan": {
+   "yigin": 56,
+   "girdi_satir": 41728,
+   "watermark_ile_dusen": 0,
+   "son_watermark": null,
+   "yigin_suresi_ms_ort": 1169,
+   "en_yuksek_islenen_satir_s": 12859.738784781375,
+   "durum_satiri_son": []
+  },
+  "sayim_30": {
+   "yigin": 15,
+   "girdi_satir": 42912,
+   "watermark_ile_dusen": 0,
+   "son_watermark": "2026-12-04T17:25:37.928Z",
+   "yigin_suresi_ms_ort": 6116,
+   "en_yuksek_islenen_satir_s": 3754.308372731432,
+   "durum_satiri_son": [
+    3153,
+    58984
+   ]
+  }
+ },
+ "A2_olaylar": [
+  {
+   "sensor_id": "sensor-133",
+   "durum": "sustu",
+   "son_olcum": 1796406899.796,
+   "tespit": 1796406917.57961
+  }
+ ]
+}

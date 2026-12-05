@@ -1,0 +1,14 @@
+﻿temizleme: {"ham": 3000000, "karantina_sensor_id_yok": 1201, "tekrar_atilan": 5926, "bolge_duzeltilen": 1239, "olcum_degeri_eksik_tutulan": 3560, "temiz": 2992873, "sure_s": 31.9}
+explain → kanit/explain-t2-otomatik.txt
+T2 süresi [otomatik]: 1.47 s → ort 1.47 s
+Traceback (most recent call last):
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/pandas/utils.py", line 27, in require_minimum_pandas_version
+ModuleNotFoundError: No module named 'pandas'
+The above exception was the direct cause of the following exception:
+Traceback (most recent call last):
+  File "/kit/is/toplu_is.py", line 154, in <module>
+    t1.toPandas().to_csv(f"{SONUC}/t1_bolge_saat.csv", index=False)
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/pandas/conversion.py", line 86, in toPandas
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/pandas/utils.py", line 34, in require_minimum_pandas_version
+ImportError: Pandas >= 1.0.5 must be installed; however, it was not found.
+toplam sure: 49 s

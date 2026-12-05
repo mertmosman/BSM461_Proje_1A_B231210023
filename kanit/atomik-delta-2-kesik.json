@@ -1,0 +1,25 @@
+{
+  "hedef": "delta",
+  "yol": "s3a://tablolar/iot_atomik_delta",
+  "zaman": "2026-12-04T12:54:38",
+  "klasordeki_dosya": 15,
+  "klasordeki_parquet": 14,
+  "_temporary_dosya": 0,
+  "_SUCCESS_var": false,
+  "okuma": "başarılı",
+  "satir": 3000000,
+  "yazim_damgalari": {
+    "12:52:49": 3000000
+  },
+  "gecmis": [
+    {
+      "version": 0,
+      "timestamp": "2026-12-04 12:53:01",
+      "operation": "WRITE",
+      "numOutputRows": "3000000",
+      "numFiles": "14"
+    }
+  ],
+  "gunlukte_kayitli_dosya": 14,
+  "gunlukte_olmayan_parquet": 0
+}

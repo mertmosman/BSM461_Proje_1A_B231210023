@@ -1,0 +1,31 @@
+{
+  "konu": "uyarilar-yeniden",
+  "okuma1_mesaj": 1573,
+  "okuma1_sonra_belge": 1569,
+  "okuma2_mesaj": 1573,
+  "okuma2_sonra_belge": 1569,
+  "explain": {
+    "plan": "FETCH",
+    "alt": "IXSCAN",
+    "taranan_belge": 1535,
+    "donen": 1535
+  },
+  "P5_turlar": [
+    {
+      "p50": 0.434,
+      "p99": 3.66,
+      "max": 7.055
+    },
+    {
+      "p50": 0.445,
+      "p99": 3.855,
+      "max": 7.526
+    },
+    {
+      "p50": 0.451,
+      "p99": 4.258,
+      "max": 7.118
+    }
+  ],
+  "P5_p99_ort_ms": 3.924
+}

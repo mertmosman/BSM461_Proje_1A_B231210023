@@ -1,0 +1,88 @@
+{
+  "konu": "sensorler-hafif",
+  "etiket": "hafif",
+  "ham_mesaj": 59187,
+  "tekil_olay": 59069,
+  "tekrar_mesaj": 118,
+  "bolum_mesaj": {
+    "0": 10083,
+    "1": 9641,
+    "2": 11694,
+    "3": 10542,
+    "4": 7402,
+    "5": 9825
+  },
+  "bolum_en_dolu_div_ort": 1.185,
+  "gec_1s_ustu": 3035,
+  "gec_oran": 0.05138,
+  "gec_s_yuzdelik_gec_olanlar": {
+    "p50": 939.148,
+    "p95": 1715.851,
+    "p99": 1783.548,
+    "p100": 1799.524
+  },
+  "gec_120s_ustu": 2890,
+  "gec_1800s_ustu": 0,
+  "A1": {
+    "uyari_mesaj": 1646,
+    "tekil_uyari": 1646,
+    "kaynakta_tekil_anomali": 1646,
+    "uyarisi_olmayan_anomali": 0,
+    "gecikme_s": {
+      "p50": 1.732,
+      "p95": 4.756,
+      "p99": 7.512,
+      "p100": 10.667
+    },
+    "gecikme_5s_ustu": 65,
+    "ilk_30s_sonrasi_gecikme_s": {
+      "p50": 1.683,
+      "p95": 4.053,
+      "p99": 5.826,
+      "p100": 6.838
+    },
+    "dakika_bazinda": {
+      "0": {
+        "n": 327,
+        "p50": 1.9,
+        "max": 10.67,
+        "5s_ustu": 47
+      },
+      "1": {
+        "n": 317,
+        "p50": 1.76,
+        "max": 5.78,
+        "5s_ustu": 13
+      },
+      "2": {
+        "n": 335,
+        "p50": 1.74,
+        "max": 3.75,
+        "5s_ustu": 0
+      },
+      "3": {
+        "n": 319,
+        "p50": 1.62,
+        "max": 4.77,
+        "5s_ustu": 0
+      },
+      "4": {
+        "n": 348,
+        "p50": 1.61,
+        "max": 5.83,
+        "5s_ustu": 5
+      }
+    }
+  },
+  "A2": {
+    "esik_s": 15,
+    "gercek_sessizlik": 0,
+    "gercek_sessizlik_60s_ustu": 0,
+    "tespit": 0,
+    "dogru_tespit": 0,
+    "yanlis_alarm": 0,
+    "kacan": 0,
+    "kacan_ornek": [],
+    "tespit_gecikmesi_s_son_olcumden": null
+  }
+}

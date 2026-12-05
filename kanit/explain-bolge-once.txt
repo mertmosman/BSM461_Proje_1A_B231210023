@@ -1,0 +1,42 @@
+== Physical Plan ==
+AdaptiveSparkPlan (6)
++- ObjectHashAggregate (5)
+   +- ObjectHashAggregate (4)
+      +- Exchange (3)
+         +- Project (2)
+            +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [4]: [bolge#50, sicaklik#51, tr_saat#57, tarih#54]
+Batched: true
+Location: PreparedDeltaFileIndex [s3a://tablolar/iot_olcum]
+ReadSchema: struct<bolge:string,sicaklik:double,tr_saat:int>
+
+(2) Project
+Output [3]: [bolge#50, tr_saat#57, sicaklik#51]
+Input [4]: [bolge#50, sicaklik#51, tr_saat#57, tarih#54]
+
+(3) Exchange
+Input [3]: [bolge#50, tr_saat#57, sicaklik#51]
+Arguments: hashpartitioning(bolge#50, 8), REPARTITION_BY_NUM, [plan_id=161]
+
+(4) ObjectHashAggregate
+Input [3]: [bolge#50, tr_saat#57, sicaklik#51]
+Keys [2]: [bolge#50, tr_saat#57]
+Functions [2]: [partial_percentile(sicaklik#51, 0.5, 1, 0, 0, false), partial_count(1)]
+Aggregate Attributes [2]: [buf#957, count#958L]
+Results [4]: [bolge#50, tr_saat#57, buf#959, count#960L]
+
+(5) ObjectHashAggregate
+Input [4]: [bolge#50, tr_saat#57, buf#959, count#960L]
+Keys [2]: [bolge#50, tr_saat#57]
+Functions [2]: [percentile(sicaklik#51, 0.5, 1, 0, 0, false), count(1)]
+Aggregate Attributes [2]: [percentile(sicaklik#51, 0.5, 1, 0, 0, false)#80, count(1)#78L]
+Results [4]: [bolge#50, tr_saat#57, percentile(sicaklik#51, 0.5, 1, 0, 0, false)#80 AS medyan#77, count(1)#78L AS n#79L]
+
+(6) AdaptiveSparkPlan
+Output [4]: [bolge#50, tr_saat#57, medyan#77, n#79L]
+Arguments: isFinalPlan=false
+
+

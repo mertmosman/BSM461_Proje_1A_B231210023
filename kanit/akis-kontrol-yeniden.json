@@ -1,0 +1,115 @@
+{
+  "konu": "sensorler-yeniden",
+  "etiket": "yeniden",
+  "ham_mesaj": 59129,
+  "tekil_olay": 59024,
+  "tekrar_mesaj": 105,
+  "bolum_mesaj": {
+    "0": 10094,
+    "1": 9749,
+    "2": 11959,
+    "3": 10463,
+    "4": 7198,
+    "5": 9666
+  },
+  "bolum_en_dolu_div_ort": 1.214,
+  "gec_1s_ustu": 2973,
+  "gec_oran": 0.05037,
+  "gec_s_yuzdelik_gec_olanlar": {
+    "p50": 937.575,
+    "p95": 1707.327,
+    "p99": 1784.601,
+    "p100": 1799.524
+  },
+  "gec_120s_ustu": 2830,
+  "gec_1800s_ustu": 0,
+  "sayim_30dk": {
+    "sayilan": 59024,
+    "sayima_girmeyen": 0,
+    "sayima_girmeyen_oran": 0.0,
+    "ham_mesaja_gore_fark": 105,
+    "fazla_sayilan_grup": 0,
+    "eksik_sayilan_grup": 0,
+    "grup": 3351
+  },
+  "sayim_2dk": {
+    "sayilan": 56525,
+    "sayima_girmeyen": 2499,
+    "sayima_girmeyen_oran": 0.04234,
+    "ham_mesaja_gore_fark": 2604,
+    "fazla_sayilan_grup": 0,
+    "eksik_sayilan_grup": 2012,
+    "grup": 3351
+  },
+  "A1": {
+    "uyari_mesaj": 1573,
+    "tekil_uyari": 1569,
+    "kaynakta_tekil_anomali": 1569,
+    "uyarisi_olmayan_anomali": 0,
+    "gecikme_s": {
+      "p50": 2.067,
+      "p95": 45.352,
+      "p99": 60.541,
+      "p100": 63.553
+    },
+    "gecikme_5s_ustu": 385,
+    "ilk_30s_sonrasi_gecikme_s": {
+      "p50": 2.052,
+      "p95": 47.501,
+      "p99": 61.356,
+      "p100": 63.553
+    },
+    "dakika_bazinda": {
+      "0": {
+        "n": 354,
+        "p50": 2.07,
+        "max": 13.05,
+        "5s_ustu": 64
+      },
+      "1": {
+        "n": 314,
+        "p50": 1.87,
+        "max": 63.55,
+        "5s_ustu": 28
+      },
+      "2": {
+        "n": 299,
+        "p50": 27.44,
+        "max": 59.54,
+        "5s_ustu": 274
+      },
+      "3": {
+        "n": 276,
+        "p50": 2.04,
+        "max": 8.07,
+        "5s_ustu": 11
+      },
+      "4": {
+        "n": 329,
+        "p50": 1.8,
+        "max": 6.06,
+        "5s_ustu": 8
+      },
+      "5": {
+        "n": 1,
+        "p50": 1.32,
+        "max": 1.32,
+        "5s_ustu": 0
+      }
+    }
+  },
+  "A2": {
+    "esik_s": 15,
+    "gercek_sessizlik": 1,
+    "gercek_sessizlik_60s_ustu": 1,
+    "tespit": 3,
+    "dogru_tespit": 1,
+    "yanlis_alarm": 2,
+    "kacan": 0,
+    "kacan_ornek": [],
+    "tespit_gecikmesi_s_son_olcumden": {
+      "p50": 17.1,
+      "max": 17.1
+    }
+  }
+}

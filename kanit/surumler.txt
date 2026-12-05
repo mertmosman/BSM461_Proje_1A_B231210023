@@ -1,0 +1,74 @@
+# surumler.sh çıktısı — 2026-12-04T18:21:05Z
+
+## İmajlar (docker compose)
+araclar  bsm461-araclar:2
+kafka  apache/kafka:4.0.0
+mongo  mongo:7.0
+s3  chrislusf/seaweedfs:4.48
+spark  apache/spark:3.5.3-scala2.12-java17-python3-ubuntu
+
+## Kafka
+4.0.0
+  default.replication.factor=1
+  listener.security.protocol.map=ICERI:PLAINTEXT,DISARI:PLAINTEXT,CONTROLLER:PLAINTEXT
+  log.retention.hours=168
+  min.insync.replicas=1
+  num.partitions=3
+  offsets.topic.replication.factor=1
+  process.roles=broker,controller
+  unclean.leader.election.enable=false
+Topic: sensorler	TopicId: U4fO8txqS3Oq1hs-FR38pg	PartitionCount: 3	ReplicationFactor: 1	Configs: 
+	Topic: sensorler	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: sensorler	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: sensorler	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+
+## SeaweedFS
+version 30GB 4.48 530be3e37 linux amd64
+
+    image: chrislusf/seaweedfs:4.48
+    networks:
+      default: null
+    ports:
+-master.volumeSizeLimitMB=1024
+-volume.max=0
+(defaultReplication bayrağı verilmemişse varsayılan '000' = tek kopya)
+
+## Spark
+   /___/ .__/\_,_/_/ /_/\_\   version 3.5.3
+Using Scala version 2.12.18, OpenJDK 64-Bit Server VM, 17.0.12
+spark.jars.packages     org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3,org.apache.hadoop:hadoop-aws:3.3.4,io.delta:delta-spark_2.12:3.2.1
+spark.jars.ivy          /opt/ivy
+spark.hadoop.fs.s3a.endpoint                 http://s3:8333
+spark.hadoop.fs.s3a.access.key               bsm461
+spark.hadoop.fs.s3a.secret.key               bsm461-gizli
+spark.hadoop.fs.s3a.path.style.access        true
+spark.hadoop.fs.s3a.connection.ssl.enabled   false
+spark.hadoop.fs.s3a.impl                     org.apache.hadoop.fs.s3a.S3AFileSystem
+spark.sql.extensions              io.delta.sql.DeltaSparkSessionExtension
+spark.sql.catalog.spark_catalog   org.apache.spark.sql.delta.catalog.DeltaCatalog
+spark.sql.shuffle.partitions      8
+spark.driver.memory               1g
+spark.ui.showConsoleProgress      false
+spark.sql.debug.maxToStringFields  200
+
+## MongoDB
+surum 7.0.48
+FCV {"version":"7.0"}
+replika: not running with --replSet
+
+## araclar konteyneri (uretici, uyari_tuketici, servis_yukle, pano_topla)
+python 3.12.16
+confluent_kafka 2.6.1 / librdkafka 2.6.1
+pymongo 4.10.1
+duckdb 1.1.3
+pandas 2.2.3
+pyarrow 18.0.0
+
+## Donanım (Docker'a ayrılan / ana makine)
+docker: 29.8.2 · 12 çekirdek · 7959949312 B bellek
+ana makine bellek: 16438382592 B
+
+## Ana makine (pano_ciz, grafikler)
+python 3.13.9
+matplotlib 3.10.6
+pandas 2.3.3

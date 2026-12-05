@@ -1,0 +1,5 @@
+# karantina anomali sayimi 2026-12-04T18:19:29Z
+# sorgu (DuckDB 1.1.3, araclar): select count(*) satir, count(*) filter (where titresim>1.0) titresim_gt_1 from read_parquet('s3://islenmis/iot_karantina/*.parquet')
+karantina_satir 1201
+karantina_titresim_gt_1 6
+# 6.2 ham tekil anomali 12168 (bolumleme-olcum.json) - karantina 6 = 12162 (kesif-toplu.json titresim_gt_1, temiz tablo)

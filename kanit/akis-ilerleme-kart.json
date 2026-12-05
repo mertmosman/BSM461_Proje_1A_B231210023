@@ -1,0 +1,96 @@
+{
+ "etiket": "kart",
+ "konu": "sensorler-kart",
+ "esik_s": 15,
+ "yazildi": "2026-12-04T13:14:58",
+ "sorgular": {
+  "uyari": {
+   "yigin": 132,
+   "girdi_satir": 59100,
+   "watermark_ile_dusen": 0,
+   "son_watermark": "2026-12-04T12:43:57.471Z",
+   "yigin_suresi_ms_ort": 2280,
+   "en_yuksek_islenen_satir_s": 1590.909090909091,
+   "durum_satiri_son": [
+    1606
+   ]
+  },
+  "susan": {
+   "yigin": 151,
+   "girdi_satir": 59100,
+   "watermark_ile_dusen": 0,
+   "son_watermark": null,
+   "yigin_suresi_ms_ort": 953,
+   "en_yuksek_islenen_satir_s": 3007.6335877862593,
+   "durum_satiri_son": []
+  },
+  "sayim_30": {
+   "yigin": 33,
+   "girdi_satir": 59100,
+   "watermark_ile_dusen": 0,
+   "son_watermark": "2026-12-04T12:43:57.471Z",
+   "yigin_suresi_ms_ort": 6776,
+   "en_yuksek_islenen_satir_s": 418.50594227504246,
+   "durum_satiri_son": [
+    3172,
+    58983
+   ]
+  },
+  "sayim_2": {
+   "yigin": 34,
+   "girdi_satir": 59100,
+   "watermark_ile_dusen": 2617,
+   "son_watermark": "2026-12-04T13:11:57.471Z",
+   "yigin_suresi_ms_ort": 6228,
+   "en_yuksek_islenen_satir_s": 523.7211767824012,
+   "durum_satiri_son": [
+    600,
+    44862
+   ]
+  }
+ },
+ "A2_olaylar": [
+  {
+   "sensor_id": "sensor-095",
+   "durum": "sustu",
+   "son_olcum": 1796389357.74,
+   "tespit": 1796389749.7071216
+  },
+  {
+   "sensor_id": "sensor-095",
+   "durum": "geri dondu (445 s sessiz)",
+   "son_olcum": 1796389802.617,
+   "tespit": 1796389803.7306576
+  },
+  {
+   "sensor_id": "sensor-172",
+   "durum": "sustu",
+   "son_olcum": 1796389800.609,
+   "tespit": 1796389816.6543682
+  },
+  {
+   "sensor_id": "sensor-190",
+   "durum": "sustu",
+   "son_olcum": 1796389799.608,
+   "tespit": 1796389816.6543682
+  },
+  {
+   "sensor_id": "sensor-172",
+   "durum": "geri dondu (16 s sessiz)",
+   "son_olcum": 1796389816.666,
+   "tespit": 1796389818.6143627
+  },
+  {
+   "sensor_id": "sensor-093",
+   "durum": "sustu",
+   "son_olcum": 1796389899.992,
+   "tespit": 1796389916.6144862
+  },
+  {
+   "sensor_id": "sensor-093",
+   "durum": "geri dondu (18 s sessiz)",
+   "son_olcum": 1796389918.058,
+   "tespit": 1796389922.1130977
+  }
+ ]
+}

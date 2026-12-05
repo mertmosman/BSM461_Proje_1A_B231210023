@@ -1,0 +1,24 @@
+17:15:19 UTC  deney kirilma: üretim 300s, kesme 90. s, kapalı 90s
+17:15:23 UTC  üretici başladı
+17:15:23 UTC  akış işi başladı
+bsm461-araclar Up 9 minutes
+bsm461-kafka Up 9 minutes (healthy)
+bsm461-mongo Up 9 minutes
+bsm461-s3 Up 9 minutes (healthy)
+bsm461-spark Up 9 minutes
+17:16:54 UTC  KAFKA DURDURULUYOR (docker compose stop kafka)
+17:16:56 UTC  kafka durdu
+17:17:11 UTC  kapalı +15s · üretici son satır: %3|1796404624.251|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7951ms in state CONNECT) · akış işi çalışıyor
+17:17:26 UTC  kapalı +30s · üretici son satır: %3|1796404624.251|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7951ms in state CONNECT) · akış işi çalışıyor
+17:17:41 UTC  kapalı +45s · üretici son satır: %3|1796404653.100|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 3935ms in state CONNECT, 4 identical error(s) suppressed) · akış işi çalışıyor
+17:17:56 UTC  kapalı +60s · üretici son satır: %3|1796404653.100|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 3935ms in state CONNECT, 4 identical error(s) suppressed) · akış işi çalışıyor
+17:18:11 UTC  kapalı +75s · üretici son satır: %3|1796404686.356|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7976ms in state CONNECT, 3 identical error(s) suppressed) · akış işi çalışıyor
+17:18:26 UTC  kapalı +90s · üretici son satır: %3|1796404686.356|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7976ms in state CONNECT, 3 identical error(s) suppressed) · akış işi çalışıyor
+17:18:26 UTC  KAFKA BAŞLATILIYOR (docker compose start kafka)
+17:18:42 UTC  kafka yanıt veriyor
+17:20:24 UTC  üretici bitti: ✓ toplam 59.045 olay
+17:21:53 UTC  akış işi (1) bitti: 615 satır günlük, son: AKIS BITTI 17:21:52
+17:22:15 UTC  kontrol bitti
+17:22:39 UTC  OPERATÖR: üç sorgu da hata ile bitmişti (günlükte 'terminated with error'), süreç 'AKIS BITTI' yazdı → aynı checkpoint ile yeniden başlatılıyor
+17:23:39 UTC  akış işi (2) bitti: 17:23:28 {'uyari': (41408, 0), 'susan': (42203, 0), 'sayim_30': (42203, 0)} A2 olay: 1
+17:24:01 UTC  kontrol (2) bitti

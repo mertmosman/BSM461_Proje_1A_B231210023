@@ -1,0 +1,10 @@
+{
+  "hedef": "parquet",
+  "yol": "s3a://islenmis/iot_atomik_parquet",
+  "zaman": "2026-12-04T12:56:28",
+  "klasordeki_dosya": 0,
+  "klasordeki_parquet": 0,
+  "_temporary_dosya": 0,
+  "_SUCCESS_var": false,
+  "okuma": "HATA: [UNABLE_TO_INFER_SCHEMA] Unable to infer schema for Parquet. It must be specified manually."
+}

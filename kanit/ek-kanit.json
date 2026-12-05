@@ -1,0 +1,234 @@
+{
+ "iot_olcum": {
+  "surum_sayisi": 3,
+  "sutunlar": [
+   "sensor_id",
+   "olay_zamani",
+   "bolge",
+   "sicaklik",
+   "nem",
+   "titresim",
+   "tarih",
+   "ts",
+   "bolge_duzeltildi",
+   "tr_saat",
+   "anomali"
+  ],
+  "sutun_sayisi": 11,
+  "commitli_dosya": 112,
+  "toplam_bayt": 49442905,
+  "ort_dosya_bayt": 441455,
+  "bolum_basina_dosya": {
+   "8": 14
+  }
+ },
+ "akis_delta": {
+  "deneme/sayim_2dk": {
+   "surum_sayisi": 5,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 3452,
+   "ort_dosya_bayt": 3452,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 13
+  },
+  "deneme/sayim_30dk": {
+   "surum_sayisi": 5,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 3744,
+   "ort_dosya_bayt": 3744,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 13
+  },
+  "deneme/uyarilar": {
+   "surum_sayisi": 8,
+   "sutun_sayisi": 9,
+   "commitli_dosya": 54,
+   "toplam_bayt": 152005,
+   "ort_dosya_bayt": 2815,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 56
+  },
+  "durumsuz/susan": {
+   "surum_sayisi": 1,
+   "sutun_sayisi": 5,
+   "commitli_dosya": 1,
+   "toplam_bayt": 1586,
+   "ort_dosya_bayt": 1586,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 2
+  },
+  "gec03/sayim_2dk": {
+   "surum_sayisi": 31,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 6720,
+   "ort_dosya_bayt": 6720,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 42
+  },
+  "gec03/sayim_30dk": {
+   "surum_sayisi": 32,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 9995,
+   "ort_dosya_bayt": 9995,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 43
+  },
+  "gec03/susan": {
+   "surum_sayisi": 5,
+   "sutun_sayisi": 5,
+   "commitli_dosya": 5,
+   "toplam_bayt": 8204,
+   "ort_dosya_bayt": 1641,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 10
+  },
+  "kart/sayim_2dk": {
+   "surum_sayisi": 31,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 4242,
+   "ort_dosya_bayt": 4242,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 42
+  },
+  "kart/sayim_30dk": {
+   "surum_sayisi": 31,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 7304,
+   "ort_dosya_bayt": 7304,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 42
+  },
+  "kart/susan": {
+   "surum_sayisi": 6,
+   "sutun_sayisi": 5,
+   "commitli_dosya": 7,
+   "toplam_bayt": 11508,
+   "ort_dosya_bayt": 1644,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 13
+  },
+  "kirilma/sayim_30dk": {
+   "surum_sayisi": 11,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 7454,
+   "ort_dosya_bayt": 7454,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 20
+  },
+  "kirilma/susan": {
+   "surum_sayisi": 1,
+   "sutun_sayisi": 5,
+   "commitli_dosya": 1,
+   "toplam_bayt": 1585,
+   "ort_dosya_bayt": 1585,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 2
+  },
+  "kirilma2/sayim_30dk": {
+   "surum_sayisi": 20,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 7620,
+   "ort_dosya_bayt": 7620,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 29
+  },
+  "kirilma2/susan": {
+   "surum_sayisi": 1,
+   "sutun_sayisi": 5,
+   "commitli_dosya": 1,
+   "toplam_bayt": 1586,
+   "ort_dosya_bayt": 1586,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 2
+  },
+  "pano/sayim_2dk": {
+   "surum_sayisi": 32,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 4387,
+   "ort_dosya_bayt": 4387,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 43
+  },
+  "pano/sayim_30dk": {
+   "surum_sayisi": 31,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 7637,
+   "ort_dosya_bayt": 7637,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 42
+  },
+  "pano/susan": {
+   "surum_sayisi": 1,
+   "sutun_sayisi": 5,
+   "commitli_dosya": 1,
+   "toplam_bayt": 1586,
+   "ort_dosya_bayt": 1586,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 2
+  },
+  "yeniden/sayim_2dk": {
+   "surum_sayisi": 26,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 4743,
+   "ort_dosya_bayt": 4743,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 36
+  },
+  "yeniden/sayim_30dk": {
+   "surum_sayisi": 27,
+   "sutun_sayisi": 3,
+   "commitli_dosya": 1,
+   "toplam_bayt": 8145,
+   "ort_dosya_bayt": 8145,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 37
+  },
+  "yeniden/susan": {
+   "surum_sayisi": 4,
+   "sutun_sayisi": 5,
+   "commitli_dosya": 4,
+   "toplam_bayt": 6491,
+   "ort_dosya_bayt": 1623,
+   "bolum_basina_dosya": {},
+   "klasordeki_parquet": 8
+  }
+ },
+ "boyut_sensorler_csv": {
+  "satir": 200,
+  "sutunlar": [
+   "sensor_id",
+   "bolge",
+   "model",
+   "kurulum_yili"
+  ],
+  "ornek": "sensor-001,Ege,SN-10,2020",
+  "model_dagilimi": {
+   "KM-5": 40,
+   "SN-10": 47,
+   "SN-12": 46,
+   "TX-100": 42,
+   "TX-200": 25
+  },
+  "kurulum_yili_aralik": [
+   2018,
+   2025
+  ]
+ },
+ "servis_saatlik_parquet": [
+  {
+   "anahtar": "servis/saatlik/part-00000-d658e976-6f6f-4def-82a2-167adf532474-c000.snappy.parquet",
+   "bayt": 472257
+  }
+ ]
+}

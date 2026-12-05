@@ -1,0 +1,14 @@
+{
+  "hedef": "parquet",
+  "yol": "s3a://islenmis/iot_atomik_parquet",
+  "zaman": "2026-12-04T12:53:51",
+  "klasordeki_dosya": 15,
+  "klasordeki_parquet": 14,
+  "_temporary_dosya": 0,
+  "_SUCCESS_var": true,
+  "okuma": "başarılı",
+  "satir": 3000000,
+  "yazim_damgalari": {
+    "12:53:31": 3000000
+  }
+}

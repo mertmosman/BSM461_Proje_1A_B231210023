@@ -1,0 +1,41 @@
+%6|1796406728.463|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Disconnected (after 90570ms in state UP)
+%3|1796406728.908|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 1ms in state CONNECT)
+%3|1796406729.217|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+%3|1796406738.294|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7980ms in state CONNECT)
+%3|1796406767.215|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 3979ms in state CONNECT, 4 identical error(s) suppressed)
+%3|1796406801.175|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': Name or service not known (after 7940ms in state CONNECT, 3 identical error(s) suppressed)
+%3|1796406824.702|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 4002ms in state CONNECT)
+%3|1796406834.702|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Connect to ipv4#172.21.0.3:29092 failed: Connection refused (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+→ Kafka 'sensorler-kirilma2' · acks=all · idempotent=açık
+→ Kafka 'sensorler-kirilma2' konusuna saniyede ~200 olay · geç oranı 0.05 (en fazla 30 dk) · Ctrl+C ile dur
+  195 olay gönderildi
+  2.172 olay gönderildi
+  4.144 olay gönderildi
+  6.112 olay gönderildi
+  8.081 olay gönderildi
+  10.059 olay gönderildi
+  12.028 olay gönderildi
+  14.198 olay gönderildi
+  16.151 olay gönderildi
+  18.115 olay gönderildi
+  20.088 olay gönderildi
+  22.053 olay gönderildi
+  24.018 olay gönderildi
+  26.179 olay gönderildi
+  28.138 olay gönderildi
+  30.112 olay gönderildi
+  32.066 olay gönderildi
+  34.028 olay gönderildi
+  36.194 olay gönderildi
+  38.161 olay gönderildi
+  40.133 olay gönderildi
+  42.103 olay gönderildi
+  44.066 olay gönderildi
+  46.023 olay gönderildi
+  48.189 olay gönderildi
+  50.155 olay gönderildi
+  52.116 olay gönderildi
+  54.083 olay gönderildi
+  56.046 olay gönderildi
+  58.012 olay gönderildi
+✓ toplam 58.984 olay

@@ -1,0 +1,11 @@
+﻿ham JSON: 430.8 MB, 14 dosya
+kirli: {"satir": 3000000, "farkli_satir": 2994088, "tekrar_fazlasi": 5912, "kirli_satir": 6006, "eksik": {"sensor_id": 571, "bolge": 633, "sicaklik": 565, "nem": 554, "titresim": 568}, "bos": {"sensor_id": 630, "bolge": 608, "sicaklik": 634, "nem": 611, "titresim": 632}}
+parquet snappy: 42.1 MB, 14 dosya, yazma 9.1 s, JSON/Parquet = 10.22
+parquet zstd: 36.6 MB, 14 dosya, yazma 4.1 s, JSON/Parquet = 11.77
+parquet gzip: 36.5 MB, 14 dosya, yazma 5.0 s, JSON/Parquet = 11.81
+sorgu süreleri (1 ısınma + 3 ölçüm):
+  sorgu [json]: 1.07, 1.46, 1.10 s → ort 1.21 s
+  sorgu [snappy]: 0.34, 0.36, 0.32 s → ort 0.34 s
+  sorgu [zstd]: 0.32, 0.33, 0.31 s → ort 0.32 s
+  sorgu [gzip]: 0.49, 0.29, 0.30 s → ort 0.36 s
+kanit/olcumler.csv ve kanit/bicim-olcum.json yazıldı.

@@ -1,0 +1,1327 @@
+{
+ "etiket": "deneme",
+ "konu": "sensorler-deneme",
+ "esik_s": 15,
+ "yazildi": "2026-12-04T13:07:28",
+ "sorgular": {
+  "uyari": {
+   "yigin": 24,
+   "girdi_satir": 7932,
+   "watermark_ile_dusen": 0,
+   "son_watermark": "2026-12-04T12:34:06.952Z",
+   "yigin_suresi_ms_ort": 1938,
+   "en_yuksek_islenen_satir_s": 332.8458002507313,
+   "durum_satiri_son": [
+    422
+   ]
+  },
+  "susan": {
+   "yigin": 35,
+   "girdi_satir": 7932,
+   "watermark_ile_dusen": 0,
+   "son_watermark": null,
+   "yigin_suresi_ms_ort": 484,
+   "en_yuksek_islenen_satir_s": 1076.3813651137593,
+   "durum_satiri_son": []
+  },
+  "sayim_30": {
+   "yigin": 17,
+   "girdi_satir": 7932,
+   "watermark_ile_dusen": 0,
+   "son_watermark": "2026-12-04T12:34:06.952Z",
+   "yigin_suresi_ms_ort": 2263,
+   "en_yuksek_islenen_satir_s": 839.4179894179895,
+   "durum_satiri_son": [
+    799,
+    7912
+   ]
+  },
+  "sayim_2": {
+   "yigin": 16,
+   "girdi_satir": 7932,
+   "watermark_ile_dusen": 154,
+   "son_watermark": "2026-12-04T13:02:06.952Z",
+   "yigin_suresi_ms_ort": 2394,
+   "en_yuksek_islenen_satir_s": 485.81436077057793,
+   "durum_satiri_son": [
+    412,
+    7522
+   ]
+  }
+ },
+ "A1_gecikme_kafka_den_s": {
+  "n": 211,
+  "p50": 7.001,
+  "p99": 15.551,
+  "max": 15.551
+ },
+ "A1_uyarilar": [
+  {
+   "batch": 0,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 10.534,
+   "olaydan_yazilana_s": 10.534
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-179",
+   "kafka_den_yazilana_s": 13.544,
+   "olaydan_yazilana_s": 13.544
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 14.547,
+   "olaydan_yazilana_s": 14.547
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 14.547,
+   "olaydan_yazilana_s": 14.547
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 12.54,
+   "olaydan_yazilana_s": 12.54
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 11.536,
+   "olaydan_yazilana_s": 11.536
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 13.544,
+   "olaydan_yazilana_s": 13.544
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 13.543,
+   "olaydan_yazilana_s": 13.543
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 7.526,
+   "olaydan_yazilana_s": 7.526
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 10.533,
+   "olaydan_yazilana_s": 10.533
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 8.528,
+   "olaydan_yazilana_s": 8.528
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 15.55,
+   "olaydan_yazilana_s": 15.55
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 11.537,
+   "olaydan_yazilana_s": 11.537
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 10.535,
+   "olaydan_yazilana_s": 10.535
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 10.533,
+   "olaydan_yazilana_s": 10.533
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 7.525,
+   "olaydan_yazilana_s": 7.525
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 8.528,
+   "olaydan_yazilana_s": 8.528
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 8.527,
+   "olaydan_yazilana_s": 8.527
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-069",
+   "kafka_den_yazilana_s": 12.54,
+   "olaydan_yazilana_s": 12.54
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 7.526,
+   "olaydan_yazilana_s": 7.526
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 15.551,
+   "olaydan_yazilana_s": 15.551
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 12.54,
+   "olaydan_yazilana_s": 12.54
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-059",
+   "kafka_den_yazilana_s": 10.533,
+   "olaydan_yazilana_s": 10.533
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 7.524,
+   "olaydan_yazilana_s": 7.524
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 15.551,
+   "olaydan_yazilana_s": 15.551
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 13.543,
+   "olaydan_yazilana_s": 13.543
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 9.531,
+   "olaydan_yazilana_s": 9.531
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-010",
+   "kafka_den_yazilana_s": 8.528,
+   "olaydan_yazilana_s": 8.528
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 11.537,
+   "olaydan_yazilana_s": 11.537
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 8.528,
+   "olaydan_yazilana_s": 8.528
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 15.55,
+   "olaydan_yazilana_s": 15.55
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-009",
+   "kafka_den_yazilana_s": 10.534,
+   "olaydan_yazilana_s": 10.534
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 10.533,
+   "olaydan_yazilana_s": 10.533
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 15.551,
+   "olaydan_yazilana_s": 15.551
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 14.547,
+   "olaydan_yazilana_s": 14.547
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 11.538,
+   "olaydan_yazilana_s": 11.538
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 9.53,
+   "olaydan_yazilana_s": 9.53
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 15.551,
+   "olaydan_yazilana_s": 15.551
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 11.536,
+   "olaydan_yazilana_s": 11.536
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 8.527,
+   "olaydan_yazilana_s": 8.527
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 15.549,
+   "olaydan_yazilana_s": 15.549
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 10.534,
+   "olaydan_yazilana_s": 10.534
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 8.528,
+   "olaydan_yazilana_s": 8.528
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 15.549,
+   "olaydan_yazilana_s": 15.549
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 11.537,
+   "olaydan_yazilana_s": 11.537
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-125",
+   "kafka_den_yazilana_s": 8.528,
+   "olaydan_yazilana_s": 8.528
+  },
+  {
+   "batch": 0,
+   "sensor_id": "sensor-053",
+   "kafka_den_yazilana_s": 13.543,
+   "olaydan_yazilana_s": 13.543
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 6.267,
+   "olaydan_yazilana_s": 6.267
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 8.274,
+   "olaydan_yazilana_s": 8.274
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 12.288,
+   "olaydan_yazilana_s": 12.288
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 8.274,
+   "olaydan_yazilana_s": 8.274
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 8.274,
+   "olaydan_yazilana_s": 8.274
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 9.278,
+   "olaydan_yazilana_s": 9.278
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 12.287,
+   "olaydan_yazilana_s": 12.287
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-107",
+   "kafka_den_yazilana_s": 10.28,
+   "olaydan_yazilana_s": 10.28
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 12.288,
+   "olaydan_yazilana_s": 12.288
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 11.284,
+   "olaydan_yazilana_s": 11.284
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 8.274,
+   "olaydan_yazilana_s": 8.274
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 8.272,
+   "olaydan_yazilana_s": 8.272
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 11.285,
+   "olaydan_yazilana_s": 11.285
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 8.275,
+   "olaydan_yazilana_s": 220.176
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 6.266,
+   "olaydan_yazilana_s": 6.266
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 5.26,
+   "olaydan_yazilana_s": 5.26
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 5.26,
+   "olaydan_yazilana_s": 5.26
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 11.284,
+   "olaydan_yazilana_s": 11.284
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 6.264,
+   "olaydan_yazilana_s": 6.264
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 8.272,
+   "olaydan_yazilana_s": 8.272
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 7.271,
+   "olaydan_yazilana_s": 7.271
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 9.277,
+   "olaydan_yazilana_s": 9.277
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-159",
+   "kafka_den_yazilana_s": 9.279,
+   "olaydan_yazilana_s": 9.279
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 11.283,
+   "olaydan_yazilana_s": 11.283
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 6.266,
+   "olaydan_yazilana_s": 6.266
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-064",
+   "kafka_den_yazilana_s": 6.262,
+   "olaydan_yazilana_s": 6.262
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 5.259,
+   "olaydan_yazilana_s": 5.259
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 6.266,
+   "olaydan_yazilana_s": 6.266
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 6.261,
+   "olaydan_yazilana_s": 6.261
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 12.287,
+   "olaydan_yazilana_s": 12.287
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 10.28,
+   "olaydan_yazilana_s": 10.28
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 5.26,
+   "olaydan_yazilana_s": 5.26
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-094",
+   "kafka_den_yazilana_s": 8.274,
+   "olaydan_yazilana_s": 8.274
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 5.261,
+   "olaydan_yazilana_s": 5.261
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 9.277,
+   "olaydan_yazilana_s": 9.277
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 11.284,
+   "olaydan_yazilana_s": 11.284
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 10.281,
+   "olaydan_yazilana_s": 10.281
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 9.277,
+   "olaydan_yazilana_s": 9.277
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 12.287,
+   "olaydan_yazilana_s": 12.287
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 8.275,
+   "olaydan_yazilana_s": 8.275
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 11.285,
+   "olaydan_yazilana_s": 11.285
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 9.278,
+   "olaydan_yazilana_s": 9.278
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 8.274,
+   "olaydan_yazilana_s": 8.274
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 6.263,
+   "olaydan_yazilana_s": 6.263
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 6.262,
+   "olaydan_yazilana_s": 6.262
+  },
+  {
+   "batch": 1,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 10.281,
+   "olaydan_yazilana_s": 10.281
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 8.008,
+   "olaydan_yazilana_s": 8.008
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 8.006,
+   "olaydan_yazilana_s": 8.006
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 6.0,
+   "olaydan_yazilana_s": 6.0
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 4.995,
+   "olaydan_yazilana_s": 4.995
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 7.005,
+   "olaydan_yazilana_s": 7.006
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 7.004,
+   "olaydan_yazilana_s": 7.004
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-136",
+   "kafka_den_yazilana_s": 5.999,
+   "olaydan_yazilana_s": 5.999
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 7.005,
+   "olaydan_yazilana_s": 7.005
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 8.007,
+   "olaydan_yazilana_s": 8.007
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 7.004,
+   "olaydan_yazilana_s": 7.004
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 4.997,
+   "olaydan_yazilana_s": 4.997
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-056",
+   "kafka_den_yazilana_s": 8.007,
+   "olaydan_yazilana_s": 8.007
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 5.998,
+   "olaydan_yazilana_s": 5.998
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 5.999,
+   "olaydan_yazilana_s": 5.999
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 3.992,
+   "olaydan_yazilana_s": 3.992
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 5.998,
+   "olaydan_yazilana_s": 5.998
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 4.996,
+   "olaydan_yazilana_s": 4.996
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 8.008,
+   "olaydan_yazilana_s": 8.008
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 8.007,
+   "olaydan_yazilana_s": 8.007
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 5.998,
+   "olaydan_yazilana_s": 5.998
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 4.996,
+   "olaydan_yazilana_s": 4.996
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 7.002,
+   "olaydan_yazilana_s": 7.002
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 7.001,
+   "olaydan_yazilana_s": 7.001
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 8.009,
+   "olaydan_yazilana_s": 8.009
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 7.004,
+   "olaydan_yazilana_s": 7.004
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 7.004,
+   "olaydan_yazilana_s": 7.004
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 4.997,
+   "olaydan_yazilana_s": 4.997
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 8.007,
+   "olaydan_yazilana_s": 8.007
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 8.008,
+   "olaydan_yazilana_s": 8.008
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 5.999,
+   "olaydan_yazilana_s": 5.999
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 5.998,
+   "olaydan_yazilana_s": 5.998
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 4.996,
+   "olaydan_yazilana_s": 4.996
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-038",
+   "kafka_den_yazilana_s": 8.007,
+   "olaydan_yazilana_s": 8.007
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 8.007,
+   "olaydan_yazilana_s": 8.007
+  },
+  {
+   "batch": 2,
+   "sensor_id": "sensor-191",
+   "kafka_den_yazilana_s": 5.999,
+   "olaydan_yazilana_s": 5.999
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-031",
+   "kafka_den_yazilana_s": 3.652,
+   "olaydan_yazilana_s": 416.81
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 4.655,
+   "olaydan_yazilana_s": 4.655
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 7.667,
+   "olaydan_yazilana_s": 7.667
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 5.658,
+   "olaydan_yazilana_s": 5.658
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 5.657,
+   "olaydan_yazilana_s": 5.657
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 7.664,
+   "olaydan_yazilana_s": 7.664
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 4.656,
+   "olaydan_yazilana_s": 4.656
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 4.656,
+   "olaydan_yazilana_s": 4.656
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 5.659,
+   "olaydan_yazilana_s": 5.659
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 4.655,
+   "olaydan_yazilana_s": 4.655
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 3.651,
+   "olaydan_yazilana_s": 3.651
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 5.658,
+   "olaydan_yazilana_s": 5.658
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 4.656,
+   "olaydan_yazilana_s": 4.656
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-084",
+   "kafka_den_yazilana_s": 3.651,
+   "olaydan_yazilana_s": 3.651
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 4.655,
+   "olaydan_yazilana_s": 4.655
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 7.667,
+   "olaydan_yazilana_s": 7.667
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 6.661,
+   "olaydan_yazilana_s": 6.661
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 6.661,
+   "olaydan_yazilana_s": 6.661
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 6.66,
+   "olaydan_yazilana_s": 6.66
+  },
+  {
+   "batch": 3,
+   "sensor_id": "sensor-012",
+   "kafka_den_yazilana_s": 5.658,
+   "olaydan_yazilana_s": 5.658
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 3.52,
+   "olaydan_yazilana_s": 3.52
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 5.528,
+   "olaydan_yazilana_s": 5.528
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 6.532,
+   "olaydan_yazilana_s": 6.532
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 5.528,
+   "olaydan_yazilana_s": 5.528
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 4.525,
+   "olaydan_yazilana_s": 4.525
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 3.519,
+   "olaydan_yazilana_s": 3.519
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 3.522,
+   "olaydan_yazilana_s": 3.522
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 3.521,
+   "olaydan_yazilana_s": 3.521
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 3.52,
+   "olaydan_yazilana_s": 3.52
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 4.525,
+   "olaydan_yazilana_s": 4.525
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 2.516,
+   "olaydan_yazilana_s": 2.516
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 6.532,
+   "olaydan_yazilana_s": 6.532
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 5.526,
+   "olaydan_yazilana_s": 5.526
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 5.528,
+   "olaydan_yazilana_s": 5.528
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 6.531,
+   "olaydan_yazilana_s": 6.531
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-057",
+   "kafka_den_yazilana_s": 5.528,
+   "olaydan_yazilana_s": 5.528
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 4.525,
+   "olaydan_yazilana_s": 4.525
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-099",
+   "kafka_den_yazilana_s": 6.532,
+   "olaydan_yazilana_s": 852.072
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 2.517,
+   "olaydan_yazilana_s": 2.517
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 4.524,
+   "olaydan_yazilana_s": 4.524
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 6.531,
+   "olaydan_yazilana_s": 6.531
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-184",
+   "kafka_den_yazilana_s": 4.524,
+   "olaydan_yazilana_s": 4.524
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 5.529,
+   "olaydan_yazilana_s": 5.529
+  },
+  {
+   "batch": 4,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 3.521,
+   "olaydan_yazilana_s": 3.521
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 6.644,
+   "olaydan_yazilana_s": 6.644
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 4.636,
+   "olaydan_yazilana_s": 4.636
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 3.631,
+   "olaydan_yazilana_s": 3.631
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 5.639,
+   "olaydan_yazilana_s": 5.639
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 3.631,
+   "olaydan_yazilana_s": 3.631
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 6.642,
+   "olaydan_yazilana_s": 6.642
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 5.639,
+   "olaydan_yazilana_s": 5.639
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 6.643,
+   "olaydan_yazilana_s": 6.643
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-018",
+   "kafka_den_yazilana_s": 3.632,
+   "olaydan_yazilana_s": 3.632
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 6.642,
+   "olaydan_yazilana_s": 6.642
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 3.633,
+   "olaydan_yazilana_s": 3.633
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 3.63,
+   "olaydan_yazilana_s": 3.63
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 4.634,
+   "olaydan_yazilana_s": 4.634
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-147",
+   "kafka_den_yazilana_s": 5.639,
+   "olaydan_yazilana_s": 5.639
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-019",
+   "kafka_den_yazilana_s": 4.635,
+   "olaydan_yazilana_s": 4.635
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 6.642,
+   "olaydan_yazilana_s": 6.642
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 6.641,
+   "olaydan_yazilana_s": 6.641
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 4.635,
+   "olaydan_yazilana_s": 4.635
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 3.63,
+   "olaydan_yazilana_s": 3.63
+  },
+  {
+   "batch": 5,
+   "sensor_id": "sensor-122",
+   "kafka_den_yazilana_s": 5.638,
+   "olaydan_yazilana_s": 5.638
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 7.552,
+   "olaydan_yazilana_s": 7.552
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 7.554,
+   "olaydan_yazilana_s": 7.554
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-023",
+   "kafka_den_yazilana_s": 4.53,
+   "olaydan_yazilana_s": 4.53
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 4.532,
+   "olaydan_yazilana_s": 4.532
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-004",
+   "kafka_den_yazilana_s": 4.53,
+   "olaydan_yazilana_s": 4.53
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 7.553,
+   "olaydan_yazilana_s": 7.553
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 5.536,
+   "olaydan_yazilana_s": 5.536
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-027",
+   "kafka_den_yazilana_s": 4.532,
+   "olaydan_yazilana_s": 4.532
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-163",
+   "kafka_den_yazilana_s": 5.538,
+   "olaydan_yazilana_s": 5.538
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-021",
+   "kafka_den_yazilana_s": 5.539,
+   "olaydan_yazilana_s": 5.539
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 4.53,
+   "olaydan_yazilana_s": 4.53
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-026",
+   "kafka_den_yazilana_s": 4.53,
+   "olaydan_yazilana_s": 4.53
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 7.553,
+   "olaydan_yazilana_s": 7.553
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-024",
+   "kafka_den_yazilana_s": 6.543,
+   "olaydan_yazilana_s": 6.543
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 4.53,
+   "olaydan_yazilana_s": 4.53
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-022",
+   "kafka_den_yazilana_s": 5.537,
+   "olaydan_yazilana_s": 5.537
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-025",
+   "kafka_den_yazilana_s": 7.553,
+   "olaydan_yazilana_s": 7.553
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-065",
+   "kafka_den_yazilana_s": 4.532,
+   "olaydan_yazilana_s": 4.533
+  },
+  {
+   "batch": 6,
+   "sensor_id": "sensor-020",
+   "kafka_den_yazilana_s": 5.539,
+   "olaydan_yazilana_s": 5.54
+  }
+ ],
+ "A2_olaylar": []
+}

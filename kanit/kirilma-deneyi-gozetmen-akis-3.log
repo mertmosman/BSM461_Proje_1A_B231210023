@@ -1,0 +1,51 @@
+17:53:59 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+17:53:59 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+17:53:59 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+AKIS BASLADI 17:54:00 konu=sensorler-kirilma2 etiket=kirilma2
+17:54:02 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2417 milliseconds
+17:54:02 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2335 milliseconds
+17:54:05 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1402 milliseconds
+17:54:07 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1694 milliseconds
+17:54:10 {'uyari': (23831, 0), 'susan': (24027, 0), 'sayim_30': (0, 0)} A2 olay: 0
+17:54:11 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1793 milliseconds
+17:54:13 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 13644 milliseconds
+17:54:15 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1699 milliseconds
+17:54:19 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1778 milliseconds
+17:54:20 {'uyari': (25602, 0), 'susan': (25993, 0), 'sayim_30': (1773, 0)} A2 olay: 0
+17:54:23 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1739 milliseconds
+17:54:28 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1707 milliseconds
+17:54:30 {'uyari': (27765, 0), 'susan': (27961, 0), 'sayim_30': (27576, 0)} A2 olay: 0
+17:54:37 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1645 milliseconds
+17:54:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1660 milliseconds
+17:54:40 {'uyari': (29727, 0), 'susan': (29920, 0), 'sayim_30': (29537, 0)} A2 olay: 0
+17:54:43 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 3842 milliseconds
+17:54:50 {'uyari': (31697, 0), 'susan': (31888, 0), 'sayim_30': (31500, 0)} A2 olay: 0
+17:54:51 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1638 milliseconds
+17:54:52 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2858 milliseconds
+17:54:57 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1632 milliseconds
+17:54:59 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1627 milliseconds
+17:55:00 {'uyari': (33672, 0), 'susan': (33866, 0), 'sayim_30': (33471, 0)} A2 olay: 0
+17:55:02 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2923 milliseconds
+17:55:04 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1692 milliseconds
+17:55:08 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2664 milliseconds
+17:55:10 {'uyari': (35637, 0), 'susan': (35828, 0), 'sayim_30': (35440, 0)} A2 olay: 0
+17:55:12 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2643 milliseconds
+17:55:14 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 2641 milliseconds
+17:55:16 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2938 milliseconds
+17:55:20 {'uyari': (37606, 0), 'susan': (37799, 0), 'sayim_30': (37409, 0)} A2 olay: 1
+17:55:22 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2976 milliseconds
+17:55:27 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1623 milliseconds
+17:55:30 {'uyari': (39375, 0), 'susan': (39766, 0), 'sayim_30': (39378, 0)} A2 olay: 1
+17:55:30 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1601 milliseconds
+17:55:34 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 1000 milliseconds, but spent 1625 milliseconds
+17:55:40 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (41343, 0)} A2 olay: 1
+17:55:50 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (42912, 0)} A2 olay: 1
+17:56:00 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (42912, 0)} A2 olay: 1
+17:56:04 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 14492 milliseconds
+17:56:10 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (42912, 0)} A2 olay: 1
+17:56:20 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (42912, 0)} A2 olay: 1
+17:56:31 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (42912, 0)} A2 olay: 1
+17:56:41 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (42912, 0)} A2 olay: 1
+17:56:51 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (42912, 0)} A2 olay: 1
+17:57:01 {'uyari': (41337, 0), 'susan': (41728, 0), 'sayim_30': (42912, 0)} A2 olay: 1
+AKIS BITTI 17:57:06

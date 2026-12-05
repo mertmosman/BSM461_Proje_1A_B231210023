@@ -1,0 +1,69 @@
+{
+  "satir": 3000000,
+  "bolum_sayisi": 8,
+  "adaylar": {
+    "bolge+tuz8 (tuzlama)": {
+      "farkli_deger": 64,
+      "en_buyuk_anahtar": {
+        "bolge": "Ege",
+        "tuz": "2"
+      },
+      "en_buyuk_pay_yuzde": 1.825,
+      "bolumler": [
+        538416,
+        216781,
+        373861,
+        533504,
+        537996,
+        214062,
+        213327,
+        372053
+      ],
+      "en_dolu_bolu_ort": 1.436,
+      "en_bos_bolu_ort": 0.569,
+      "bos_bolum": 0
+    },
+    "bolge+tuz16 (tuzlama)": {
+      "farkli_deger": 128,
+      "en_buyuk_anahtar": {
+        "bolge": "İç Anadolu",
+        "tuz": "5"
+      },
+      "en_buyuk_pay_yuzde": 0.918,
+      "bolumler": [
+        429700,
+        353092,
+        374978,
+        450879,
+        454513,
+        323244,
+        321494,
+        292100
+      ],
+      "en_dolu_bolu_ort": 1.212,
+      "en_bos_bolu_ort": 0.779,
+      "bos_bolum": 0
+    },
+    "bolge+tuz32 (tuzlama)": {
+      "farkli_deger": 256,
+      "en_buyuk_anahtar": {
+        "bolge": "İç Anadolu",
+        "tuz": "10"
+      },
+      "en_buyuk_pay_yuzde": 0.462,
+      "bolumler": [
+        321023,
+        418630,
+        414042,
+        478256,
+        416398,
+        308754,
+        336714,
+        306183
+      ],
+      "en_dolu_bolu_ort": 1.275,
+      "en_bos_bolu_ort": 0.816,
+      "bos_bolum": 0
+    }
+  }
+}

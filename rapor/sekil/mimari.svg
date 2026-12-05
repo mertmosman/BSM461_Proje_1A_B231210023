@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="643" height="454" viewBox="0 0 643 454" font-family="Calibri, Segoe UI, sans-serif" font-size="11pt">
+<defs><marker id="u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<rect x="0" y="4" width="14" height="14" rx="2" fill="#e8f0fb" stroke="#3b6db3"/><text x="20" y="16">akış yolu (uyarı ≤ 5 s)</text>
+<rect x="215" y="4" width="14" height="14" rx="2" fill="#e9f5ec" stroke="#3c8a55"/><text x="235" y="16">toplu yol (günlük)</text>
+<rect x="430" y="4" width="14" height="14" rx="2" fill="#f3eefa" stroke="#7a55a8"/><text x="450" y="16">servis deposu ve pano</text>
+<rect x="1" y="26" width="189" height="66" rx="5" fill="#e8f0fb" stroke="#3b6db3" stroke-width="1.3"/>
+<text x="95.5" y="46" text-anchor="middle" font-weight="bold">200 sensör</text>
+<text x="95.5" y="64" text-anchor="middle">kit uretici.py</text>
+<text x="95.5" y="82" text-anchor="middle">confluent_kafka 2.6.1</text>
+<rect x="227" y="26" width="189" height="66" rx="5" fill="#e8f0fb" stroke="#3b6db3" stroke-width="1.3"/>
+<text x="321.5" y="46" text-anchor="middle" font-weight="bold">Kafka 4.0.0 (KRaft, 1 düğüm)</text>
+<text x="321.5" y="64" text-anchor="middle">sensorler-&lt;e&gt;: 6 bölüm</text>
+<text x="321.5" y="82" text-anchor="middle">anahtar sensor_id</text>
+<rect x="453" y="26" width="189" height="66" rx="5" fill="#e8f0fb" stroke="#3b6db3" stroke-width="1.3"/>
+<text x="547.5" y="46" text-anchor="middle" font-weight="bold">Spark 3.5.3 Streaming</text>
+<text x="547.5" y="64" text-anchor="middle">akis_is.py + gozetmen.sh</text>
+<text x="547.5" y="82" text-anchor="middle">4 sorgu · checkpoint S3</text>
+<rect x="1" y="116" width="189" height="66" rx="5" fill="#e9f5ec" stroke="#3c8a55" stroke-width="1.3"/>
+<text x="95.5" y="136" text-anchor="middle" font-weight="bold">SeaweedFS 4.48 (S3)</text>
+<text x="95.5" y="154" text-anchor="middle">ham/iot/tarih=…/*.jsonl</text>
+<text x="95.5" y="172" text-anchor="middle">+ sensorler.csv</text>
+<rect x="227" y="116" width="189" height="66" rx="5" fill="#e8f0fb" stroke="#3b6db3" stroke-width="1.3"/>
+<text x="321.5" y="136" text-anchor="middle" font-weight="bold">Delta 3.2.1 (akış)</text>
+<text x="321.5" y="154" text-anchor="middle">susan: append</text>
+<text x="321.5" y="172" text-anchor="middle">sayım: MERGE (30 dk / 2 dk)</text>
+<rect x="453" y="116" width="189" height="66" rx="5" fill="#e8f0fb" stroke="#3b6db3" stroke-width="1.3"/>
+<text x="547.5" y="136" text-anchor="middle" font-weight="bold">Kafka 4.0.0</text>
+<text x="547.5" y="154" text-anchor="middle">uyarilar-&lt;e&gt;: 3 bölüm</text>
+<text x="547.5" y="172" text-anchor="middle">anahtar sensor_id</text>
+<rect x="1" y="206" width="189" height="66" rx="5" fill="#e9f5ec" stroke="#3c8a55" stroke-width="1.3"/>
+<text x="95.5" y="226" text-anchor="middle" font-weight="bold">Spark 3.5.3 + Delta 3.2.1</text>
+<text x="95.5" y="244" text-anchor="middle">toplu_is.py: temizleme,</text>
+<text x="95.5" y="262" text-anchor="middle">karantina, katalog join</text>
+<rect x="453" y="206" width="189" height="66" rx="5" fill="#e8f0fb" stroke="#3b6db3" stroke-width="1.3"/>
+<text x="547.5" y="226" text-anchor="middle" font-weight="bold">uyari_tuketici.py</text>
+<text x="547.5" y="244" text-anchor="middle">pymongo 4.10.1</text>
+<text x="547.5" y="262" text-anchor="middle">upsert, _id = uyari_id</text>
+<rect x="1" y="296" width="189" height="66" rx="5" fill="#e9f5ec" stroke="#3c8a55" stroke-width="1.3"/>
+<text x="95.5" y="316" text-anchor="middle" font-weight="bold">Delta 3.2.1 (toplu)</text>
+<text x="95.5" y="334" text-anchor="middle">iot_olcum (tarih bölümlü),</text>
+<text x="95.5" y="352" text-anchor="middle">T1, T2 + karantina</text>
+<rect x="453" y="296" width="189" height="66" rx="5" fill="#f3eefa" stroke="#7a55a8" stroke-width="1.3"/>
+<text x="547.5" y="316" text-anchor="middle" font-weight="bold">MongoDB 7.0.48 (1 düğüm)</text>
+<text x="547.5" y="334" text-anchor="middle">uyarilar · sensorler ·</text>
+<text x="547.5" y="352" text-anchor="middle">saatlik · bolge_profil</text>
+<rect x="227" y="386" width="415" height="66" rx="5" fill="#f3eefa" stroke="#7a55a8" stroke-width="1.3"/>
+<text x="434.5" y="406" text-anchor="middle" font-weight="bold">Python pano (5 s'de bir)</text>
+<text x="434.5" y="424" text-anchor="middle">pano_topla.py (pymongo 4.10.1 + DuckDB 1.1.3) → veri.json</text>
+<text x="434.5" y="442" text-anchor="middle">pano_ciz.py (matplotlib 3.10.6) → pano.png / index.html</text>
+<polyline points="191,59.0 226,59.0" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="208.5" y="53.0" text-anchor="middle" fill="#222">①</text>
+<polyline points="417,59.0 452,59.0" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="434.5" y="53.0" text-anchor="middle" fill="#222">②</text>
+<polyline points="482,92 482,104 321.5,104 321.5,116" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="434.75" y="121.0" text-anchor="middle" fill="#222">③</text>
+<polyline points="547.5,92 547.5,116" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="561.5" y="104.0" text-anchor="start" fill="#222">④</text>
+<polyline points="547.5,182 547.5,206" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<polyline points="547.5,272 547.5,296" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="561.5" y="284.0" text-anchor="start" fill="#222">⑤</text>
+<polyline points="95.5,92 95.5,116" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="105.5" y="104.0" text-anchor="start" fill="#222">⑥ --toplu</text>
+<polyline points="95.5,182 95.5,206" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="109.5" y="194.0" text-anchor="start" fill="#222">⑦</text>
+<polyline points="95.5,272 95.5,296" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="109.5" y="284.0" text-anchor="start" fill="#222">⑧</text>
+<polyline points="191,329.0 452,329.0" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="275.5" y="303.0" text-anchor="start" fill="#222">⑨ servis_hazirla.py</text>
+<text x="275.5" y="321.0" text-anchor="start" fill="#222">+ servis_yukle.py</text>
+<polyline points="547.5,362 547.5,386" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="561.5" y="374.0" text-anchor="start" fill="#222">⑩</text>
+<polyline points="266,182 266,386" fill="none" stroke="#444" stroke-width="1.4" marker-end="url(#u)"/>
+<text x="276.0" y="224.0" text-anchor="start" fill="#222">⑩</text>
+</svg>

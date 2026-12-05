@@ -1,0 +1,5 @@
+﻿A {'n': 100, 'p50': 29.189, 'p99': 37.455, 'max': 38.132}
+B koleksiyon {'belge': 60000, 'veri_bayt': 144220000}
+B_id_araligi {'n': 2000, 'p50': 0.41, 'p99': 0.568, 'max': 10.63, 'plan': 'FETCH', 'taranan_belge': 2}
+B_alan_dizinsiz {'n': 200, 'p50': 18.521, 'p99': 28.832, 'max': 32.145, 'plan': 'COLLSCAN', 'taranan_belge': 60000}
+B_alan_bilesik_dizin {'n': 2000, 'p50': 0.392, 'p99': 0.574, 'max': 2.013, 'plan': 'FETCH', 'taranan_belge': 2}

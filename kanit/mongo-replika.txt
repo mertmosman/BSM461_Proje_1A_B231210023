@@ -1,0 +1,2 @@
+surum 7.0.48
+not running with --replSet

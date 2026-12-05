@@ -1,0 +1,6 @@
+﻿explain → kanit/explain-t2-smj.txt
+T2 süresi [smj]: 2.37, 2.47, 1.99, 1.93, 1.87 s → ort 2.12 s
+Spark UI aşamaları → kanit/spark-ui-asamalar-*.json (69 aşama)
+explain → kanit/explain-t2-broadcast.txt
+T2 süresi [broadcast]: 1.82, 1.46, 1.58, 1.75, 1.93 s → ort 1.71 s
+Spark UI aşamaları → kanit/spark-ui-asamalar-*.json (69 aşama)

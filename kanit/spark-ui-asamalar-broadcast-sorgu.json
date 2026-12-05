@@ -1,0 +1,968 @@
+[
+  {
+    "stage": 0,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      206.0,
+      206.0,
+      206.0,
+      206.0,
+      206.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 1,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      262.0,
+      262.0,
+      274.0,
+      274.0,
+      274.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 88222
+  },
+  {
+    "stage": 3,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      35.0,
+      59.0,
+      107.0,
+      176.0,
+      560.0
+    ],
+    "shuffle_okuma_bayt": 88222,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 5,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      1.0,
+      7.0,
+      13.0,
+      19.0,
+      51.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 6,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      67.0,
+      67.0,
+      67.0,
+      67.0,
+      67.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 7,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      926.0,
+      1454.0,
+      1469.0,
+      1496.0,
+      1498.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 9,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      1.0,
+      3.0,
+      4.0,
+      7.0,
+      27.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 10,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      226.0,
+      571.0,
+      581.0,
+      586.0,
+      590.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 12,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      64.0,
+      64.0,
+      64.0,
+      64.0,
+      64.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 14,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      70.0,
+      70.0,
+      70.0,
+      70.0,
+      70.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 17,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      63.0,
+      63.0,
+      63.0,
+      63.0,
+      63.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 21,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 25,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 30,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      16.0,
+      16.0,
+      16.0,
+      16.0,
+      16.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 32,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      3.0,
+      4.0,
+      6.0,
+      23.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 33,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 34,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      128.0,
+      541.0,
+      563.0,
+      590.0,
+      630.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 36,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      4.0,
+      4.0,
+      7.0,
+      27.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 37,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      143.0,
+      419.0,
+      474.0,
+      485.0,
+      499.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 39,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      36.0,
+      36.0,
+      36.0,
+      36.0,
+      36.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 41,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      35.0,
+      35.0,
+      35.0,
+      35.0,
+      35.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 44,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      13.0,
+      13.0,
+      13.0,
+      13.0,
+      13.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 48,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 52,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 57,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 59,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      3.0,
+      7.0,
+      20.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 60,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      11.0,
+      11.0,
+      11.0,
+      11.0,
+      11.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 61,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      98.0,
+      434.0,
+      463.0,
+      489.0,
+      518.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 63,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      3.0,
+      5.0,
+      8.0,
+      20.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 64,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      94.0,
+      366.0,
+      377.0,
+      378.0,
+      402.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 66,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      26.0,
+      26.0,
+      26.0,
+      26.0,
+      26.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 68,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      18.0,
+      18.0,
+      18.0,
+      18.0,
+      18.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 71,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 75,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 79,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 84,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 86,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      3.0,
+      7.0,
+      15.0,
+      22.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 87,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 88,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      105.0,
+      388.0,
+      405.0,
+      417.0,
+      454.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 90,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      3.0,
+      3.0,
+      7.0,
+      18.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 91,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      77.0,
+      420.0,
+      438.0,
+      456.0,
+      474.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 93,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      24.0,
+      24.0,
+      24.0,
+      24.0,
+      24.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 95,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      36.0,
+      36.0,
+      36.0,
+      36.0,
+      36.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 98,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      16.0,
+      16.0,
+      16.0,
+      16.0,
+      16.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 102,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 106,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      9.0,
+      9.0,
+      9.0,
+      9.0,
+      9.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 111,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 113,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      3.0,
+      4.0,
+      8.0,
+      35.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 114,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      11.0,
+      11.0,
+      11.0,
+      11.0,
+      11.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 115,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      97.0,
+      422.0,
+      439.0,
+      446.0,
+      483.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 117,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      3.0,
+      3.0,
+      5.0,
+      13.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 118,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      80.0,
+      404.0,
+      412.0,
+      425.0,
+      454.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 120,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 122,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      15.0,
+      15.0,
+      15.0,
+      15.0,
+      15.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 125,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 129,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 133,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 138,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 140,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      3.0,
+      7.0,
+      13.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 141,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      11.0,
+      11.0,
+      11.0,
+      11.0,
+      11.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 142,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      108.0,
+      492.0,
+      505.0,
+      524.0,
+      559.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 144,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      3.0,
+      4.0,
+      7.0,
+      20.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 145,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      167.0,
+      642.0,
+      667.0,
+      677.0,
+      689.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 147,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      43.0,
+      43.0,
+      43.0,
+      43.0,
+      43.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 149,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 152,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      18.0,
+      18.0,
+      18.0,
+      18.0,
+      18.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 156,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 160,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 165,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  }
+]

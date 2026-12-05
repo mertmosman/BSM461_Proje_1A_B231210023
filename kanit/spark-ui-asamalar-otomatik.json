@@ -1,0 +1,1416 @@
+[
+  {
+    "stage": 0,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 14,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      170.0,
+      908.0,
+      931.0,
+      947.0,
+      982.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 826
+  },
+  {
+    "stage": 2,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "shuffle_okuma_bayt": 826,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 3,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 14,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      230.0,
+      703.0,
+      713.0,
+      724.0,
+      772.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 826
+  },
+  {
+    "stage": 5,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "shuffle_okuma_bayt": 826,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 6,
+    "ad": "parquet at NativeMethodAccessorImpl.java:0",
+    "gorev": 14,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      258.0,
+      2103.0,
+      6066.0,
+      8067.0,
+      11068.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 7,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 14,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      551.0,
+      1507.0,
+      1553.0,
+      1605.0,
+      1643.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 112109004
+  },
+  {
+    "stage": 9,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 8,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      1271.0,
+      1278.0,
+      1283.0,
+      1285.0,
+      1291.0
+    ],
+    "shuffle_okuma_bayt": 112109004,
+    "shuffle_yazma_bayt": 471
+  },
+  {
+    "stage": 12,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0
+    ],
+    "shuffle_okuma_bayt": 471,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 13,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 14,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      257.0,
+      535.0,
+      552.0,
+      569.0,
+      608.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 65566
+  },
+  {
+    "stage": 15,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "shuffle_okuma_bayt": 65566,
+    "shuffle_yazma_bayt": 59
+  },
+  {
+    "stage": 18,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "shuffle_okuma_bayt": 59,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 19,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      57.0,
+      57.0,
+      58.0,
+      58.0,
+      58.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 20,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      91.0,
+      91.0,
+      97.0,
+      97.0,
+      97.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 88222
+  },
+  {
+    "stage": 22,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      30.0,
+      43.0,
+      51.0,
+      63.0,
+      308.0
+    ],
+    "shuffle_okuma_bayt": 88222,
+    "shuffle_yazma_bayt": 5528
+  },
+  {
+    "stage": 25,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0
+    ],
+    "shuffle_okuma_bayt": 5528,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 26,
+    "ad": "$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      174.0,
+      174.0,
+      174.0,
+      174.0,
+      174.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 27,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 14,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      790.0,
+      2751.0,
+      2767.0,
+      2812.0,
+      2827.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 120556555
+  },
+  {
+    "stage": 29,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 8,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      3686.0,
+      4672.0,
+      5146.0,
+      6048.0,
+      6137.0
+    ],
+    "shuffle_okuma_bayt": 120556555,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 31,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      0.0,
+      1.0,
+      3.0,
+      54.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 32,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 3,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 33,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 3,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      28.0,
+      28.0,
+      31.0,
+      35.0,
+      35.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 139007
+  },
+  {
+    "stage": 35,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      17.0,
+      32.0,
+      46.0,
+      72.0,
+      88.0
+    ],
+    "shuffle_okuma_bayt": 139007,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 36,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      315.0,
+      596.0,
+      606.0,
+      611.0,
+      619.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 708
+  },
+  {
+    "stage": 38,
+    "ad": "count at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "shuffle_okuma_bayt": 708,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 40,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      4.0,
+      11.0,
+      45.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 42,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      2.0,
+      3.0,
+      13.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 43,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      19.0,
+      19.0,
+      19.0,
+      19.0,
+      19.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 44,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      262.0,
+      726.0,
+      732.0,
+      750.0,
+      812.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 46,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      3.0,
+      6.0,
+      14.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 47,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      192.0,
+      518.0,
+      526.0,
+      538.0,
+      542.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 49,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 51,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      42.0,
+      42.0,
+      42.0,
+      42.0,
+      42.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 54,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      34.0,
+      34.0,
+      34.0,
+      34.0,
+      34.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 58,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      16.0,
+      16.0,
+      16.0,
+      16.0,
+      16.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 62,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 67,
+    "ad": "collect at /kit/is/toplu_is.py:139",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      13.0,
+      13.0,
+      13.0,
+      13.0,
+      13.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 69,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      3.0,
+      7.0,
+      20.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 70,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      9.0,
+      9.0,
+      9.0,
+      9.0,
+      9.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 71,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      96.0,
+      397.0,
+      425.0,
+      449.0,
+      455.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 73,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      3.0,
+      3.0,
+      5.0,
+      16.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 74,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      136.0,
+      372.0,
+      386.0,
+      392.0,
+      403.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 76,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 78,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      35.0,
+      35.0,
+      35.0,
+      35.0,
+      35.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 81,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      9.0,
+      9.0,
+      9.0,
+      9.0,
+      9.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 85,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 89,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 94,
+    "ad": "collect at /kit/is/toplu_is.py:143",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 95,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      17.0,
+      17.0,
+      17.0,
+      17.0,
+      17.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 96,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      13.0,
+      13.0,
+      14.0,
+      14.0,
+      14.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 2193
+  },
+  {
+    "stage": 98,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      24.0,
+      33.0,
+      43.0,
+      74.0,
+      96.0
+    ],
+    "shuffle_okuma_bayt": 2193,
+    "shuffle_yazma_bayt": 4591
+  },
+  {
+    "stage": 101,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0
+    ],
+    "shuffle_okuma_bayt": 4591,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 103,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      6.0,
+      9.0,
+      14.0,
+      19.0,
+      41.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 5555
+  },
+  {
+    "stage": 106,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      9.0,
+      9.0,
+      9.0,
+      9.0,
+      9.0
+    ],
+    "shuffle_okuma_bayt": 5555,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 108,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      6.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 109,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      218.0,
+      442.0,
+      451.0,
+      463.0,
+      465.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 88021
+  },
+  {
+    "stage": 111,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      13.0,
+      13.0,
+      13.0,
+      13.0,
+      13.0
+    ],
+    "shuffle_okuma_bayt": 88021,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 113,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "shuffle_okuma_bayt": 88021,
+    "shuffle_yazma_bayt": 4441
+  },
+  {
+    "stage": 116,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      58.0,
+      58.0,
+      58.0,
+      58.0,
+      58.0
+    ],
+    "shuffle_okuma_bayt": 4441,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 118,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      8.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 119,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 3,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 120,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 121,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 2389
+  },
+  {
+    "stage": 123,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      23.0,
+      37.0,
+      44.0,
+      55.0,
+      92.0
+    ],
+    "shuffle_okuma_bayt": 2389,
+    "shuffle_yazma_bayt": 4628
+  },
+  {
+    "stage": 126,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      9.0,
+      9.0,
+      9.0,
+      9.0,
+      9.0
+    ],
+    "shuffle_okuma_bayt": 4628,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 128,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      3.0,
+      4.0,
+      24.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 129,
+    "ad": "$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      9.0,
+      9.0,
+      9.0,
+      9.0,
+      9.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 130,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      134.0,
+      486.0,
+      498.0,
+      519.0,
+      531.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 132,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      2.0,
+      3.0,
+      8.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 133,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      84.0,
+      364.0,
+      374.0,
+      387.0,
+      398.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 135,
+    "ad": "$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      33.0,
+      33.0,
+      33.0,
+      33.0,
+      33.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 137,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      17.0,
+      17.0,
+      17.0,
+      17.0,
+      17.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 140,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 144,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 148,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 153,
+    "ad": "save at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      53.0,
+      53.0,
+      53.0,
+      53.0,
+      53.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 155,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      6.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 156,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 3,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 158,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      8.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 159,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      100.0,
+      269.0,
+      284.0,
+      288.0,
+      300.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 88021
+  },
+  {
+    "stage": 161,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "shuffle_okuma_bayt": 88021,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 163,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0
+    ],
+    "shuffle_okuma_bayt": 88021,
+    "shuffle_yazma_bayt": 4441
+  },
+  {
+    "stage": 166,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "shuffle_okuma_bayt": 4441,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 167,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 168,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      101.0,
+      354.0,
+      369.0,
+      385.0,
+      386.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 358933
+  },
+  {
+    "stage": 170,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      2.0,
+      2.0,
+      12.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 171,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      65.0,
+      273.0,
+      288.0,
+      292.0,
+      302.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 294065
+  },
+  {
+    "stage": 173,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "shuffle_okuma_bayt": 358933,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 175,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      15.0,
+      15.0,
+      15.0,
+      15.0,
+      15.0
+    ],
+    "shuffle_okuma_bayt": 294065,
+    "shuffle_yazma_bayt": 12518
+  },
+  {
+    "stage": 178,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0
+    ],
+    "shuffle_okuma_bayt": 12518,
+    "shuffle_yazma_bayt": 5660
+  },
+  {
+    "stage": 182,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 186,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "shuffle_okuma_bayt": 5660,
+    "shuffle_yazma_bayt": 8248
+  },
+  {
+    "stage": 191,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "shuffle_okuma_bayt": 8248,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 193,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 50,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      2.0,
+      2.0,
+      10.0,
+      23.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 194,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      9.0,
+      9.0,
+      9.0,
+      9.0,
+      9.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 195,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      115.0,
+      322.0,
+      331.0,
+      336.0,
+      343.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 29053
+  },
+  {
+    "stage": 197,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      9.0,
+      9.0,
+      9.0,
+      9.0,
+      9.0
+    ],
+    "shuffle_okuma_bayt": 29053,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 199,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "shuffle_okuma_bayt": 29053,
+    "shuffle_yazma_bayt": 2170
+  },
+  {
+    "stage": 202,
+    "ad": "collect at /kit/is/toplu_is.py:157",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0
+    ],
+    "shuffle_okuma_bayt": 2170,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 203,
+    "ad": "$anonfun$recordDeltaOperationInternal$1 at DatabricksLogging",
+    "gorev": 12,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      22.0,
+      22.0,
+      22.0,
+      110.0,
+      110.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 204,
+    "ad": "showString at NativeMethodAccessorImpl.java:0",
+    "gorev": 1,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  },
+  {
+    "stage": 205,
+    "ad": "showString at NativeMethodAccessorImpl.java:0",
+    "gorev": 2,
+    "sure_ms_dagilim_min_p25_p50_p75_max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "shuffle_okuma_bayt": 0,
+    "shuffle_yazma_bayt": 0
+  }
+]

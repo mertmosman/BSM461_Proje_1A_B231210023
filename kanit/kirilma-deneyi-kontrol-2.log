@@ -1,0 +1,100 @@
+{
+ "konu": "sensorler-kirilma",
+ "etiket": "kirilma",
+ "ham_mesaj": 59169,
+ "tekil_olay": 59045,
+ "tekrar_mesaj": 124,
+ "bolum_mesaj": {
+  "0": 10087,
+  "1": 9675,
+  "2": 11990,
+  "3": 10228,
+  "4": 7354,
+  "5": 9835
+ },
+ "bolum_en_dolu_div_ort": 1.216,
+ "gec_1s_ustu": 2951,
+ "gec_oran": 0.04998,
+ "gec_s_yuzdelik_gec_olanlar": {
+  "p50": 930.943,
+  "p95": 1706.161,
+  "p99": 1781.503,
+  "p100": 1799.669
+ },
+ "gec_120s_ustu": 2801,
+ "gec_1800s_ustu": 0,
+ "sayim_30dk": {
+  "sayilan": 59045,
+  "sayima_girmeyen": 0,
+  "sayima_girmeyen_oran": 0.0,
+  "ham_mesaja_gore_fark": 124,
+  "fazla_sayilan_grup": 0,
+  "eksik_sayilan_grup": 0,
+  "grup": 3315
+ },
+ "A1": {
+  "uyari_mesaj": 149,
+  "tekil_uyari": 149,
+  "kaynakta_tekil_anomali": 149,
+  "uyarisi_olmayan_anomali": 0,
+  "gecikme_s": {
+   "p50": 201.786,
+   "p95": 338.082,
+   "p99": 349.063,
+   "p100": 350.067
+  },
+  "gecikme_5s_ustu": 104,
+  "ilk_30s_sonrasi_gecikme_s": {
+   "p50": 224.835,
+   "p95": 339.073,
+   "p99": 349.063,
+   "p100": 350.067
+  },
+  "dakika_bazinda": {
+   "0": {
+    "n": 37,
+    "p50": 1.03,
+    "max": 9.33,
+    "5s_ustu": 5
+   },
+   "1": {
+    "n": 30,
+    "p50": 327.04,
+    "max": 350.07,
+    "5s_ustu": 17
+   },
+   "2": {
+    "n": 26,
+    "p50": 293.49,
+    "max": 323.05,
+    "5s_ustu": 26
+   },
+   "3": {
+    "n": 31,
+    "p50": 233.86,
+    "max": 264.92,
+    "5s_ustu": 31
+   },
+   "4": {
+    "n": 25,
+    "p50": 172.74,
+    "max": 201.79,
+    "5s_ustu": 25
+   }
+  }
+ },
+ "A2": {
+  "esik_s": 15,
+  "gercek_sessizlik": 1,
+  "gercek_sessizlik_60s_ustu": 0,
+  "tespit": 1,
+  "dogru_tespit": 1,
+  "yanlis_alarm": 0,
+  "kacan": 0,
+  "kacan_ornek": [],
+  "tespit_gecikmesi_s_son_olcumden": {
+   "p50": 170.97,
+   "max": 170.97
+  }
+ }
+}

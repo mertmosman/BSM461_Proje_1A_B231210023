@@ -1,0 +1,91 @@
+{
+  "konu": "sensorler-durumsuz",
+  "etiket": "durumsuz",
+  "ham_mesaj": 59266,
+  "tekil_olay": 59152,
+  "tekrar_mesaj": 114,
+  "bolum_mesaj": {
+    "0": 10038,
+    "1": 9551,
+    "2": 11981,
+    "3": 10611,
+    "4": 7315,
+    "5": 9770
+  },
+  "bolum_en_dolu_div_ort": 1.213,
+  "gec_1s_ustu": 2967,
+  "gec_oran": 0.05016,
+  "gec_s_yuzdelik_gec_olanlar": {
+    "p50": 948.978,
+    "p95": 1715.267,
+    "p99": 1783.547,
+    "p100": 1799.525
+  },
+  "gec_120s_ustu": 2830,
+  "gec_1800s_ustu": 0,
+  "A1": {
+    "uyari_mesaj": 1639,
+    "tekil_uyari": 1635,
+    "kaynakta_tekil_anomali": 1635,
+    "uyarisi_olmayan_anomali": 0,
+    "gecikme_s": {
+      "p50": 1.026,
+      "p95": 2.125,
+      "p99": 7.142,
+      "p100": 10.143
+    },
+    "gecikme_5s_ustu": 37,
+    "ilk_30s_sonrasi_gecikme_s": {
+      "p50": 1.026,
+      "p95": 1.951,
+      "p99": 2.719,
+      "p100": 2.94
+    },
+    "dakika_bazinda": {
+      "0": {
+        "n": 326,
+        "p50": 1.02,
+        "max": 10.14,
+        "5s_ustu": 37
+      },
+      "1": {
+        "n": 332,
+        "p50": 0.83,
+        "max": 1.88,
+        "5s_ustu": 0
+      },
+      "2": {
+        "n": 332,
+        "p50": 1.03,
+        "max": 2.57,
+        "5s_ustu": 0
+      },
+      "3": {
+        "n": 305,
+        "p50": 1.03,
+        "max": 2.94,
+        "5s_ustu": 0
+      },
+      "4": {
+        "n": 344,
+        "p50": 1.03,
+        "max": 2.72,
+        "5s_ustu": 0
+      }
+    }
+  },
+  "A2": {
+    "esik_s": 15,
+    "gercek_sessizlik": 1,
+    "gercek_sessizlik_60s_ustu": 1,
+    "tespit": 1,
+    "dogru_tespit": 1,
+    "yanlis_alarm": 0,
+    "kacan": 0,
+    "kacan_ornek": [],
+    "tespit_gecikmesi_s_son_olcumden": {
+      "p50": 17.62,
+      "max": 17.62
+    }
+  }
+}

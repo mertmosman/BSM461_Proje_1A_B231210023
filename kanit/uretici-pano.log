@@ -1,0 +1,35 @@
+%4|1796402674.723|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:29092/1: Broker: Coordinator load in progress: retrying
+→ Kafka 'sensorler-pano' · acks=all · idempotent=açık
+→ Kafka 'sensorler-pano' konusuna saniyede ~200 olay · geç oranı 0.05 (en fazla 30 dk) · Ctrl+C ile dur
+  194 olay gönderildi
+  2.167 olay gönderildi
+  4.126 olay gönderildi
+  6.101 olay gönderildi
+  8.068 olay gönderildi
+  10.038 olay gönderildi
+  12.004 olay gönderildi
+  12.198 olay gönderildi
+  14.167 olay gönderildi
+  16.135 olay gönderildi
+  18.103 olay gönderildi
+  20.076 olay gönderildi
+  22.051 olay gönderildi
+  24.022 olay gönderildi
+  26.181 olay gönderildi
+  28.148 olay gönderildi
+  30.117 olay gönderildi
+  32.080 olay gönderildi
+  34.044 olay gönderildi
+  36.023 olay gönderildi
+  38.184 olay gönderildi
+  40.155 olay gönderildi
+  42.127 olay gönderildi
+  44.092 olay gönderildi
+  46.053 olay gönderildi
+  48.023 olay gönderildi
+  50.189 olay gönderildi
+  52.156 olay gönderildi
+  54.122 olay gönderildi
+  56.088 olay gönderildi
+  58.049 olay gönderildi
+✓ toplam 59.025 olay

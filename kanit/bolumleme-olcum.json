@@ -1,0 +1,159 @@
+{
+  "satir": 3000000,
+  "bolum_sayisi": 8,
+  "adaylar": {
+    "sensor_id": {
+      "farkli_deger": 201,
+      "en_buyuk_anahtar": {
+        "sensor_id": "sensor-045"
+      },
+      "en_buyuk_pay_yuzde": 0.52,
+      "bolumler": [
+        307223,
+        377952,
+        495221,
+        274443,
+        301772,
+        399094,
+        390257,
+        454038
+      ],
+      "en_dolu_bolu_ort": 1.321,
+      "en_bos_bolu_ort": 0.732,
+      "bos_bolum": 0
+    },
+    "bolge": {
+      "farkli_deger": 8,
+      "en_buyuk_anahtar": {
+        "bolge": "Akdeniz"
+      },
+      "en_buyuk_pay_yuzde": 14.509,
+      "bolumler": [
+        0,
+        1286700,
+        1241,
+        852125,
+        0,
+        0,
+        425402,
+        434532
+      ],
+      "en_dolu_bolu_ort": 3.431,
+      "en_bos_bolu_ort": 0.0,
+      "bos_bolum": 3
+    },
+    "tarih": {
+      "farkli_deger": 14,
+      "en_buyuk_anahtar": {
+        "tarih": "2026-12-03"
+      },
+      "en_buyuk_pay_yuzde": 7.143,
+      "bolumler": [
+        857150,
+        428570,
+        0,
+        214285,
+        214285,
+        642855,
+        428570,
+        214285
+      ],
+      "en_dolu_bolu_ort": 2.286,
+      "en_bos_bolu_ort": 0.0,
+      "bos_bolum": 1
+    },
+    "sensor_id+tarih": {
+      "farkli_deger": 2814,
+      "en_buyuk_anahtar": {
+        "sensor_id": "sensor-192",
+        "tarih": "2026-11-26"
+      },
+      "en_buyuk_pay_yuzde": 0.04,
+      "bolumler": [
+        374964,
+        352368,
+        389067,
+        382431,
+        363970,
+        397979,
+        377087,
+        362134
+      ],
+      "en_dolu_bolu_ort": 1.061,
+      "en_bos_bolu_ort": 0.94,
+      "bos_bolum": 0
+    },
+    "bolge+tarih": {
+      "farkli_deger": 112,
+      "en_buyuk_anahtar": {
+        "bolge": "Akdeniz",
+        "tarih": "2026-12-01"
+      },
+      "en_buyuk_pay_yuzde": 1.049,
+      "bolumler": [
+        488825,
+        243956,
+        397357,
+        611094,
+        368152,
+        336994,
+        279200,
+        274422
+      ],
+      "en_dolu_bolu_ort": 1.63,
+      "en_bos_bolu_ort": 0.651,
+      "bos_bolum": 0
+    },
+    "bolge+saat (bileşik)": {
+      "farkli_deger": 192,
+      "en_buyuk_anahtar": {
+        "bolge": "Karadeniz",
+        "saat": "22"
+      },
+      "en_buyuk_pay_yuzde": 0.613,
+      "bolumler": [
+        375930,
+        432077,
+        374750,
+        460723,
+        411623,
+        322021,
+        340159,
+        282717
+      ],
+      "en_dolu_bolu_ort": 1.229,
+      "en_bos_bolu_ort": 0.754,
+      "bos_bolum": 0
+    },
+    "bolge+tuz4 (tuzlama)": {
+      "farkli_deger": 32,
+      "en_buyuk_anahtar": {
+        "bolge": "İç Anadolu",
+        "tuz": "1"
+      },
+      "en_buyuk_pay_yuzde": 3.632,
+      "bolumler": [
+        754159,
+        217766,
+        108704,
+        641905,
+        533350,
+        210321,
+        108854,
+        424941
+      ],
+      "en_dolu_bolu_ort": 2.011,
+      "en_bos_bolu_ort": 0.29,
+      "bos_bolum": 0
+    }
+  },
+  "tekrar": {
+    "satir_tekrarli": 3000000,
+    "satir_tekil": 2994088,
+    "fazladan": 5912,
+    "sayimi_degisen_sensor": 200,
+    "sensor_basina_en_fazla_fark": 46,
+    "anomali_tekrarli": 12191,
+    "anomali_tekil": 12168
+  }
+}

@@ -1,0 +1,222 @@
+== Physical Plan ==
+AdaptiveSparkPlan (35)
++- Sort (34)
+   +- Exchange (33)
+      +- Project (32)
+         +- HashAggregate (31)
+            +- Exchange (30)
+               +- HashAggregate (29)
+                  +- Project (28)
+                     +- SortMergeJoin Inner (27)
+                        :- Sort (12)
+                        :  +- Exchange (11)
+                        :     +- HashAggregate (10)
+                        :        +- Exchange (9)
+                        :           +- HashAggregate (8)
+                        :              +- Project (7)
+                        :                 +- BroadcastHashJoin Inner BuildRight (6)
+                        :                    :- Filter (2)
+                        :                    :  +- Scan parquet  (1)
+                        :                    +- BroadcastExchange (5)
+                        :                       +- Filter (4)
+                        :                          +- Scan csv  (3)
+                        +- Sort (26)
+                           +- ObjectHashAggregate (25)
+                              +- Exchange (24)
+                                 +- ObjectHashAggregate (23)
+                                    +- HashAggregate (22)
+                                       +- Exchange (21)
+                                          +- HashAggregate (20)
+                                             +- Project (19)
+                                                +- BroadcastHashJoin Inner BuildRight (18)
+                                                   :- Filter (14)
+                                                   :  +- Scan parquet  (13)
+                                                   +- BroadcastExchange (17)
+                                                      +- Filter (16)
+                                                         +- Scan csv  (15)
+
+
+(1) Scan parquet 
+Output [3]: [sensor_id#1943, anomali#1953, tarih#1949]
+Batched: true
+Location: PreparedDeltaFileIndex [s3a://tablolar/iot_olcum]
+PartitionFilters: [isnotnull(tarih#1949)]
+PushedFilters: [IsNotNull(sensor_id)]
+ReadSchema: struct<sensor_id:string,anomali:boolean>
+
+(2) Filter
+Input [3]: [sensor_id#1943, anomali#1953, tarih#1949]
+Condition : isnotnull(sensor_id#1943)
+
+(3) Scan csv 
+Output [3]: [sensor_id#0, model#2, kurulum_yili#3]
+Batched: false
+Location: InMemoryFileIndex [s3a://ham/boyut/iot/sensorler.csv]
+PushedFilters: [IsNotNull(sensor_id)]
+ReadSchema: struct<sensor_id:string,model:string,kurulum_yili:int>
+
+(4) Filter
+Input [3]: [sensor_id#0, model#2, kurulum_yili#3]
+Condition : isnotnull(sensor_id#0)
+
+(5) BroadcastExchange
+Input [3]: [sensor_id#0, model#2, kurulum_yili#3]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=858]
+
+(6) BroadcastHashJoin
+Left keys [1]: [sensor_id#1943]
+Right keys [1]: [sensor_id#0]
+Join type: Inner
+Join condition: None
+
+(7) Project
+Output [5]: [sensor_id#1943, tarih#1949, anomali#1953, model#2, kurulum_yili#3]
+Input [6]: [sensor_id#1943, anomali#1953, tarih#1949, sensor_id#0, model#2, kurulum_yili#3]
+
+(8) HashAggregate
+Input [5]: [sensor_id#1943, tarih#1949, anomali#1953, model#2, kurulum_yili#3]
+Keys [4]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949]
+Functions [2]: [partial_count(1), partial_sum(cast(anomali#1953 as int))]
+Aggregate Attributes [2]: [count#2168L, sum#2169L]
+Results [6]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949, count#2170L, sum#2171L]
+
+(9) Exchange
+Input [6]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949, count#2170L, sum#2171L]
+Arguments: hashpartitioning(sensor_id#1943, model#2, kurulum_yili#3, tarih#1949, 8), ENSURE_REQUIREMENTS, [plan_id=863]
+
+(10) HashAggregate
+Input [6]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949, count#2170L, sum#2171L]
+Keys [4]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949]
+Functions [2]: [count(1), sum(cast(anomali#1953 as int))]
+Aggregate Attributes [2]: [count(1)#2004L, sum(cast(anomali#1953 as int))#2006L]
+Results [6]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949, count(1)#2004L AS n#2005L, sum(cast(anomali#1953 as int))#2006L AS a#2007L]
+
+(11) Exchange
+Input [6]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949, n#2005L, a#2007L]
+Arguments: hashpartitioning(tarih#1949, 8), ENSURE_REQUIREMENTS, [plan_id=878]
+
+(12) Sort
+Input [6]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949, n#2005L, a#2007L]
+Arguments: [tarih#1949 ASC NULLS FIRST], false, 0
+
+(13) Scan parquet 
+Output [2]: [sensor_id#2024, tarih#2030]
+Batched: true
+Location: PreparedDeltaFileIndex [s3a://tablolar/iot_olcum]
+PartitionFilters: [isnotnull(tarih#2030)]
+PushedFilters: [IsNotNull(sensor_id)]
+ReadSchema: struct<sensor_id:string>
+
+(14) Filter
+Input [2]: [sensor_id#2024, tarih#2030]
+Condition : isnotnull(sensor_id#2024)
+
+(15) Scan csv 
+Output [3]: [sensor_id#2035, model#2037, kurulum_yili#2038]
+Batched: false
+Location: InMemoryFileIndex [s3a://ham/boyut/iot/sensorler.csv]
+PushedFilters: [IsNotNull(sensor_id)]
+ReadSchema: struct<sensor_id:string,model:string,kurulum_yili:int>
+
+(16) Filter
+Input [3]: [sensor_id#2035, model#2037, kurulum_yili#2038]
+Condition : isnotnull(sensor_id#2035)
+
+(17) BroadcastExchange
+Input [3]: [sensor_id#2035, model#2037, kurulum_yili#2038]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=865]
+
+(18) BroadcastHashJoin
+Left keys [1]: [sensor_id#2024]
+Right keys [1]: [sensor_id#2035]
+Join type: Inner
+Join condition: None
+
+(19) Project
+Output [4]: [sensor_id#2024, tarih#2030, model#2037, kurulum_yili#2038]
+Input [5]: [sensor_id#2024, tarih#2030, sensor_id#2035, model#2037, kurulum_yili#2038]
+
+(20) HashAggregate
+Input [4]: [sensor_id#2024, tarih#2030, model#2037, kurulum_yili#2038]
+Keys [4]: [sensor_id#2024, model#2037, kurulum_yili#2038, tarih#2030]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#2168L]
+Results [5]: [sensor_id#2024, model#2037, kurulum_yili#2038, tarih#2030, count#2170L]
+
+(21) Exchange
+Input [5]: [sensor_id#2024, model#2037, kurulum_yili#2038, tarih#2030, count#2170L]
+Arguments: hashpartitioning(sensor_id#2024, model#2037, kurulum_yili#2038, tarih#2030, 8), ENSURE_REQUIREMENTS, [plan_id=870]
+
+(22) HashAggregate
+Input [5]: [sensor_id#2024, model#2037, kurulum_yili#2038, tarih#2030, count#2170L]
+Keys [4]: [sensor_id#2024, model#2037, kurulum_yili#2038, tarih#2030]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#2004L]
+Results [2]: [tarih#2030, count(1)#2004L AS n#2005L]
+
+(23) ObjectHashAggregate
+Input [2]: [tarih#2030, n#2005L]
+Keys [1]: [tarih#2030]
+Functions [1]: [partial_percentile_approx(n#2005L, 0.5, 10000, 0, 0)]
+Aggregate Attributes [1]: [buf#2172]
+Results [2]: [tarih#2030, buf#2173]
+
+(24) Exchange
+Input [2]: [tarih#2030, buf#2173]
+Arguments: hashpartitioning(tarih#2030, 8), ENSURE_REQUIREMENTS, [plan_id=874]
+
+(25) ObjectHashAggregate
+Input [2]: [tarih#2030, buf#2173]
+Keys [1]: [tarih#2030]
+Functions [1]: [percentile_approx(n#2005L, 0.5, 10000, 0, 0)]
+Aggregate Attributes [1]: [percentile_approx(n#2005L, 0.5, 10000, 0, 0)#2021L]
+Results [2]: [tarih#2030, percentile_approx(n#2005L, 0.5, 10000, 0, 0)#2021L AS gun_medyan#2020L]
+
+(26) Sort
+Input [2]: [tarih#2030, gun_medyan#2020L]
+Arguments: [tarih#2030 ASC NULLS FIRST], false, 0
+
+(27) SortMergeJoin
+Left keys [1]: [tarih#1949]
+Right keys [1]: [tarih#2030]
+Join type: Inner
+Join condition: None
+
+(28) Project
+Output [6]: [sensor_id#1943, model#2, kurulum_yili#3, n#2005L, a#2007L, gun_medyan#2020L]
+Input [8]: [sensor_id#1943, model#2, kurulum_yili#3, tarih#1949, n#2005L, a#2007L, tarih#2030, gun_medyan#2020L]
+
+(29) HashAggregate
+Input [6]: [sensor_id#1943, model#2, kurulum_yili#3, n#2005L, a#2007L, gun_medyan#2020L]
+Keys [3]: [sensor_id#1943, model#2, kurulum_yili#3]
+Functions [3]: [partial_sum(n#2005L), partial_sum(gun_medyan#2020L), partial_sum(a#2007L)]
+Aggregate Attributes [3]: [sum#2162L, sum#2163L, sum#2164L]
+Results [6]: [sensor_id#1943, model#2, kurulum_yili#3, sum#2165L, sum#2166L, sum#2167L]
+
+(30) Exchange
+Input [6]: [sensor_id#1943, model#2, kurulum_yili#3, sum#2165L, sum#2166L, sum#2167L]
+Arguments: hashpartitioning(sensor_id#1943, model#2, kurulum_yili#3, 8), ENSURE_REQUIREMENTS, [plan_id=885]
+
+(31) HashAggregate
+Input [6]: [sensor_id#1943, model#2, kurulum_yili#3, sum#2165L, sum#2166L, sum#2167L]
+Keys [3]: [sensor_id#1943, model#2, kurulum_yili#3]
+Functions [3]: [sum(n#2005L), sum(gun_medyan#2020L), sum(a#2007L)]
+Aggregate Attributes [3]: [sum(n#2005L)#2055L, sum(gun_medyan#2020L)#2057L, sum(a#2007L)#2059L]
+Results [6]: [sensor_id#1943, model#2, kurulum_yili#3, sum(n#2005L)#2055L AS olcum_sayisi#2056L, sum(gun_medyan#2020L)#2057L AS beklenen#2058L, sum(a#2007L)#2059L AS anomali_sayisi#2060L]
+
+(32) Project
+Output [8]: [sensor_id#1943, model#2, kurulum_yili#3, olcum_sayisi#2056L, beklenen#2058L, anomali_sayisi#2060L, round((1.0 - (cast(olcum_sayisi#2056L as double) / cast(beklenen#2058L as double))), 4) AS kayip_orani#2067, round((cast(anomali_sayisi#2060L as double) / cast(olcum_sayisi#2056L as double)), 5) AS anomali_orani#2075]
+Input [6]: [sensor_id#1943, model#2, kurulum_yili#3, olcum_sayisi#2056L, beklenen#2058L, anomali_sayisi#2060L]
+
+(33) Exchange
+Input [8]: [sensor_id#1943, model#2, kurulum_yili#3, olcum_sayisi#2056L, beklenen#2058L, anomali_sayisi#2060L, kayip_orani#2067, anomali_orani#2075]
+Arguments: rangepartitioning(kayip_orani#2067 DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=889]
+
+(34) Sort
+Input [8]: [sensor_id#1943, model#2, kurulum_yili#3, olcum_sayisi#2056L, beklenen#2058L, anomali_sayisi#2060L, kayip_orani#2067, anomali_orani#2075]
+Arguments: [kayip_orani#2067 DESC NULLS LAST], true, 0
+
+(35) AdaptiveSparkPlan
+Output [8]: [sensor_id#1943, model#2, kurulum_yili#3, olcum_sayisi#2056L, beklenen#2058L, anomali_sayisi#2060L, kayip_orani#2067, anomali_orani#2075]
+Arguments: isFinalPlan=false
+

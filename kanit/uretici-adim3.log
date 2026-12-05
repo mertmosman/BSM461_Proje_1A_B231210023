@@ -1,0 +1,41 @@
+﻿docker : %4|1796386017.778|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:
+29092/1: Broker: Coordinator load in progress: retrying
+At line:1 char:396
++ ... NG="utf-8"; docker compose exec -T araclar python araclar/uretici.py  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (%4|1796386017.7...gress: retrying:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+→ Kafka 'sensorler' · acks=all · idempotent=açık
+→ Kafka 'sensorler' konusuna saniyede ~200 olay · geç oranı 0.05 (en fazla 30 dk) · Ctrl+C ile dur
+  192 olay gönderildi
+  2.164 olay gönderildi
+  4.134 olay gönderildi
+  6.103 olay gönderildi
+  8.069 olay gönderildi
+  10.031 olay gönderildi
+  12.190 olay gönderildi
+  14.158 olay gönderildi
+  16.124 olay gönderildi
+  18.090 olay gönderildi
+  20.066 olay gönderildi
+  22.036 olay gönderildi
+  24.191 olay gönderildi
+  26.158 olay gönderildi
+  28.112 olay gönderildi
+  30.084 olay gönderildi
+  32.052 olay gönderildi
+  34.009 olay gönderildi
+  36.179 olay gönderildi
+  38.147 olay gönderildi
+  40.126 olay gönderildi
+  42.096 olay gönderildi
+  44.065 olay gönderildi
+  46.021 olay gönderildi
+  48.186 olay gönderildi
+  50.162 olay gönderildi
+  52.120 olay gönderildi
+  54.090 olay gönderildi
+  56.050 olay gönderildi
+  58.029 olay gönderildi
+✓ toplam 59.004 olay

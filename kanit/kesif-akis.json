@@ -1,0 +1,100 @@
+{
+  "olculme_zamani": "2026-12-04T12:12:14+00:00",
+  "konu": "sensorler",
+  "toplam_mesaj": 59138,
+  "kafka_zaman_araligi_s": 300.0,
+  "gozlenen_hiz_mesaj_s": 197.2,
+  "olay_bayt": {
+    "ort": 142.6,
+    "medyan": 143.0,
+    "p95": 147,
+    "max": 147
+  },
+  "tekrar": {
+    "tekrarlanan_farkli_mesaj": 134,
+    "fazladan_mesaj": 134,
+    "oran_yuzde": 0.227
+  },
+  "kirli": {
+    "kirli_kayit": 118,
+    "oran_yuzde": 0.2,
+    "eksik_alan": {
+      "nem": 15,
+      "sicaklik": 12,
+      "sensor_id": 7,
+      "titresim": 11,
+      "bolge": 13
+    },
+    "bos_deger": {
+      "sensor_id": 14,
+      "titresim": 6,
+      "sicaklik": 21,
+      "bolge": 10,
+      "nem": 9
+    },
+    "json_cozulemeyen": 0
+  },
+  "gec": {
+    "esik_s": 1.0,
+    "gec_olay": 2893,
+    "oran_yuzde": 4.892,
+    "gec_gecikme_s": {
+      "min": 30.7,
+      "p50": 918.5,
+      "p90": 1617.6,
+      "p98": 1764.4,
+      "max": 1799.9
+    },
+    "zamaninda_gecikme_ms_p99": 1.0
+  },
+  "carpiklik": {
+    "kafka_bolum_sayisi": 3,
+    "kafka_bolum_dagilimi": {
+      "0": 20298,
+      "1": 17110,
+      "2": 21730
+    },
+    "kafka_en_dolu_bolu_ort": 1.102,
+    "sensor_id": {
+      "farkli_anahtar": 200,
+      "en_buyuk_anahtar": "sensor-178",
+      "en_buyuk_pay_yuzde": 0.589,
+      "ilk5_pay_yuzde": 2.889,
+      "anahtar_basina_min": 140,
+      "anahtar_basina_ort": 295.6,
+      "anahtar_basina_max": 348,
+      "8_bolum_en_dolu_bolu_ort": 1.065,
+      "8_bolum_dagilimi": [
+        7490,
+        7629,
+        7116,
+        7287,
+        7189,
+        6917,
+        7619,
+        7870
+      ]
+    },
+    "bolge": {
+      "farkli_anahtar": 7,
+      "en_buyuk_anahtar": "Akdeniz",
+      "en_buyuk_pay_yuzde": 14.589,
+      "ilk5_pay_yuzde": 71.916,
+      "anahtar_basina_min": 8280,
+      "anahtar_basina_ort": 8445.0,
+      "anahtar_basina_max": 8624,
+      "8_bolum_en_dolu_bolu_ort": 2.291,
+      "8_bolum_dagilimi": [
+        8624,
+        8523,
+        0,
+        8435,
+        8322,
+        0,
+        16931,
+        8280
+      ]
+    }
+  },
+  "sensor_sayisi_gorulen": 200
+}

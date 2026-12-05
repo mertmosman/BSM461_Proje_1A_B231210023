@@ -1,0 +1,4 @@
+﻿toplam satır: 3,000,000  · 8 bölüm · ideal bölüm: 375,000 satır
+bolge+tuz8 (tuzlama)         farklı=    64  en büyük pay=%1.825   en dolu÷ort=1.436  boş bölüm=0  [538416, 216781, 373861, 533504, 537996, 214062, 213327, 372053]
+bolge+tuz16 (tuzlama)        farklı=   128  en büyük pay=%0.918   en dolu÷ort=1.212  boş bölüm=0  [429700, 353092, 374978, 450879, 454513, 323244, 321494, 292100]
+bolge+tuz32 (tuzlama)        farklı=   256  en büyük pay=%0.462   en dolu÷ort=1.275  boş bölüm=0  [321023, 418630, 414042, 478256, 416398, 308754, 336714, 306183]

@@ -1,0 +1,20 @@
+﻿Girdiler
+  ortalama hız      : 200.0 olay/s   (senaryo kartı)
+  tepe çarpanı      : ×2         (senaryo kartı)
+  saklama süresi    : 30 gün        (senaryo kartı)
+  olay başına bayt  : 142.6 B        (--bayt ile verildi)
+  JSON/Parquet oranı: 11.77           (Adım 6 ölçümü)
+
+                                   1×           10×           100×
+-------------------------  ----------  ------------  -------------
+Ortalama hız               200 olay/s  2,000 olay/s  20,000 olay/s
+Tepe hız                   400 olay/s  4,000 olay/s  40,000 olay/s
+Ortalama yazma bandı       28.52 KB/s   285.20 KB/s      2.85 MB/s
+Tepe yazma bandı           57.04 KB/s   570.40 KB/s      5.70 MB/s
+Günlük olay                17,280,000   172,800,000  1,728,000,000
+Günlük ham (JSON)             2.46 GB      24.64 GB      246.41 GB
+Toplam ham, 30 gün (JSON)    73.92 GB     739.24 GB        7.39 TB
+Toplam, 30 gün (Parquet)      6.28 GB      62.81 GB      628.07 GB
+
+Not: 1 GB = 10^9 B. Tek makine / dağıtık kararı için H1 eşik tablosuyla karşılaştırın.
+kanit/olcumler.csv'ye eklendi.

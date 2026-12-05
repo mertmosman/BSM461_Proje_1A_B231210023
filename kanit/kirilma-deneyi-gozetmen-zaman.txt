@@ -1,0 +1,27 @@
+17:50:32 UTC  deney kirilma2: üretim 300s, kesme 90. s, kapalı 90s, gözetmen 1
+17:50:37 UTC  üretici başladı
+17:50:37 UTC  akış işi başladı
+17:50:37 UTC  GÖZETMEN: akış işi #1 başlıyor (--sure 360)
+bsm461-araclar Up 44 minutes
+bsm461-kafka Up 33 minutes (healthy)
+bsm461-mongo Up 45 minutes
+bsm461-s3 Up 45 minutes (healthy)
+bsm461-spark Up 44 minutes
+17:52:08 UTC  KAFKA DURDURULUYOR (docker compose stop kafka)
+17:52:09 UTC  kafka durdu
+17:52:24 UTC  kapalı +15s · üretici son satır: %3|1796406738.294|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': · akış çalışıyor
+17:52:40 UTC  kapalı +30s · üretici son satır: %3|1796406738.294|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': · akış çalışıyor
+17:52:55 UTC  kapalı +45s · üretici son satır: %3|1796406767.215|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': · akış çalışıyor
+17:53:10 UTC  kapalı +60s · üretici son satır: %3|1796406767.215|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': · akış çalışıyor
+17:53:10 UTC  GÖZETMEN: akış işi #1 çıktı, kod 3 · SORGU DUSTU 17:53:09 susan: An exception was raised by the Python Proxy. Return Message: Traceback (most recent call last):
+17:53:21 UTC  GÖZETMEN: akış işi #2 başlıyor (--sure 197)
+17:53:25 UTC  kapalı +75s · üretici son satır: %3|1796406801.175|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': · akış çalışıyor
+17:53:40 UTC  kapalı +90s · üretici son satır: %3|1796406801.175|FAIL|rdkafka#producer-1| [thrd:kafka:29092/bootstrap]: kafka:29092/1: Failed to resolve 'kafka:29092': · akış çalışıyor
+17:53:40 UTC  KAFKA BAŞLATILIYOR (docker compose start kafka)
+17:53:41 UTC  GÖZETMEN: akış işi #2 çıktı, kod 3 · SORGU DUSTU 17:53:40 susan: An exception was raised by the Python Proxy. Return Message: Traceback (most recent call last):
+17:53:51 UTC  GÖZETMEN: akış işi #3 başlıyor (--sure 166)
+17:53:55 UTC  kafka yanıt veriyor
+17:55:38 UTC  üretici bitti: ✓ toplam 58.984 olay
+17:57:07 UTC  GÖZETMEN: akış işi #3 çıktı, kod 0 · 
+17:57:07 UTC  akış işi bitti
+17:57:31 UTC  kontrol bitti
