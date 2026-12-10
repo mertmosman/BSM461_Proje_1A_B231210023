@@ -1,0 +1,12 @@
+temizleme: {"ham": 3000000, "karantina_sensor_id_yok": 1189, "tekrar_atilan": 5943, "bolge_duzeltilen": 1206, "olcum_degeri_eksik_tutulan": 3542, "temiz": 2992868, "sure_s": 29.1}
+explain → kanit/explain-t2-otomatik.txt
+T2 süresi [otomatik]: 1.23 s → ort 1.23 s
+Delta: s3a://tablolar/iot_t1_bolge_saat s3a://tablolar/iot_t2_sensor_saglik · CSV: /kanit/sonuc
++-------+-------------------+---------+
+|version|timestamp          |operation|
++-------+-------------------+---------+
+|0      |2026-12-10 19:43:35|WRITE    |
++-------+-------------------+---------+
+
+Spark UI aşamaları → kanit/spark-ui-asamalar-*.json (85 aşama)
+toplam sure: 47 s

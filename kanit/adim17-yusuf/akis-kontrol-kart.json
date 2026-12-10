@@ -1,0 +1,109 @@
+{
+  "konu": "sensorler-kart",
+  "etiket": "kart",
+  "ham_mesaj": 59156,
+  "tekil_olay": 59024,
+  "tekrar_mesaj": 132,
+  "bolum_mesaj": {
+    "0": 10067,
+    "1": 9706,
+    "2": 12056,
+    "3": 10483,
+    "4": 7374,
+    "5": 9470
+  },
+  "bolum_en_dolu_div_ort": 1.223,
+  "gec_1s_ustu": 2946,
+  "gec_oran": 0.04991,
+  "gec_s_yuzdelik_gec_olanlar": {
+    "p50": 931.505,
+    "p95": 1713.669,
+    "p99": 1784.361,
+    "p100": 1799.927
+  },
+  "gec_120s_ustu": 2793,
+  "gec_1800s_ustu": 0,
+  "sayim_30dk": {
+    "sayilan": 59024,
+    "sayima_girmeyen": 0,
+    "sayima_girmeyen_oran": 0.0,
+    "ham_mesaja_gore_fark": 132,
+    "fazla_sayilan_grup": 0,
+    "eksik_sayilan_grup": 0,
+    "grup": 3356
+  },
+  "sayim_2dk": {
+    "sayilan": 56454,
+    "sayima_girmeyen": 2570,
+    "sayima_girmeyen_oran": 0.04354,
+    "ham_mesaja_gore_fark": 2702,
+    "fazla_sayilan_grup": 0,
+    "eksik_sayilan_grup": 2104,
+    "grup": 3356
+  },
+  "A1": {
+    "uyari_mesaj": 164,
+    "tekil_uyari": 164,
+    "kaynakta_tekil_anomali": 164,
+    "uyarisi_olmayan_anomali": 0,
+    "gecikme_s": {
+      "p50": 2.726,
+      "p95": 5.763,
+      "p99": 7.762,
+      "p100": 8.487
+    },
+    "gecikme_5s_ustu": 21,
+    "ilk_30s_sonrasi_gecikme_s": {
+      "p50": 2.107,
+      "p95": 5.532,
+      "p99": 6.737,
+      "p100": 7.762
+    },
+    "dakika_bazinda": {
+      "0": {
+        "n": 47,
+        "p50": 3.07,
+        "max": 8.49,
+        "5s_ustu": 9
+      },
+      "1": {
+        "n": 27,
+        "p50": 1.73,
+        "max": 6.74,
+        "5s_ustu": 1
+      },
+      "2": {
+        "n": 25,
+        "p50": 3.04,
+        "max": 5.76,
+        "5s_ustu": 3
+      },
+      "3": {
+        "n": 33,
+        "p50": 2.21,
+        "max": 5.15,
+        "5s_ustu": 3
+      },
+      "4": {
+        "n": 32,
+        "p50": 2.04,
+        "max": 6.73,
+        "5s_ustu": 5
+      }
+    }
+  },
+  "A2": {
+    "esik_s": 15,
+    "gercek_sessizlik": 1,
+    "gercek_sessizlik_60s_ustu": 1,
+    "tespit": 1,
+    "dogru_tespit": 1,
+    "yanlis_alarm": 0,
+    "kacan": 0,
+    "kacan_ornek": [],
+    "tespit_gecikmesi_s_son_olcumden": {
+      "p50": 16.99,
+      "max": 16.99
+    }
+  }
+}

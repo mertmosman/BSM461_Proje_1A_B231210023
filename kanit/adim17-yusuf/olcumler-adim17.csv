@@ -1,0 +1,11 @@
+tarih,adim,bilesen,olcum,deger,birim,tekrar,yontem,not
+2026-12-10T19:43:37,8,Z10,temizleme_karantina_sensor_id_yok,1189,satır,1,"toplu_is.py; 3.000.000 satır; Spark local[*], Docker 8.0 GB, 12 çekirdek",
+2026-12-10T19:43:37,8,Z10,temizleme_tekrar_atilan,5943,satır,1,"toplu_is.py; 3.000.000 satır; Spark local[*], Docker 8.0 GB, 12 çekirdek",
+2026-12-10T19:43:37,8,Z10,temizleme_bolge_duzeltilen,1206,satır,1,"toplu_is.py; 3.000.000 satır; Spark local[*], Docker 8.0 GB, 12 çekirdek",
+2026-12-10T19:43:37,8,Z10,temizleme_olcum_degeri_eksik_tutulan,3542,satır,1,"toplu_is.py; 3.000.000 satır; Spark local[*], Docker 8.0 GB, 12 çekirdek",
+2026-12-10T19:43:37,8,Z10,temizleme_temiz,2992868,satır,1,"toplu_is.py; 3.000.000 satır; Spark local[*], Docker 8.0 GB, 12 çekirdek",
+2026-12-10T19:44:08,9,Z6,servis_P1_sensor_karti_p99,0.316,ms,3,"servis_olcum.py; araclar→mongo (Docker ağı), pymongo 4.10, MongoDB 7.0 tek düğüm; 2000 rastgele sorgu/tur, 200 ısınma; istemci tarafı süre","tur p99=0.291;0.331;0.325; p50 ort=0.226 ms; plan IDHACK, taranan belge 1"
+2026-12-10T19:44:10,9,Z6,servis_P2_sensor_48saat_id_araligi_p99,0.388,ms,3,"servis_olcum.py; araclar→mongo (Docker ağı), pymongo 4.10, MongoDB 7.0 tek düğüm; 2000 rastgele sorgu/tur, 200 ısınma; istemci tarafı süre","tur p99=0.370;0.393;0.400; p50 ort=0.295 ms; plan FETCH ← IXSCAN, taranan belge 2"
+2026-12-10T19:44:15,9,Z6,servis_P2_sensor_48saat_alan_filtresi_p99,1.156,ms,3,"servis_olcum.py; araclar→mongo (Docker ağı), pymongo 4.10, MongoDB 7.0 tek düğüm; 2000 rastgele sorgu/tur, 200 ısınma; istemci tarafı süre","tur p99=1.130;1.346;0.992; p50 ort=0.802 ms; plan COLLSCAN, taranan belge 3000"
+2026-12-10T19:44:17,9,Z6,servis_P3_riskli_20_sensor_p99,0.425,ms,3,"servis_olcum.py; araclar→mongo (Docker ağı), pymongo 4.10, MongoDB 7.0 tek düğüm; 2000 rastgele sorgu/tur, 200 ısınma; istemci tarafı süre","tur p99=0.454;0.416;0.404; p50 ort=0.294 ms; plan LIMIT ← FETCH ← IXSCAN, taranan belge 20"
+2026-12-10T19:44:18,9,Z6,servis_P4_bolge_profili_p99,0.338,ms,3,"servis_olcum.py; araclar→mongo (Docker ağı), pymongo 4.10, MongoDB 7.0 tek düğüm; 2000 rastgele sorgu/tur, 200 ısınma; istemci tarafı süre","tur p99=0.355;0.332;0.328; p50 ort=0.231 ms; plan IDHACK, taranan belge 1"

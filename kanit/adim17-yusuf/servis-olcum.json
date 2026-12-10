@@ -1,0 +1,147 @@
+{
+  "P1_sensor_karti": {
+    "turlar": [
+      {
+        "p50": 0.221,
+        "p95": 0.266,
+        "p99": 0.291,
+        "max": 0.696
+      },
+      {
+        "p50": 0.233,
+        "p95": 0.293,
+        "p99": 0.331,
+        "max": 0.476
+      },
+      {
+        "p50": 0.223,
+        "p95": 0.278,
+        "p99": 0.325,
+        "max": 0.357
+      }
+    ],
+    "p99_ort_ms": 0.316,
+    "explain": {
+      "plan": "IDHACK",
+      "taranan_belge": 1,
+      "taranan_dizin_anahtari": 1,
+      "donen": 1
+    }
+  },
+  "P2_sensor_48saat_id_araligi": {
+    "turlar": [
+      {
+        "p50": 0.274,
+        "p95": 0.332,
+        "p99": 0.37,
+        "max": 0.463
+      },
+      {
+        "p50": 0.308,
+        "p95": 0.364,
+        "p99": 0.393,
+        "max": 1.426
+      },
+      {
+        "p50": 0.304,
+        "p95": 0.357,
+        "p99": 0.4,
+        "max": 0.491
+      }
+    ],
+    "p99_ort_ms": 0.388,
+    "explain": {
+      "plan": "FETCH ← IXSCAN",
+      "taranan_belge": 2,
+      "taranan_dizin_anahtari": 2,
+      "donen": 2
+    }
+  },
+  "P2_sensor_48saat_alan_filtresi": {
+    "turlar": [
+      {
+        "p50": 0.811,
+        "p95": 1.012,
+        "p99": 1.13,
+        "max": 1.75
+      },
+      {
+        "p50": 0.809,
+        "p95": 1.02,
+        "p99": 1.346,
+        "max": 1.623
+      },
+      {
+        "p50": 0.786,
+        "p95": 0.896,
+        "p99": 0.992,
+        "max": 1.164
+      }
+    ],
+    "p99_ort_ms": 1.156,
+    "explain": {
+      "plan": "COLLSCAN",
+      "taranan_belge": 3000,
+      "taranan_dizin_anahtari": 0,
+      "donen": 2
+    }
+  },
+  "P3_riskli_20_sensor": {
+    "turlar": [
+      {
+        "p50": 0.307,
+        "p95": 0.401,
+        "p99": 0.454,
+        "max": 0.645
+      },
+      {
+        "p50": 0.289,
+        "p95": 0.351,
+        "p99": 0.416,
+        "max": 0.537
+      },
+      {
+        "p50": 0.286,
+        "p95": 0.355,
+        "p99": 0.404,
+        "max": 0.47
+      }
+    ],
+    "p99_ort_ms": 0.425,
+    "explain": {
+      "plan": "LIMIT ← FETCH ← IXSCAN",
+      "taranan_belge": 20,
+      "taranan_dizin_anahtari": 20,
+      "donen": 20
+    }
+  },
+  "P4_bolge_profili": {
+    "turlar": [
+      {
+        "p50": 0.234,
+        "p95": 0.302,
+        "p99": 0.355,
+        "max": 0.856
+      },
+      {
+        "p50": 0.228,
+        "p95": 0.287,
+        "p99": 0.332,
+        "max": 0.457
+      },
+      {
+        "p50": 0.23,
+        "p95": 0.285,
+        "p99": 0.328,
+        "max": 0.404
+      }
+    ],
+    "p99_ort_ms": 0.338,
+    "explain": {
+      "plan": "IDHACK",
+      "taranan_belge": 1,
+      "taranan_dizin_anahtari": 1,
+      "donen": 1
+    }
+  }
+}

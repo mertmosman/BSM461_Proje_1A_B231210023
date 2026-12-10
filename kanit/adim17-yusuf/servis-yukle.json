@@ -1,0 +1,45 @@
+{
+  "girdi_satir": {
+    "saatlik": 67200,
+    "sensor": 200,
+    "bolge_saat": 168
+  },
+  "koleksiyonlar": {
+    "sensorler": {
+      "belge": 200,
+      "ort_belge_bayt": 957,
+      "veri_bayt": 191594,
+      "dizinler": [
+        "_id_",
+        "saglik.kayip_orani_-1",
+        "saglik.anomali_orani_-1"
+      ]
+    },
+    "saatlik": {
+      "belge": 3000,
+      "ort_belge_bayt": 2395,
+      "veri_bayt": 7187000,
+      "dizinler": [
+        "_id_"
+      ]
+    },
+    "bolge_profil": {
+      "belge": 7,
+      "ort_belge_bayt": 1923,
+      "veri_bayt": 13467,
+      "dizinler": [
+        "_id_"
+      ]
+    },
+    "uyarilar": {
+      "belge": 0,
+      "ort_belge_bayt": 0,
+      "veri_bayt": 0,
+      "dizinler": [
+        "_id_",
+        "olay_zamani_-1",
+        "sensor_id_1_olay_zamani_-1"
+      ]
+    }
+  }
+}
