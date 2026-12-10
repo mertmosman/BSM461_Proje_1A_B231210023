@@ -60,9 +60,9 @@ docker compose exec araclar python araclar/senaryo.py --grup B231210023 --sablon
 # 3. Geçmiş veri → s3://ham/iot/tarih=…/ (14 gün, 3 milyon olay; bizde 48 s)
 docker compose exec araclar python araclar/uretici.py --grup B231210023 --sablon iot --toplu 3000000 --gun 14
 
-# 4. Toplu hat: ham → temizleme → join → Delta (bizde ~48–53 s). Çıktıdaki "temizleme:" satırı (2026-12-04):
+# 4. Toplu hat: ham → temizleme → join → Delta (bizde ~47–53 s). Çıktıdaki "temizleme:" satırı (2026-12-04):
 #    "ham": 3000000, "karantina_sensor_id_yok": 1201, "tekrar_atilan": 5909, "temiz": 2992890
-#    (uretici.py son 14 günü çalıştırıldığı UTC gününden geriye ürettiği için farklı bir takvim gününde sayılar birkaç düzine satır oynar; ör. 2026-12-10'da 1166 / 5949 / 2992885)
+#    (uretici.py son 14 günü çalıştırıldığı UTC gününden geriye ürettiği için farklı bir takvim gününde sayılar birkaç düzine satır oynar; ör. 2026-12-10'da 1189 / 5943 / 2992868, kanit/adim17-yusuf/toplu-temizleme.json)
 docker compose exec spark spark-submit is/toplu_is.py
 
 # 5. Akış hattı: 300 s üretim + akış işi + Kafka ile karşılaştırma (en az 5,5 dk)
@@ -75,7 +75,7 @@ bash ../analiz/akis_deney.sh kart 300
 
 > **Uyarı:** Betikler `kanit/` altına yazar; yeniden çalıştırmak teslim edilen kanıt dosyalarının (ve elle eklenmiş `# Not:` satırlarının) üzerine yazar, `olcumler.csv` ile `pano/izlem.jsonl`'e satır ekler. Denetim için **ayrı bir klonda** çalıştırın. Aynı etiketle bir deneyi ikinci kez çalıştırmak eski checkpoint'i ve Delta tablosunu kullanır; temiz başlangıç için `docker compose … down -v`.
 >
-> **Adım 17 sıfırdan çalıştırma doğrulaması (2026-12-10):** Yusuf Erkan tarafından ayrı bir bilgisayarda (Windows 11, Ryzen 5 7500F 12 mantıksal çekirdek, 15,7 GB RAM; Docker Desktop 29.10.1 / WSL 2, 8,15 GB bellek; Python 3.15.2, matplotlib 3.11.2, pandas 3.1.2) boş bir klonda uygulandı: ortam + Spark doğrulaması geçti, 3 M toplu üretim 35 s, `toplu_is.py` 48,2 s, MongoDB servis sorguları p99 0,30–0,40 ms, `akis_deney.sh kart 300` 59.155 / 59.155 tekil olay (30 dk watermark kayıp 0, 157 / 157 uyarı) ve ana makine çizim betikleri hatasız çalıştı. Not: Windows'ta yalnızca MinGit kuruluysa `analiz/*.sh` için tam Git Bash gerekir.
+> **Adım 17 sıfırdan çalıştırma doğrulaması (2026-12-10, `kanit/adim17-yusuf/`):** Yusuf Erkan tarafından ayrı bir bilgisayarda (Windows 11, Ryzen 5 7500F 12 mantıksal çekirdek, 15,7 GB RAM; Docker Desktop 29.10.1 / WSL 2, konteyner içi 8,0 GB bellek; Python 3.15.2, matplotlib 3.11.2, pandas 3.1.2) boş bir klonda uygulandı: ortam + Spark doğrulaması geçti (129 s), 3 M toplu üretim 37 s, `toplu_is.py` 47 s (temizleme + Delta yazımı 29,1 s), MongoDB dizinli servis sorguları p99 0,316–0,425 ms, `akis_deney.sh kart 300` 59.024 / 59.024 tekil olay (30 dk watermark kayıp 0, 2 dk watermark kayıp %4,35, A1 164 / 164 uyarı, A2 1 / 1 doğru tespit) ve ana makine çizim betikleri hatasız çalıştı. Not: Windows'ta yalnızca MinGit kuruluysa `analiz/*.sh` için tam Git Bash gerekir.
 
 Komutlar **Git Bash**'te, **`kit/` klasöründe** çalıştırılır. Ana makinede çalışan çizim betikleri `../analiz/…` yoluyla çağrılır.
 
