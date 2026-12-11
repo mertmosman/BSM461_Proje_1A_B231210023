@@ -74,6 +74,10 @@ Raporda geçen **her sayının** kaynağı bu klasördür. Raporda olup burada o
 | `kirilma-deneyi-gozetmen-akis-{1,2,3}.log` | Gözetmenin başlattığı üç akış işi: `SORGU DUSTU`, `AKIS HATA ILE CIKIYOR (cikis kodu 3)`, son iş `AKIS BITTI` | 14 |
 | `kirilma-deneyi-gozetmen-{uretici.log,kontrol.json,kontrol.log,ilerleme.json,uyarilar.csv}` | İkinci deneyin üreticisi, Kafka'yla karşılaştırması (0 kayıp, 0 çift, 166/166 uyarı) ve uyarı gecikmeleri | 14 |
 
+## adim17-yusuf/ — ikinci makinede sıfırdan çalıştırma (Adım 17)
+
+Yusuf Erkan'ın 2026-12-10'da ayrı bir bilgisayarda, ayrı bir klonda README adımlarıyla ürettiği çıktılar (makine, komutlar ve dosya → sayı eşlemesi `adim17-yusuf/README.md`'de). Raporun asıl ölçümleri değildir; yalnızca rapor Bölüm 12'deki ve kök README'deki Adım 17 notunun kaynağıdır. Toplu temizleme sayıları farklı takvim gününde üretilen veriden geldiği için ana ölçümlerden birkaç düzine satır farklıdır (1.189 / 5.943 / 2.992.868); ölçümler `olcumler.csv`'ye değil `adim17-yusuf/olcumler-adim17.csv`'ye yazıldı.
+
 ## olcumler.csv sütunları
 
 | Sütun | Anlamı | Örnek |

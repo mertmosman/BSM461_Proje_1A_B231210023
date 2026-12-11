@@ -119,7 +119,7 @@ Kit dizüstünde çalışsın diye her şey tek kopya, tek düğüm (`kanit/suru
 
 ### 5.1 Dosya biçimi (Z2)
 
-`kit/is/bicim_olcum.py`, 3.000.000 satır (14 gün). Sorgu: `titresim > 1.0` olanları `sensor_id`'ye göre say (6 sütundan 2'si okunur); 1 ısınma + 3 ölçüm, JSON açık şemayla (`kanit/bicim-olcum.json`).
+`kit/is/bicim_olcum.py`, 3.000.000 satır (14 gün). Sorgu: `titresim > 1.0` olanları `sensor_id`'ye göre say (6 sütundan 2'si okunur); 1 ısınma + 3 ölçüm, JSON açık şemayla (`kanit/bicim-olcum.json`). Bütün süreler aynı makinede ölçüldü (Ek A).
 
 **Tablo 5.1 — JSON ve Parquet kodekleri: boyut ve sorgu süresi**
 
@@ -130,10 +130,11 @@ Kit dizüstünde çalışsın diye her şey tek kopya, tek düğüm (`kanit/suru
 | Parquet zstd | **36,6 MB** | **11,77** | 4,1 s | 0,32 · 0,33 · 0,31 s | **0,32 s** |
 | Parquet gzip | 36,5 MB | 11,81 | 5,0 s | 0,49 · 0,29 · 0,30 s | 0,36 s |
 
-¹ İlk yazılan kodek, tek ölçüm; yazma sürelerini karara dayanak yapmıyoruz.
+¹ İlk yazılan kodek, tek ölçüm; yazma sürelerini karara dayanak yapmıyoruz. En iyi / ortanca sorgu süresi: JSON 1,07 / 1,10 s · snappy 0,32 / 0,34 · zstd 0,31 / 0,32 · gzip 0,29 / 0,30 s.
 
 - **Parquet ~11,8 kat küçük, aynı sorgu ~3,8 kat hızlı** (1,21 → 0,32 s): yalnız 2 sütun okunur, sayılar ikili saklanır. Asıl işte de `ReadSchema` 11 sütundan 2'sini okuyor ve filtreler Parquet okuyucusuna iniyor (7.3).
 - **Kodek: zstd.** gzip ile aynı boyut (fark %0,3), snappy'den %13 küçük: 30 günde 1×'te ~0,95 GB, 100×'te ~95 GB. Okuma farkları (ortalama 0,32–0,36 s) ölçümlerin kendi dağılımından (0,29–0,49 s) küçük; karar boyuta dayanıyor.
+- **Başabaş:** zstd'ye dönüştürmek (JSON'u okuyup yazmak) 4,1 s sürdü (tek ölçüm); her sorgu 0,89 s kazandırıyor (1,21 → 0,32 s) → dönüşüm ~5 sorguda kendini öder. Veri bir kez yazılıp günde defalarca okunduğu için dönüştürmeye değer.
 
 ### 5.2 Nesne deposu ve dosya düzeni (Z4)
 
@@ -147,7 +148,7 @@ Kit dizüstünde çalışsın diye her şey tek kopya, tek düğüm (`kanit/suru
 
 Toplu çıktı `iot_olcum` ile T1 ve T2 sonuçları Delta tabloları (`tarih` bölümlü, zstd).
 
-**Zaman yolculuğu bir hatayı buldurdu.** Tablonun üç sürümü toplu işin gerçek çalıştırmalarından (Ek C, Tablo C.12): v0 2.992.873 satır (hatalı tekrar anahtarı), v1 düzeltme 2.992.890, v2 aynı işin yeniden çalıştırılması 2.992.890. `versionAsOf` ile: `v1 EXCEPT ALL v0` = **17 satır**, ters yönde 0. 17'sinin de aynı sensörden, aynı milisaniyede, **farklı değerli** bir ikizi var: tekrar değil, gerçek ölçüm (6.2). v1 ↔ v2 fark 0: toplu iş **idempotent**. Tablo biçimi olmasaydı v0 kalmazdı; hatayı ancak ham veriden yeniden hesaplayarak bulurduk.
+**Zaman yolculuğu bir hatayı buldurdu.** Tablonun üç sürümü toplu işin gerçek çalıştırmalarından (`DESCRIBE HISTORY`, `kit/is/delta_gecmis.py`; çıktı Ek C.14, Tablo C.12): v0 2.992.873 satır (hatalı tekrar anahtarı), v1 düzeltme 2.992.890, v2 aynı işin yeniden çalıştırılması 2.992.890. `versionAsOf` ile: `v1 EXCEPT ALL v0` = **17 satır**, ters yönde 0. 17'sinin de aynı sensörden, aynı milisaniyede, **farklı değerli** bir ikizi var: tekrar değil, gerçek ölçüm (6.2). v1 ↔ v2 fark 0: toplu iş **idempotent**. Tablo biçimi olmasaydı v0 kalmazdı; hatayı ancak ham veriden yeniden hesaplayarak bulurduk.
 
 **Atomik yazma deneyi** (`kit/is/atomik_deney.py`, `analiz/kes.sh`; yöntem Ek C.14). 3.000.000 satırı `overwrite` ile yeniden yazan işe, dosyalar yazılmaya başladıktan 1,5 s sonra SIGINT (Ctrl+C) gönderdik:
 
@@ -208,11 +209,13 @@ Olayların kimlik alanı yok. İlk anahtarımız (`sensor_id`, `olay_zamani`) 5.
 - **Kafka: RF = 3, `min.insync.replicas = 2`, `acks=all`.** Kayıp ≤ %0,1; RF=1'de tek disk o bölümün bütün olaylarını götürür. 3 kopya + 2 ISR ile bir düğüm kaybı yazmayı durdurmaz.
 - **Delta kopya eklemez:** dayanıklılığını nesne deposundan alır; S3'te 3 kopya ya da erasure coding. Ham veri yeniden üretilemez.
 - **MongoDB: 3 üyeli replika kümesi, `w:"majority"`.** Servis verisi Delta'dan yeniden üretilebilir; buradaki kopya **erişilebilirlik** için (tek düğüm çökünce pano kapanır).
+- **Kopya yedek değildir.** Çoğaltma yanlış bir silmeyi (`drop()`, hatalı `overwrite`) de bütün kopyalara taşır. Geri dönüş yolları: Delta'da zaman yolculuğu, ama yalnızca `VACUUM` saklama süresi kadar (5.3); servis verisi Delta'dan yeniden üretilir. Ham verinin (S3) ayrı bir yedeği yok; geri yükleme denenmedi.
 
 ### 6.4 Tutarlılık: C mi A mı? PACELC
 
 - **Yazma yolu (sensör → Kafka): PC/EC.** Yeterli kopya yoksa yazma reddedilir; sensör tarafında bu geç veri olarak döner ve 30 dk watermark onu bekler. C'nin bedeli kayıp değil gecikme; bölünme yokken de her yazma kopya onayı bekler.
 - **Okuma yolu (pano): PA/EL.** Pano ikincilden okur (`secondaryPreferred`), bölünmede eski veriyle çalışmaya devam eder; servis verisi günde bir yenilendiği için kopya gecikmesi fark edilmez. MongoDB yazması `w:"majority"` (PC/EC). Uyarı ekranı (P5) ise birincilden okumalı: 5 s sınırı kopya gecikmesine bırakılamaz. *(Kit tek düğüm: tasarım kararı, ölçülmedi.)*
+- **ACID ↔ BASE.** Delta tablo düzeyinde ACID: commit atomik, okuyucu yarım yazmayı görmez (5.3). MongoDB'de çok belgeli işlem kullanmıyoruz; tek belge yazması atomik, ikincilden okuma nihai tutarlı (BASE tarafı).
 
 ---
 
@@ -249,7 +252,7 @@ Planda **6 shuffle `Exchange`** ve **2 `BroadcastExchange`** var (her birinin ne
 
 Kaynak: `kanit/perf-join.log`, `olcumler.csv`; shuffle baytları Spark UI REST API'sinden (`kanit/spark-ui-asamalar-{smj,broadcast}-sorgu.json`).
 
-- **Sonuç:** süre ~%20 kısaldı, shuffle ~36 kat azaldı. Süre farkının küçük kalması, tek makinede shuffle'ın ağdan gitmemesinden; kümede fark büyür. Tekrarların aralıkları kısmen çakışıyor (1,87–2,47 ↔ 1,46–1,93); asıl kanıt shuffle baytı.
+- **Sonuç:** süre ~%20 kısaldı, shuffle ~36 kat azaldı. Süre farkının küçük kalması, tek makinede shuffle'ın ağdan gitmemesinden; kümede fark büyür. Tekrarların aralıkları kısmen çakışıyor (1,87–2,47 ↔ 1,46–1,93): ortancayla fark 1,99 → 1,75 s (~%12), en iyi değerle 1,87 → 1,46 s (~%22). Asıl kanıt shuffle baytı.
 - **Neden doğru:** katalog olay sayısıyla değil sensör sayısıyla büyür; 100×'te bile birkaç bin satır. 10 MB'ı aşarsa Spark kendiliğinden SMJ'ye döner: bozulmaz, yavaşlar.
 
 ### 7.5 Spark UI — işin ağırlığı nerede?
@@ -376,7 +379,7 @@ Kim soruyor: bakım ekibinin panosu ve uyarı ekranı; analist soruları Delta t
 | P4 | Bir bölgenin 24 saatlik sıcaklık profili (T1) | pano yenilemesi | `_id = bolge` |
 | P5 | Son 15 dakikanın anomali uyarıları (A1) | saniyede bir | dizin `olay_zamani`, `(sensor_id, olay_zamani)` |
 
-**Seçim: MongoDB.** Bütün desenler anahtarla tek belge ya da kısa aralık okuyor; join, serbest metin ya da çok satırlı işlem yok → ilişkisel depoya gerek yok. Depoya giden veri ölçüm hızıyla değil *sensör × gün* ile büyüyor → Cassandra'nın yazma avantajı kullanılmaz. Veri gölünden doğrudan okumak sınırda: aynı P2 sorusu S3'teki Parquet'ten DuckDB ile **p99 37,5 ms** (0,47 MB'lık tek dosyada bile sınırın dörtte üçü); MongoDB'de 0,58 ms.
+**Seçim: MongoDB.** Bütün desenler anahtarla tek belge ya da kısa aralık okuyor; join, serbest metin ya da çok satırlı işlem yok. Bu desenleri ilişkisel bir depo da (ör. PostgreSQL, `(sensor_id, tarih)` birincil anahtarıyla) karşılardı; MongoDB'yi seçtiren zorunluluk değil uygunluk: kitte hazır ve gün kovası ile gömülü günlük özet belge modeline doğrudan oturuyor. Depoya giden veri ölçüm hızıyla değil *sensör × gün* ile büyüyor → Cassandra'nın yazma avantajı kullanılmaz. Veri gölünden doğrudan okumak sınırda: aynı P2 sorusu S3'teki Parquet'ten DuckDB ile **p99 37,5 ms** (0,47 MB'lık tek dosyada bile sınırın dörtte üçü); MongoDB'de 0,58 ms.
 
 **Tablo 9.2 — MongoDB veri modeli** (`analiz/servis_yukle.py`, `kanit/servis-yukle.json`)
 
@@ -588,6 +591,8 @@ Yazılımların sürümleri: `kanit/surumler.txt` (Bölüm 3.1).
 ### Ek A — Ortam kanıtı
 
 `kit/` içinde `dogrula.py` ve `dogrula_spark.py` çıktısı (2026-12-02; metin hâli `kanit/ortam.txt`): çekirdek kit ve Spark tarafının bütün denetimleri geçti (Kafka yaz/oku, S3 kovaları, DuckDB s3://, Spark → S3 Parquet, Delta 4 sürüm + zaman yolculuğu, Spark → Kafka). Elasticsearch kullanılmadığı için kapalı; MongoDB doğrulama anında kapalıydı, sonra `--profile servis` ile açıldı (Bölüm 9.1).
+
+**Ölçüm makinesi** (bütün süreler): AMD Ryzen 5 7640HS, 12 mantıksal çekirdek, 16 GB RAM, NVMe SSD; Windows 11, Docker Desktop / WSL 2, Docker'a 12 çekirdek ve ~8 GB bellek (`kanit/surumler.txt`: 7.959.949.312 B). Adım 17'deki ikinci makine Bölüm 12'de.
 
 ![Şekil A.1 — Ortam doğrulama çıktısı](../kanit/ortam.png)
 
@@ -852,7 +857,14 @@ Neden `tarih`: (1) bütün sorgular gün aralığıyla filtreliyor, Spark ve Duc
 
 #### Ek C.14 Delta: sürümler, zaman yolculuğu ve atomik yazma deneyinin yöntemi (5.3)
 
-**Sürümler — ikinci yazma bir düzeltme.** Tablonun üç sürümü toplu işin gerçek çalıştırmalarından geliyor (`kit/is/delta_gecmis.py`, `kanit/delta-gecmis.json` / `.log`):
+**Sürümler — ikinci yazma bir düzeltme.** Tablonun üç sürümü toplu işin gerçek çalıştırmalarından geliyor (`kit/is/delta_gecmis.py`, `kanit/delta-gecmis.json` / `.log`). `DESCRIBE HISTORY` çıktısı (`kanit/delta-gecmis.log`, ilk 4 satır; uzun sütunları Spark'ın kendisi kırpıyor):
+
+```
+|version|          timestamp|operation|                          operationParameters|                                            operationMetrics|
+|      2|2026-12-04 12:39:34|    WRITE|{mode -> Overwrite, partitionBy -> ["tarih"]}|{numFiles -> 112, numOutputRows -> 2992890, numOutputByte...|
+|      1|2026-12-04 12:31:41|    WRITE|{mode -> Overwrite, partitionBy -> ["tarih"]}|{numFiles -> 112, numOutputRows -> 2992890, numOutputByte...|
+|      0|2026-12-04 12:30:26|    WRITE|{mode -> Overwrite, partitionBy -> ["tarih"]}|{numFiles -> 112, numOutputRows -> 2992873, numOutputByte...|
+```
 
 **Tablo C.12 — `iot_olcum` Delta sürümleri**
 
@@ -966,9 +978,11 @@ Olayların kimlik alanı yok. İlk tercihimiz **(`sensor_id`, `olay_zamani`)** a
 **Üretici ayarları (`acks=all` + idempotent).**
 
 - *Ne sağlar:* `acks=all`, bir mesajın lider ve bütün eşzamanlı kopyalara yazılmadan "tamam" sayılmamasını sağlar. Lider düğüm çökse de onaylanmış mesaj kaybolmaz; kartın kayıp ≤ %0,1 sınırı için gerekli. İdempotent üretici, ağ hatasında yeniden denenen mesajın Kafka'ya iki kez yazılmasını ve bölüm içi sıranın bozulmasını önler.
-- *Bedeli:* her yazma kopyaların onayını bekler; gecikme artar, verim düşer. Kitte RF = 1 olduğu için bu bedel burada görünmez, `acks=all` ile `acks=1` aynı işi yapar. Farkı ölçmedik.
+- *Bedeli:* her yazma kopyaların onayını bekler; gecikme artar, verim düşer. Kitte RF = 1 olduğu için bu bedel burada görünmez: tek kopya varken `acks=all` ile `acks=1` ikisi de yalnızca lideri bekler (`acks=0` ise onay hiç beklemediği için tek broker'da da farklıdır). Farkı ölçmedik.
 - *Neyi sağlamaz (ölçüldü):* idempotent üretici açıkken bile her çalıştırmada Kafka'da 105–132 tekrar mesaj vardı (`kart` 117, `gec03` 113, `yeniden` 105, `hafif` 118, `durumsuz` 114, `pano` 132, `kirilma` 124, `kirilma2` 118). Üreticinin kendi sayacı her çalıştırmada Kafka'daki **tekil** olay sayısına eşit (ör. `kart`: `uretici-kart.log` 58.983 = `akis-kontrol-kart.json` `tekil_olay` 58.983); yani tekrarlar aynı olayın ayrı ayrı iki kez gönderilmesi. Idempotentlik ise yalnızca *aynı gönderimin yeniden denenmesini* yakalar. Bu yüzden tüketici tarafında tekrar ayıklama ayrıca gerekiyor (8.3).
 - *Bu senaryo için:* doğru. Kayıp sınırı sıkı (%0,1) ve 57 KB/s'lik yükte onay beklemenin bedeli önemsiz.
+
+**Ofset nerede tutuluyor (tüketici grubu).** Spark'ın Kafka kaynağı tüketici grubuna ofset commit etmez; okuduğu ofsetler checkpoint'te durur ve yeniden başlatmada oradan devam eder (8.5). Okuma paralelliği bölüm sayısıyla sınırlı: 6 bölüm → en çok 6 okuma görevi. `uyari_tuketici.py` her çalıştırmada yeni bir `group.id` ile konuyu baştan okur (`auto.offset.reset=earliest`, otomatik commit kapalı); tekrar okuma `_id = uyari_id` upsert'i sayesinde zararsız. Üretimde sabit bir `group.id` ile "işle → sonra commit" sırası kullanılmalı (en az bir kez + upsert); baştan okumak ancak 168 saatlik saklama içinde mümkün.
 
 - **Pencere türü:** Sayımda 1 dakikalık sabit pencere: pano dakikalık sağlığı gösterir, sensör başına beklenen ~60 ölçüm. Kayan pencere aynı olayı birden çok pencerede saydığı için durum hacmini büyütür; oturum penceresi "sessizlik" sorusuna uyar, ama boşluk eşiği anlamına gelir ve geç olayla oturum yeniden açılır. Bunun yerine A2'yi doğrudan "son görülme" ile çözdük.
 - **Neden `update` kipi:** Watermark 30 dk iken `append`, pencereyi ancak 30 dk sonra yazar. `update` ise her 10 s'de değişen pencerelerin **güncel** toplamını yazar. Geç gelen olay da 30 dk içinde gelirse kendi penceresini günceller. Hedef tabloda `MERGE (pencere, sensör)` → aynı yığın iki kez işlense de aynı sonuç (idempotent). Pano saniyeler içinde bir sayı görür, sayı 30 dk boyunca düzeltilebilir.
@@ -1009,7 +1023,7 @@ Yanlış alarmları inceledik (`akis-ilerleme-*.json` → `A2_olaylar`). Hepsi a
 
 Hiçbiri birleştirme (join), serbest metin araması ya da çok satırlı işlem gerektirmiyor. Hepsi **anahtarla tek belge ya da kısa aralık** okuyor ve hep aynı şekilde soruluyor. Yazma tarafı toplu iş (günde bir) ve akış işi (uyarılar).
 
-- **Gömme ↔ referans.** Günlük özet sensör belgesine gömülü: hep sensörle birlikte okunuyor ve **sınırlı** (saklama 30 gün → dizi en çok 30 eleman). Saatlik veri ise gömülmedi, ayrı koleksiyonda: sensör belgesine gömülseydi 30 gün × 24 saat = 720 elemanlı bir dizi olurdu ve her saat güncellenen belge sürekli büyürdü. Gün kovası bunun ortası: belge sayısı ölçüm sayısıyla değil gün sayısıyla artar (3 milyon ölçüm → 3.000 belge).
+- **Gömme ↔ referans.** Günlük özet sensör belgesine gömülü: hep sensörle birlikte okunuyor ve **sınırlı** (saklama 30 gün → dizi en çok 30 eleman). Saatlik veri ise gömülmedi, ayrı koleksiyonda: sensör belgesine gömülseydi 30 gün × 24 saat = 720 elemanlı bir dizi olurdu ve her saat güncellenen belge sürekli büyürdü. Gün kovası bunun ortası: belge sayısı ölçüm sayısıyla değil gün sayısıyla artar (3 milyon ölçüm → 3.000 belge). Uyarılar ise referansla bağlı: `uyarilar` belgesi yalnızca `sensor_id` (ve olaydan gelen `bolge`) taşır; sensör kartı gerekirse ayrı bir `_id` okumasıyla gelir. Sensör belgesine gömülmedi çünkü uyarı sayısı sınırsız: dizi her uyarıda büyüyüp belge yeniden yazılır ve sonunda MongoDB'nin 16 MiB belge sınırına dayanır.
 - **Anahtar tasarımı.** `_id = "sensor_id|tarih"` sözlük sırasında önce sensöre, sonra tarihe göre dizilir. "Bir sensörün şu tarih aralığı" sorusu ek dizin gerektirmeden `_id` üzerinde **aralık taraması** oluyor (`FETCH ← IXSCAN`, taranan belge 2). Tarih biçimi `yyyy-mm-dd` olduğu için sözlük sırası takvim sırasıyla aynı.
 - **Çoğaltma:** Sensör kataloğunun alanları (model, bölge) iki yerde duruyor: `sensorler.csv` ve belge. Katalog değişirse toplu iş belgeyi yeniden yazar (günde bir tam yenileme).
 
@@ -1026,7 +1040,7 @@ Hiçbiri birleştirme (join), serbest metin araması ya da çok satırlı işlem
 | P4 bölge profili | 0,35 | 0,488 / 0,500 / 0,507 | **0,50** | `IDHACK` | 1 → 1 |
 | P5 son 15 dk uyarılar (Adım 11, 1.606 uyarı belgesi; ölçüm sırasında akış deneyi de çalışıyordu) | 0,46–0,77 | 7,354 / 5,908 / 4,671 | **5,98** | `FETCH ← IXSCAN` (`olay_zamani`) | 1.600 → 1.600 |
 
-Bu ölçekte P1–P4 sınırın ~70–100 katı, P5 ~8 katı altında; dizinsiz sorgu bile 1,6 ms (sınırın ~30 katı altında). Yani **küçük veride anahtar tasarımının farkı görünmüyor**. Bunu sınamak için `saatlik`'i 20 katına çıkardık (`analiz/servis_olcek.py`, `kanit/servis-olcek.json`). Gerçek belgeler sensör kimliğine ek konarak kopyalandı, ölçüm değeri uydurulmadı: 60.000 belge, 144 MB. Bu, **10 kat sensörün (2.000) 30 günlük saklama süresi** kadar belge demek:
+Bu ölçekte P1–P4 sınırın ~70–100 katı, P5 ~8 katı altında; dizinsiz sorgu bile 1,6 ms (sınırın ~30 katı altında). Yani **küçük veride anahtar tasarımının farkı görünmüyor**. Bunu sınamak için `saatlik`'i 20 katına çıkardık (`analiz/servis_olcek.py`, `kanit/servis-olcek.json`). Gerçek belgeler sensör kimliğine ek konarak kopyalandı, ölçüm değeri uydurulmadı: 60.000 belge, 144 MB. Bu, **10 kat sensörün (2.000) 30 günlük saklama süresi** kadar belge demek. Sonuç: Ek C.4, Tablo C.3.
 
 **Shard anahtarı — seçseydik:**
 

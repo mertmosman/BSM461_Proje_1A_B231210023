@@ -5,7 +5,7 @@
 <title>BSM461 Proje Sunumu — B231210023</title>
 <!-- Adım 18 — sunum kaynağı. PDF: bash analiz/sunum_pdf.sh <şube>  → rapor/pdf/BSM461_Proje_<şube>_B231210023_sunum.pdf
      Bütün sayılar rapor/RAPOR.md'den (oradaki kanıt dosyalarına dayanır); burada yeni sayı yok.
-     Doldurulacak: Sorular slaytındaki GitHub kullanıcı adı. {{SUBE}} betik tarafından doldurulur. -->
+     {{SUBE}} betik tarafından doldurulur. -->
 <style>
   @page { size: 1280px 720px; margin: 0; }
   * { box-sizing: border-box; }
@@ -43,6 +43,8 @@
   .kaynak { font-size: 16px; color: #6b7a89; margin-top: 6px; }
   .sik li { font-size: 20px; margin-bottom: 6px; } .sik .kutu { font-size: 19px; margin-top: 10px; }
   .sik-tablo td, .sik-tablo th { padding: 5px 9px; }
+  .teknik { font-size: 18px; font-weight: 600; color: #2a6db0; margin: -2px 0 6px 0; font-family: "Segoe UI", sans-serif; }
+  .teknik code { font-size: 0.92em; }
   .ust { display: block; font-size: 16px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #2a6db0; margin-bottom: 2px; }
   /* omurga şeması */
   .sema text { font-family: "Segoe UI", sans-serif; }
@@ -52,7 +54,8 @@
 
 <!-- 1 · 0–2 dk · OMURGA ŞEMASI (yönerge: sunum bununla başlar) -->
 <section class="slide" style="padding-top:30px">
-  <h1 style="font-size:32px">Omurga şeması: 200 sensör, iki yol, tek Kafka düğümü</h1>
+  <h1 style="font-size:32px">Sistemimiz: 200 sensörün verisi iki yoldan işleniyor</h1>
+  <p class="teknik">Teknik: Kafka 4.0 → Spark 3.5 Structured Streaming → Delta Lake + MongoDB · toplu: S3 (SeaweedFS) JSON → Spark → Delta</p>
   <h2 style="font-size:19px; margin-bottom:8px">BSM461 · Grup B231210023 · Şube {{SUBE}} · Şablon 3 (IoT) · Muhammed Osman Mert · Yusuf Erkan · Recep Demirel</h2>
   <svg class="sema" width="1160" height="520" viewBox="0 0 1160 520" xmlns="http://www.w3.org/2000/svg">
     <defs>
@@ -67,8 +70,8 @@
       .no { font-size:14px; font-weight:700; fill:#2a6db0; }
       .et { font-size:15px; font-weight:700; fill:#6b7a89; letter-spacing:1px; }
     </style>
-    <text class="et" x="0" y="16">AKIŞ YOLU — uyarı ≤ 5 s</text>
-    <text class="et" x="110" y="372">TOPLU YOL — günlük</text>
+    <text class="et" x="0" y="16">ANLIK YOL — anomali olursa en geç 5 s'de uyarı</text>
+    <text class="et" x="110" y="372">GÜNLÜK TOPLU YOL — 14 günlük geçmişin analizi</text>
 
     <!-- akış kutuları: x 0..1160, genişlik 178, aralık 18 -->
     <rect class="k" x="0"   y="28" width="170" height="150"/>
@@ -125,8 +128,8 @@
 
     <!-- garanti şeridi -->
     <rect x="196" y="236" width="964" height="98" fill="#ffffff" stroke="#d5dde5" rx="6"/>
-    <text class="ic" x="214" y="274" style="font-size:16.5px"><tspan font-weight="700">Garanti:</tspan> sayım <tspan font-weight="700">tam bir kez</tspan> (checkpoint + MERGE) · uyarı <tspan font-weight="700">en az bir kez</tspan> + Mongo _id ile tekil</text>
-    <text class="ic" x="214" y="306" style="font-size:16.5px"><tspan font-weight="700">Kit:</tspan> tek Kafka düğümü, RF=1, tek kopya → <tspan font-weight="700">üretimde:</tspan> 3 broker, RF=3, min.insync.replicas=2</text>
+    <text class="ic" x="214" y="274" style="font-size:16.5px"><tspan font-weight="700">Garanti:</tspan> her ölçüm sayıma <tspan font-weight="700">tam bir kez</tspan> girer · uyarı <tspan font-weight="700">en az bir kez</tspan> gider, tekrarı MongoDB eler</text>
+    <text class="ic" x="214" y="306" style="font-size:16.5px"><tspan font-weight="700">Bizim ortam:</tspan> tek Kafka sunucusu, verinin tek kopyası → <tspan font-weight="700">gerçek sistemde:</tspan> 3 sunucu, 3 kopya</text>
 
     <!-- toplu kutular -->
     <path class="ok" d="M85,178 L85,384"/><text class="no" x="92" y="300">⑥ --toplu</text>
@@ -153,9 +156,10 @@
 
 <!-- 2 · 1–2 dk · VERİ AKIŞI: bir ölçümün yolculuğu -->
 <section class="slide" style="padding-top:30px">
-  <h1 style="font-size:32px"><span class="ust">Veri akışı</span>Bir ölçüm Kafka'dan sonra dört sorguya ayrılır</h1>
-  <h2 style="font-size:19px; margin-bottom:6px">Akış: her olay saniyeler içinde · Toplu: günde bir, 14 günlük geçmiş üzerinde</h2>
-  <svg class="sema" width="1160" height="540" viewBox="0 0 1160 540" xmlns="http://www.w3.org/2000/svg">
+  <h1 style="font-size:32px"><span class="ust">Bir ölçümün yolculuğu</span>Her ölçüm hem anında hem gün sonunda işleniyor</h1>
+  <p class="teknik">Teknik: 6 bölümlü Kafka konusu → 4 Structured Streaming sorgusu (ayrı checkpoint) · toplu: temizle → join → Delta</p>
+  <h2 style="font-size:19px; margin-bottom:6px">Üstte: ölçüm Kafka'dan okunur, saniyeler içinde 4 ayrı hesaba girer · Altta: 14 günlük ham veri günde bir temizlenip analiz edilir</h2>
+  <svg class="sema" width="1100" height="512" viewBox="0 0 1160 540" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <marker id="ok2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2a3f55"/></marker>
     </defs>
@@ -171,7 +175,7 @@
       .o2 { stroke:#2a3f55; stroke-width:2; fill:none; marker-end:url(#ok2); }
       .e2 { font-size:15px; font-weight:700; fill:#6b7a89; letter-spacing:1px; }
     </style>
-    <text class="e2" x="0" y="14">AKIŞ YOLU</text>
+    <text class="e2" x="0" y="14">ANLIK YOL</text>
 
     <!-- ölçüm -->
     <rect class="k2" x="0" y="26" width="150" height="128" rx="8"/>
@@ -194,50 +198,50 @@
     <!-- spark kabı -->
     <rect class="k2" x="370" y="26" width="300" height="300" rx="8"/>
     <text class="b2" x="380" y="50">Spark · akis_is.py</text>
-    <text class="s2" x="380" y="68">aynı akışı okuyan 4 sorgu</text>
+    <text class="s2" x="380" y="68">aynı veriyi okuyan 4 hesap</text>
     <path class="o2" d="M340,90 L368,90"/>
 
     <rect class="q2" x="384" y="80"  width="272" height="50" rx="6"/>
-    <text class="i2" x="394" y="100"><tspan font-weight="700">uyari (A1)</tspan> · titresim &gt; 1,0</text>
-    <text class="s2" x="394" y="119">durumsuz · her 1 s</text>
+    <text class="i2" x="394" y="100"><tspan font-weight="700">Anomali uyarısı (A1)</tspan> · titreşim &gt; 1,0</text>
+    <text class="s2" x="394" y="119">her saniye kontrol, beklemesiz</text>
 
     <rect class="q2" x="384" y="140" width="272" height="50" rx="6"/>
-    <text class="i2" x="394" y="160"><tspan font-weight="700">susan (A2)</tspan> · 15 s'den uzun sessizlik</text>
+    <text class="i2" x="394" y="160"><tspan font-weight="700">Susan sensör (A2)</tspan> · 15 s veri yok</text>
     <text class="s2" x="394" y="179">sensör başına son görülme · her 2 s</text>
 
     <rect class="q2" x="384" y="200" width="272" height="50" rx="6"/>
-    <text class="i2" x="394" y="220"><tspan font-weight="700">sayim_30dk</tspan> · 1 dk pencere × sensör</text>
-    <text class="s2" x="394" y="239">watermark 30 dk + tekrar ayıklama · 10 s</text>
+    <text class="i2" x="394" y="220"><tspan font-weight="700">Dakikalık sayım</tspan> · 30 dk bekler</text>
+    <text class="s2" x="394" y="239">geç veriyi bekler, tekrarı atar · 10 s'de bir</text>
 
     <rect class="q2" x="384" y="260" width="272" height="50" rx="6"/>
-    <text class="i2" x="394" y="280"><tspan font-weight="700">sayim_2dk</tspan> · aynısı, watermark 2 dk</text>
-    <text class="s2" x="394" y="299">yalnızca karşılaştırma için</text>
+    <text class="i2" x="394" y="280"><tspan font-weight="700">Aynı sayım</tspan> · yalnızca 2 dk bekler</text>
+    <text class="s2" x="394" y="299">yalnızca deneyde karşılaştırma için</text>
 
     <!-- checkpoint -->
     <rect x="370" y="336" width="300" height="44" rx="6" fill="#ffffff" stroke="#9fb0c0" stroke-dasharray="5 4"/>
-    <text class="s2" x="380" y="354">checkpoint (S3): ofset önce, sonuç sonra yazılır</text>
-    <text class="s2" x="380" y="372">→ yeniden başlayınca kaldığı yerden · gözetmen</text>
+    <text class="s2" x="380" y="354">checkpoint: nerede kalındığı S3'e yazılır</text>
+    <text class="s2" x="380" y="372">→ iş çökerse kaldığı yerden devam eder</text>
 
     <!-- hedefler -->
     <rect class="k2" x="700" y="80" width="170" height="50" rx="6"/>
-    <text class="i2" x="710" y="100" font-weight="700">Kafka uyarilar-&lt;e&gt;</text>
+    <text class="i2" x="710" y="100" font-weight="700">Kafka: uyarı konusu</text>
     <text class="s2" x="710" y="119">en az bir kez</text>
     <path class="o2" d="M656,105 L698,105"/>
 
     <rect class="m2" x="900" y="80" width="260" height="50" rx="6"/>
     <text class="i2" x="910" y="100"><tspan font-weight="700">uyari_tuketici</tspan> → MongoDB</text>
-    <text class="s2" x="910" y="119">iot.uyarilar · _id = uyari_id (tekrar ayıklanır)</text>
+    <text class="s2" x="910" y="119">aynı uyarı iki kez gelirse tek kayıt kalır</text>
     <path class="o2" d="M870,105 L898,105"/>
 
     <rect class="d2" x="700" y="140" width="170" height="50" rx="6"/>
-    <text class="i2" x="710" y="160" font-weight="700">Delta susan</text>
-    <text class="s2" x="710" y="179">append · txnVersion</text>
+    <text class="i2" x="710" y="160" font-weight="700">Delta: susanlar</text>
+    <text class="s2" x="710" y="179">aynı tur iki kez yazılmaz</text>
     <path class="o2" d="M656,165 L698,165"/>
 
     <rect class="d2" x="700" y="200" width="170" height="110" rx="6"/>
     <text class="i2" x="710" y="220" font-weight="700">Delta sayım</text>
     <text class="i2" x="710" y="240">tabloları</text>
-    <text class="s2" x="710" y="262">MERGE (pencere, sensör)</text>
+    <text class="s2" x="710" y="262">MERGE: varsa günceller</text>
     <text class="s2" x="710" y="280">→ tam bir kez</text>
     <path class="o2" d="M656,225 L698,225"/>
     <path class="o2" d="M656,285 L698,285"/>
@@ -245,44 +249,44 @@
     <!-- pano -->
     <rect class="k2" x="900" y="170" width="260" height="140" rx="8"/>
     <text class="b2" x="910" y="194">Pano</text>
-    <text class="i2" x="910" y="216">pano_topla.py: her 5 s</text>
-    <text class="s2" x="910" y="236">MongoDB + Delta susan (DuckDB)</text>
-    <text class="i2" x="910" y="258">→ veri.json → pano_ciz.py</text>
-    <text class="s2" x="910" y="278">→ index.html, 5 s'de bir yenilenir</text>
+    <text class="i2" x="910" y="216">5 s'de bir veri toplanır</text>
+    <text class="s2" x="910" y="236">MongoDB'den ve Delta'dan</text>
+    <text class="i2" x="910" y="258">→ grafikler çizilir</text>
+    <text class="s2" x="910" y="278">→ tarayıcıda sayfa kendini yeniler</text>
     <text class="s2" x="910" y="298">uyarı ölçümden ~1 s sonra Mongo'da (p50)</text>
     <path class="o2" d="M1030,130 L1030,168"/>
     <path class="o2" d="M870,165 L885,165 L885,200 L898,200"/>
 
     <!-- toplu yol -->
-    <text class="e2" x="0" y="420">TOPLU YOL — toplu_is.py</text>
+    <text class="e2" x="0" y="420">GÜNLÜK TOPLU YOL — Spark toplu işi</text>
     <rect class="t2" x="0"   y="432" width="150" height="70" rx="6"/>
-    <text class="i2" x="10" y="454" font-weight="700">S3 ham JSON</text>
+    <text class="i2" x="10" y="454" font-weight="700">Ham veri (S3)</text>
     <text class="s2" x="10" y="472">tarih=…/ · 14 gün</text>
     <text class="s2" x="10" y="490">3.000.000 satır</text>
 
     <rect class="t2" x="172" y="432" width="150" height="70" rx="6"/>
     <text class="i2" x="182" y="454" font-weight="700">Karantina</text>
-    <text class="s2" x="182" y="472">sensor_id yok</text>
+    <text class="s2" x="182" y="472">sensör kimliği yok</text>
     <text class="s2" x="182" y="490">−1.201 satır</text>
 
     <rect class="t2" x="344" y="432" width="150" height="70" rx="6"/>
-    <text class="i2" x="354" y="454" font-weight="700">Tekrar ayıklama</text>
-    <text class="s2" x="354" y="472">6 alanın tamamı</text>
+    <text class="i2" x="354" y="454" font-weight="700">Tekrarları atma</text>
+    <text class="s2" x="354" y="472">bire bir aynı satır</text>
     <text class="s2" x="354" y="490">−5.909 satır</text>
 
     <rect class="t2" x="516" y="432" width="150" height="70" rx="6"/>
-    <text class="i2" x="526" y="454" font-weight="700">Join</text>
-    <text class="s2" x="526" y="472">sensorler.csv (200)</text>
-    <text class="s2" x="526" y="490">broadcast</text>
+    <text class="i2" x="526" y="454" font-weight="700">Sensör bilgisi</text>
+    <text class="s2" x="526" y="472">model, bölge eklenir</text>
+    <text class="s2" x="526" y="490">sensorler.csv ile join</text>
 
     <rect class="d2" x="688" y="432" width="190" height="70" rx="6"/>
-    <text class="i2" x="698" y="454" font-weight="700">Delta iot_olcum</text>
+    <text class="i2" x="698" y="454" font-weight="700">Temiz tablo (Delta)</text>
     <text class="s2" x="698" y="472">2.992.890 satır, tarih bölümlü</text>
-    <text class="s2" x="698" y="490">+ T1, T2 tabloları</text>
+    <text class="s2" x="698" y="490">+ iki analiz sonucu (T1, T2)</text>
 
     <rect class="m2" x="900" y="432" width="260" height="70" rx="6"/>
     <text class="i2" x="910" y="454" font-weight="700">MongoDB servis deposu</text>
-    <text class="s2" x="910" y="472">servis_hazirla → servis_yukle</text>
+    <text class="s2" x="910" y="472">pano hızlı okusun diye hazır özetler</text>
     <text class="s2" x="910" y="490">sensorler · saatlik · bolge_profil</text>
 
     <path class="o2" d="M150,467 L170,467"/>
@@ -297,37 +301,39 @@
 
 <!-- 2 · 2–5 dk · KARAR 1: WATERMARK -->
 <section class="slide">
-  <h1><span class="ust">Karar 1 · watermark</span>2 dk watermark sayımın %26'sını sessizce kaybetti → 30 dk</h1>
-  <h2>Kart: geç veri %5, en fazla 30 dk · kayıp sınırı ≤ %0,1 · uyarı ≤ 5 s</h2>
+  <h1><span class="ust">Karar 1 · geç gelen veri</span>Geç gelen veriyi ne kadar beklemeli? 2 dk yetmedi, 30 dk seçtik</h1>
+  <p class="teknik">Teknik: olay zamanına göre 1 dk pencere + <code>withWatermark</code> 30 dk (2 dk ile yan yana deney) · <code>update</code> kipi + Delta MERGE</p>
+  <h2>Senaryo kartı: verinin %5'i en fazla 30 dk geç gelir · sayımdan düşen veri en fazla %0,1 olabilir</h2>
   <div class="kutu" style="margin:0 0 16px 0; font-size:20px"><b>Watermark</b> = Spark'ın geç gelen olayı bekleme süresi. Bundan daha geç gelen olay <b>hata vermeden atılır</b>.</div>
   <div class="iki">
     <div style="flex:1.15">
-      <p style="margin:0 0 6px 0; font-size:19px; color:#4a5a6a">Deney: aynı akışı iki sorgu birlikte saydı, biri 30 dk, biri 2 dk bekledi (300 s)</p>
+      <p style="margin:0 0 6px 0; font-size:19px; color:#4a5a6a">Deney: aynı veriyi iki sayım yan yana saydı; biri 30 dk, biri 2 dk bekledi (5 dk boyunca)</p>
       <table>
-        <tr><th>Veri</th><th>Watermark</th><th class="s">Gönderilen</th><th class="s">Sayılan</th><th class="s">Kayıp</th></tr>
-        <tr class="vurgu"><td rowspan="2">kart<br><span style="color:#6b7a89">%5,11 geç</span></td><td><b>30 dk</b></td><td class="s" rowspan="2">58.983</td><td class="s">58.983</td><td class="s iyi">%0</td></tr>
+        <tr><th>Veri</th><th>Bekleme</th><th class="s">Gönderilen</th><th class="s">Sayılan</th><th class="s">Kayıp</th></tr>
+        <tr class="vurgu"><td rowspan="2">Kart verisi<br><span style="color:#6b7a89">%5,11 geç</span></td><td><b>30 dk</b></td><td class="s" rowspan="2">58.983</td><td class="s">58.983</td><td class="s iyi">%0</td></tr>
         <tr><td>2 dk</td><td class="s">56.367</td><td class="s kotu">%4,44</td></tr>
-        <tr class="vurgu"><td rowspan="2">zorlama<br><span style="color:#6b7a89">%30,07 geç</span></td><td><b>30 dk</b></td><td class="s" rowspan="2">59.016</td><td class="s">59.016</td><td class="s iyi">%0</td></tr>
+        <tr class="vurgu"><td rowspan="2">Zorlama testi<br><span style="color:#6b7a89">%30,07 geç</span></td><td><b>30 dk</b></td><td class="s" rowspan="2">59.016</td><td class="s">59.016</td><td class="s iyi">%0</td></tr>
         <tr><td>2 dk</td><td class="s">43.692</td><td class="s kotu">%25,97</td></tr>
       </table>
       <p class="kaynak">Kaynak: <code>kanit/akis-kontrol-{kart,gec03}.json</code> (Rapor 8.3)</p>
     </div>
     <div style="flex:0.85" class="sik">
       <ul>
-        <li><b>Karar 30 dk:</b> kartın en geç sınırı; ölçülen en geç olay <b>1.799,4 s</b> (&lt; 1.800 s).</li>
-        <li><b>Ama</b> 30 dk bekleyen sorgu uyarıyı 5 s'de veremez → <b>uyarı ayrı sorgu</b>, watermark yok; sayım 10 s'de bir güncellenir.</li>
-        <li><b>Bedel:</b> 30 dk'lık durum belleği; gerçek hızda ≈ 360.000 satır → RocksDB.</li>
+        <li><b>Neden 30 dk:</b> kart en fazla 30 dk gecikme diyor; ölçtüğümüz en geç olay <b>1.799,4 s</b>, 30 dk'nın hemen altında.</li>
+        <li><b>Ama</b> 30 dk bekleyen sayım uyarıyı 5 s'de veremez → <b>uyarıyı beklemeyen ayrı bir hesap</b> üretiyor; sayım 10 s'de bir güncelleniyor.</li>
+        <li><b>Bedeli:</b> 30 dk'lık veri bellekte tutulur; gerçek hızda ≈ 360.000 satır, bu yüzden diske taşabilen durum deposu (RocksDB).</li>
       </ul>
     </div>
   </div>
-  <div class="kutu kirmizi">2 dk watermark kayıp sınırını (%0,1) kart verisinde <b>44 kat</b>, zorlamada <b>260 kat</b> aştı — <b>hiçbir hata vermeden</b>.</div>
+  <div class="kutu kirmizi">2 dk beklemek izin verilen kaybı (%0,1) kart verisinde <b>44 kat</b>, zorlama testinde <b>260 kat</b> aştı — ve sistem <b>hiçbir hata vermedi</b>.</div>
   <div class="alt"><span>2–5 dk · Anlatan: Yusuf Erkan</span><span>Rapor 8.2–8.3</span><span>3</span></div>
 </section>
 
 <!-- 3 · 2–5 dk · KARAR 2: UYARI YOLU -->
 <section class="slide">
-  <h1><span class="ust">Karar 2 · uyarı yolu</span>Uyarıyı Delta'dan Kafka'ya aldık: ısınma sonrası p99 2,72 s</h1>
-  <h2>A1: titreşim &gt; 1,0 → en geç 5 s'de uyarı · gecikme = uyarının Kafka zamanı − ölçümün Kafka zamanı</h2>
+  <h1><span class="ust">Karar 2 · uyarıyı hızlandırmak</span>Uyarı 5 s'ye sığmıyordu; yolunu değiştirince 2,7 s'ye indi</h1>
+  <p class="teknik">Teknik: uyarı çıkışı Delta → Kafka; uyarı sorgusundan dropDuplicates kaldırıldı (durumsuz, 1 s tetikleyici)</p>
+  <h2>Kural (A1): titreşim 1,0'ı geçerse en geç 5 s'de uyarı · süre, ölçüm Kafka'ya girdiği andan sayılır</h2>
   <div class="iki">
     <div style="flex:1.05">
       <svg width="620" height="400" viewBox="0 0 620 400" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, sans-serif">
@@ -362,25 +368,25 @@
         <text x="527" y="191" font-size="15" text-anchor="middle" fill="#1d2733">7,14</text>
         <text x="573" y="279" font-size="16" font-weight="700" text-anchor="middle" fill="#12324f">2,72</text>
         <g font-size="15" fill="#1d2733" text-anchor="middle">
-          <text x="145" y="362">uyarı → Delta</text><text x="145" y="380" fill="#6b7a89">ilk sürüm</text>
-          <text x="280" y="362">→ Kafka</text><text x="280" y="380" fill="#6b7a89">4 sorgu</text>
-          <text x="415" y="362">→ Kafka</text><text x="415" y="380" fill="#6b7a89">sayım kapalı</text>
-          <text x="550" y="362" font-weight="700">→ Kafka</text><text x="550" y="380" fill="#6b7a89">durumsuz</text>
+          <text x="145" y="362">Delta'ya yaz</text><text x="145" y="380" fill="#6b7a89">ilk deneme</text>
+          <text x="280" y="362">Kafka'ya yaz</text><text x="280" y="380" fill="#6b7a89">4 hesap birlikte</text>
+          <text x="415" y="362">Kafka'ya yaz</text><text x="415" y="380" fill="#6b7a89">sayım kapalı</text>
+          <text x="550" y="362" font-weight="700">Kafka'ya yaz</text><text x="550" y="380" fill="#6b7a89">tekrar ayıklamasız</text>
         </g>
         <!-- açıklama -->
-        <rect x="250" y="22" width="14" height="14" fill="#9fb8d3"/><text x="270" y="34" font-size="15" fill="#1d2733">p99, tüm uyarılar</text>
-        <rect x="250" y="46" width="14" height="14" fill="#2a6db0"/><text x="270" y="58" font-size="15" fill="#1d2733">p99, ilk 30 s (Spark ısınması) hariç</text>
+        <rect x="250" y="22" width="14" height="14" fill="#9fb8d3"/><text x="270" y="34" font-size="15" fill="#1d2733">p99: uyarıların %99'u bu süreden kısa</text>
+        <rect x="250" y="46" width="14" height="14" fill="#2a6db0"/><text x="270" y="58" font-size="15" fill="#1d2733">aynısı, ilk 30 s (Spark ısınması) hariç</text>
       </svg>
       <p class="kaynak">Kaynak: <code>akis-kontrol-{kart,hafif,durumsuz}.json</code>, <code>akis-ilerleme-deneme-delta-uyari.json</code> (Rapor Tablo 8.4)</p>
     </div>
     <div style="flex:0.95" class="sik">
       <ul>
-        <li><b>Delta yavaş:</b> her yığında commit ~2 s → p99 <b>15,6 s</b>. Uyarı → <b>Kafka</b>.</li>
-        <li><b>İşlemci değil:</b> sayımı kapattık, p99 düşmedi (<b>5,06 → 5,83 s</b>).</li>
-        <li><b>Durum deposu:</b> tekrar ayıklamayı kaldırdık → yığın <b>2,1 → 0,62 s</b>, p99 <b>2,72 s</b> (en kötü 2,94).</li>
-        <li><b>Bedel:</b> Kafka'da tekrar olabilir → Mongo <code>_id = uyari_id</code> ayıklar.</li>
+        <li><b>Delta'ya yazmak yavaş:</b> her yazma ~2 s sürüyor, uyarıların %1'i <b>15,6 s</b>'yi aştı → uyarıyı <b>Kafka</b>'ya aldık.</li>
+        <li><b>Darboğaz işlemci değildi:</b> sayımı kapatınca süre düşmedi (<b>5,06 → 5,83 s</b>).</li>
+        <li><b>Darboğaz tekrar ayıklamaydı:</b> uyarı hesabından çıkarınca her tur <b>2,1 → 0,62 s</b>, p99 <b>2,72 s</b> (en kötü 2,94).</li>
+        <li><b>Bedeli:</b> aynı uyarı Kafka'ya iki kez gidebilir → MongoDB'de aynı kimlikle (<code>uyari_id</code>) tek kayda iner.</li>
       </ul>
-      <div class="kutu kirmizi">Kalan risk: işin ilk dakikası — 37 uyarı 5 s'yi aştı (en kötü 10,1 s), yalnız yeniden başlatmada.</div>
+      <div class="kutu kirmizi">Kalan risk: iş yeni başladığında ilk dakika yavaş — 37 uyarı 5 s'yi aştı (en kötü 10,1 s); yalnızca yeniden başlatmada olur.</div>
     </div>
   </div>
   <div class="alt"><span>2–5 dk · Anlatan: Yusuf Erkan</span><span>Rapor 8.4</span><span>4</span></div>
@@ -388,18 +394,19 @@
 
 <!-- 4 · 5–7 dk · CANLI GÖSTERİM -->
 <section class="slide">
-  <h1><span class="ust">Sistem çalışırken</span>Uyarı, ölçümden ~1 s sonra servis deposunda</h1>
-  <h2>Akış + uyarı tüketicisi + toplayıcı + çizici tek komutla başlar</h2>
+  <h1><span class="ust">Canlı gösterim</span>Anomali uyarısı ölçümden ~1 s sonra veritabanında</h1>
+  <p class="teknik">Teknik: <code>uyari_tuketici.py</code> Kafka → MongoDB <code>replace_one(upsert)</code> · <code>pano_topla.py</code> 5 s'de bir MongoDB + Delta okur</p>
+  <h2>Tek komut hepsini başlatır: sensör verisi, Spark akış işi, uyarıyı MongoDB'ye yazan program ve pano</h2>
   <div class="iki">
     <div style="flex:0.8">
       <p style="margin-top:0">Git Bash, <code>kit/</code> içinde (servis profili açık):</p>
       <p style="font-family:Consolas,monospace; font-size:20px; background:#eef2f6; padding:10px 14px; border-radius:6px">bash ../analiz/pano_deney.sh demo 300</p>
       <ul>
-        <li>Üretici 200 olay/s → Kafka → Spark</li>
+        <li>Saniyede 200 ölçüm → Kafka → Spark</li>
         <li>Uyarı → Kafka → MongoDB → pano</li>
         <li>Pano 5 s'de bir yenilenir: <code>kanit/pano/index.html</code></li>
       </ul>
-      <div class="kutu"><b>Ölçülen</b> (161 uyarı): uyarının MongoDB'ye varışı p50 <b>1,03 s</b>; ilk 30 s sonrasında p99 <b>3,89 s</b>, en çok 4,01 s — 5 s'nin altında.</div>
+      <div class="kutu"><b>Ölçülen</b> (161 uyarı): yarısı <b>1,03 s</b> içinde MongoDB'de; ilk 30 s sonrası %99'u <b>3,89 s</b> içinde (sınır 5 s).</div>
       <p class="kaynak">Kaynak: <code>kanit/pano/uyari-varis.csv</code> (Rapor 9.2). Canlı gösterim aksarsa: bu ekran görüntüsü ve <code>kanit/pano/anlik-*.png</code> (dakikada bir).</p>
     </div>
     <div style="flex:1.2">
@@ -412,15 +419,16 @@
 
 <!-- 5 · 7–9 dk · NEREDE KIRILIR (1) -->
 <section class="slide">
-  <h1><span class="ust">Nerede kırılır?</span>Kafka 106 s durdu, akış işi sessizce öldü</h1>
-  <h2><code>docker compose stop kafka</code> → 90 s sonra <code>start</code> · Kafka <b>106 s</b> yanıt vermedi (<code>analiz/kirilma.sh</code>)</h2>
+  <h1><span class="ust">Sistem nerede kırılır? · deney</span>Kafka'yı kapattık: veri kaybolmadı ama akış işi sessizce durdu</h1>
+  <p class="teknik">Teknik: <code>docker compose stop kafka</code> · 3 sorgu TimeoutException ile öldü, sürücü süreci hata vermeden bitti</p>
+  <h2>Akış çalışırken Kafka'yı durdurduk, 90 s sonra yeniden başlattık; Kafka toplam <b>106 s</b> yanıt vermedi</h2>
   <div class="buyuk">
-    <div><div class="n iyi">0</div><div class="t">üreticide kayıp: 59.045 gönderildi = 59.045 Kafka'da (mesajları bellekte tuttu)</div></div>
-    <div><div class="n">%71,3</div><div class="t">sayım eksik kaldı — Kafka döndükten sonra da</div></div>
+    <div><div class="n iyi">0</div><div class="t">kayıp veri: gönderilen 59.045 ölçümün hepsi Kafka'ya ulaştı (gönderici bekletti)</div></div>
+    <div><div class="n">%71,3</div><div class="t">sayım eksik kaldı — Kafka geri gelince de düzelmedi</div></div>
     <div><div class="n">99 / 149</div><div class="t">anomalinin uyarısı hiç çıkmadı</div></div>
-    <div><div class="n">0</div><div class="t">dışarıya hata: süreç ayakta, "AKIS BITTI" yazıp düzgün bitmiş gibi kapandı</div></div>
+    <div><div class="n">0</div><div class="t">hata mesajı: program ayakta kaldı, sonunda "AKIS BITTI" yazıp normal bitmiş gibi kapandı</div></div>
   </div>
-  <svg width="1160" height="244" viewBox="0 0 1160 244" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, sans-serif">
+  <svg width="1090" height="229" viewBox="0 0 1160 244" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, sans-serif">
     <!-- Kafka kapalı: 0–106 s -->
     <rect x="50" y="88" width="318" height="44" fill="#d9dee4"/>
     <text x="209" y="115" font-size="15" text-anchor="middle" fill="#4a5a6a">Kafka kapalı</text>
@@ -440,32 +448,33 @@
 
       <line x1="368" y1="60" x2="368" y2="132" stroke="#2a3f55" stroke-width="2"/>
       <text x="374" y="72" font-weight="700">106 s · Kafka döndü</text>
-      <text x="374" y="90" font-size="14" fill="#4a5a6a">sorgular dönmedi</text>
+      <text x="374" y="90" font-size="14" fill="#4a5a6a">ama sorgular geri gelmedi</text>
 
       <line x1="1079" y1="40" x2="1079" y2="158" stroke="#1f6f43" stroke-width="3"/>
       <text x="1073" y="30" font-weight="700" text-anchor="end" fill="#1f6f43">343 s · elle yeniden başlatma</text>
-      <text x="1073" y="50" font-size="14" text-anchor="end" fill="#1f6f43">aynı checkpoint → 0 kayıp, 0 çift</text>
+      <text x="1073" y="50" font-size="14" text-anchor="end" fill="#1f6f43">kaldığı yerden → 0 kayıp, 0 çift sayım</text>
     </g>
     <!-- olaylar: altta -->
     <g font-size="16" fill="#1d2733">
       <line x1="224" y1="158" x2="224" y2="196" stroke="#a3262a" stroke-width="2"/>
       <line x1="263" y1="158" x2="263" y2="196" stroke="#a3262a" stroke-width="2"/>
       <text x="224" y="214" font-weight="700" fill="#a3262a">58–71 s · üç sorgu öldü</text>
-      <text x="224" y="230" font-size="14" fill="#4a5a6a">TimeoutException · süreç ayakta, hata yok</text>
+      <text x="224" y="230" font-size="14" fill="#4a5a6a">zaman aşımı · program ayakta, hata yok</text>
 
       <line x1="938" y1="158" x2="938" y2="196" stroke="#a3262a" stroke-width="2" stroke-dasharray="4 3"/>
       <text x="932" y="214" font-weight="700" text-anchor="end" fill="#a3262a">296 s · "AKIS BITTI"</text>
       <text x="932" y="230" font-size="14" text-anchor="end" fill="#4a5a6a">düzgün bitmiş gibi kapandı</text>
     </g>
   </svg>
-  <div class="kutu" style="margin-top:2px">Kafka 106 s kapalıydı, uyarılar 285 s gelmedi: gecikmenin çoğu kesintiden değil, <b>fark edilmemekten</b>.</div>
+  <div class="kutu" style="margin-top:2px">Kafka 106 s kapalıydı ama uyarılar 285 s gelmedi: gecikmenin çoğu arızadan değil, arızanın <b>fark edilmemesinden</b>.</div>
   <div class="alt"><span>7–9 dk · Anlatan: Muhammed Osman Mert</span><span>Rapor 11.1, Tablo 11.2 · <code>kanit/kirilma-deneyi-zaman.txt</code></span><span>6</span></div>
 </section>
 
 <!-- 6 · 7–9 dk · NEREDE KIRILIR (2): DÜZELTME -->
 <section class="slide">
-  <h1><span class="ust">Nerede kırılır? · düzeltme</span>Gözetmenle en geç uyarı 350 s → 112 s, elle müdahale yok</h1>
-  <h2><code>akis_is.py</code> ölü sorguda <b>3 koduyla çıkar</b> · <code>gozetmen.sh</code> aynı checkpoint ile yeniden başlatır</h2>
+  <h1><span class="ust">Sistem nerede kırılır? · çözüm</span>Gözetmen işi yeniden başlatıyor: en geç uyarı 350 s → 112 s</h1>
+  <p class="teknik">Teknik: <code>akis_is.py</code> ölü sorgu görünce çıkış kodu 3 · <code>gozetmen.sh</code> aynı checkpoint ile yeniden <code>spark-submit</code> (kalınan ofsetten)</p>
+  <h2>Akış işi <b>hata koduyla kapanır</b>, <code>gozetmen.sh</code> onu kaldığı yerden yeniden başlatır</h2>
   <div class="iki" style="gap:30px">
     <div style="flex:1.05">
       <img class="sekil" src="../kanit/kirilma-deneyi.png" alt="Kırılma deneyi: uyarı gecikmesi" style="max-height:440px">
@@ -478,8 +487,8 @@
         <tr><td>Susan sensör tespiti</td><td class="s">171 s</td><td class="s iyi">17,8 s</td></tr>
         <tr><td>Elle müdahale</td><td class="s">gerekti</td><td class="s iyi">yok</td></tr>
       </table>
-      <p style="font-size:20px; margin:14px 0 0 0">İki deneyde de sayımda 0 kayıp, 0 çift.</p>
-      <div class="kutu">112 s ≈ kesinti süresi (106 s): tek broker'la bundan iyisi olmaz. Daha iyisi <b>3 broker, RF=3</b> — kitte ölçülemez.</div>
+      <p style="font-size:20px; margin:14px 0 0 0">İki deneyde de sayımda 0 kayıp, 0 çift sayım.</p>
+      <div class="kutu">112 s ≈ Kafka'nın kapalı kaldığı süre (106 s): tek Kafka sunucusuyla bundan iyisi olmaz. Daha iyisi <b>3 sunucu, 3 kopya</b> — bizim ortamda denenemez.</div>
     </div>
   </div>
   <div class="alt"><span>7–9 dk · Anlatan: Muhammed Osman Mert</span><span>Rapor 11.1, Tablo 11.3</span><span>7</span></div>
@@ -487,8 +496,9 @@
 
 <!-- 7 · 9–10 dk · BİR BULGU -->
 <section class="slide">
-  <h1><span class="ust">Bulgu</span>Anomali bütün TX-200'lerde değil, ardışık 10 sensörde: 7,9 kat</h1>
-  <h2>T2: sensör başına veri kaybı ve anomali sıklığı (3 milyon olay, 14 gün; sensorler.csv ile join)</h2>
+  <h1><span class="ust">Veriden bir bulgu</span>Anomaliler bir modelde değil, ardışık 10 sensörde: 7,9 kat fazla</h1>
+  <p class="teknik">Teknik: Spark toplu sorgusu T2 — sensör × gün sayımı, kayıp = günlük medyana göre eksik; <code>sensorler.csv</code> broadcast join</p>
+  <h2>Analiz (T2): her sensörün veri kaybı ve anomali oranı · 3 milyon ölçüm, 14 gün, sensör bilgileriyle birleştirildi</h2>
   <div class="iki">
     <div style="flex:1.15">
       <img class="sekil" src="../kanit/grafik-t2-sensor-saglik.png" alt="T2 sensör sağlığı" style="max-height:500px">
@@ -496,9 +506,9 @@
     </div>
     <div style="flex:0.85">
       <ul>
-        <li><b>sensor-018 … sensor-027:</b> anomali oranı %2,39 — diğer 190 sensörün (%0,30) <b>7,9 katı</b>.</li>
-        <li>Model ortalamasına bakılsa: "TX-200 arızalı" (%1,14 ↔ diğerleri ~%0,3). Ama <b>diğer 15 TX-200 normal</b> (%0,31).</li>
-        <li>Sorun bir <b>üretim partisinde</b>, modelde değil — sensör düzeyinde bakmanın değeri.</li>
+        <li><b>sensor-018 … sensor-027:</b> anomali oranı %2,39; diğer 190 sensörde %0,30 → <b>7,9 kat</b>.</li>
+        <li>Modele göre bakınca "TX-200 modeli arızalı" sanılır (%1,14 ↔ diğerleri ~%0,3). Ama <b>diğer 15 TX-200 normal</b> (%0,31).</li>
+        <li>Sorun bir <b>üretim partisinde</b>, modelde değil — bunu ancak sensör sensör bakınca görebildik.</li>
       </ul>
     </div>
   </div>
@@ -515,7 +525,7 @@
 
 <!-- YEDEK 1 · TESLİM GARANTİSİ -->
 <section class="slide">
-  <h1>Yedek — Teslim garantisi: yeniden başlatma deneyi</h1>
+  <h1>Yedek — Akış işi çöküp yeniden başlarsa veri kaybolur mu, iki kez sayılır mı?</h1>
   <h2>Akış işi 120. s'de Ctrl+C, 45 s kapalı, aynı checkpoint ile yeniden başlatıldı (<code>analiz/akis_yeniden.sh</code>)</h2>
   <table>
     <tr><th>Çıktı</th><th class="s">Gerçek</th><th class="s">Akışın sonucu</th><th class="s">Kayıp</th><th class="s">Çift</th><th>Garanti</th></tr>
@@ -534,7 +544,7 @@
 
 <!-- YEDEK 2 · ÖLÇEK -->
 <section class="slide">
-  <h1>Yedek — Ölçek ve eşik kararı (H1 eşik tablosu)</h1>
+  <h1>Yedek — Bu veri tek bilgisayara sığar mı? Ölçek hesabı</h1>
   <h2>200 olay/s · tepe ×2 · 30 gün · 142,6 B/olay (ölçüldü) · JSON/Parquet = 11,77 (ölçüldü)</h2>
   <table>
     <tr><th></th><th class="s">Tepe hız</th><th class="s">30 gün JSON</th><th class="s">30 gün Parquet</th><th>Karar</th><th>İlk tıkanan</th></tr>
@@ -551,7 +561,7 @@
 
 <!-- YEDEK 3 · DİĞER KIRILMA NOKTALARI -->
 <section class="slide">
-  <h1>Yedek — Diğer kırılma noktaları</h1>
+  <h1>Yedek — Sistemin kırılabileceği diğer noktalar</h1>
   <h2>Rapor Tablo 11.1: ölçülen, yaşanan ve yalnızca kodda görülen</h2>
   <table style="font-size:19px">
     <tr><th>Nokta</th><th>Durum</th><th>Ne gördük</th><th>Önlem</th></tr>
@@ -567,7 +577,7 @@
 
 <!-- YEDEK 4 · DİĞER ÖLÇÜMLÜ KARARLAR -->
 <section class="slide">
-  <h1>Yedek — Diğer ölçümlü kararlar</h1>
+  <h1>Yedek — Ölçerek verdiğimiz diğer kararlar</h1>
   <h2>Her karar bir ölçümle; kaynaklar <code>kanit/olcumler.csv</code></h2>
   <table>
     <tr><th>Karar</th><th>Ölçüm</th><th>Rapor</th></tr>
