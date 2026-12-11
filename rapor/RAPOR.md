@@ -567,9 +567,9 @@ Mimari kararlar (bileşen seçimi, watermark süresi, uyarı yolunun Kafka'ya al
 
 | Üye | Birincil sorumluluk | Yaptığı işler | Onay |
 |---|---|---|---|
-| Muhammed Osman Mert — B241210350 | Mimari ve dayanıklılık (Bölüm 3, 5, 11; Z0, Z2, Z4, Z7, Z11) | Kit kurulumu; omurga şeması ve garanti tablosu; Parquet/zstd ve Delta (sürümler, zaman yolculuğu, atomik yazma deneyi); Kafka kırılma deneyi ve gözetmen. Sunum: omurga, veri akışı, kırılma | `[imza]` |
+| Muhammed Osman Mert — B241210350 | Mimari ve dayanıklılık (Bölüm 3, 5, 11; Z0, Z2, Z4, Z7, Z11) | Kit kurulumu; omurga şeması ve garanti tablosu; Parquet/zstd ve Delta (sürümler, zaman yolculuğu, atomik yazma deneyi); Kafka kırılma deneyi ve gözetmen. Sunum: omurga, veri akışı, kırılma | Onaylandı — Muhammed Osman Mert (11.12.2026) |
 | Yusuf Erkan — G221210083 | Akış hattı (Bölüm 4, 6, 8; Z1, Z3, Z8) | Veri keşfi ve ölçek hesabı; bölüm anahtarı, sıcak nokta, tekrar ayıklama anahtarı, PACELC; Kafka konu tasarımı, watermark deneyi, uyarı yolunun Kafka'ya alınması, yeniden başlatma, susan sensör; Adım 17 sıfırdan çalıştırma doğrulaması. Sunum: iki karar | Onaylandı — Yusuf Erkan (10.12.2026) |
-| Recep Demirel — B231210023 | Toplu hat, servis ve bulgular (Bölüm 7, 9, 10; Z5, Z6, Z9, Z10) | Toplu iş (temizleme, karantina, join kararı, `explain`, Spark UI); MongoDB servis deposu ve ölçümü; pano; KVKK, kirli veri, grafikler ve bulgular. Sunum: canlı pano, bulgu | `[imza]` |
+| Recep Demirel — B231210023 | Toplu hat, servis ve bulgular (Bölüm 7, 9, 10; Z5, Z6, Z9, Z10) | Toplu iş (temizleme, karantina, join kararı, `explain`, Spark UI); MongoDB servis deposu ve ölçümü; pano; KVKK, kirli veri, grafikler ve bulgular. Sunum: canlı pano, bulgu | Onaylandı — Recep Demirel (11.12.2026) |
 
 Ortak: rapor ve README'nin okunması, sunum provası, teslim kontrolü (Adım 17–18). YZ kullanımı Bölüm 12'de.
 

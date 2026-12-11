@@ -14,7 +14,7 @@
 | Teslim commit'i | `teslim` etiketi; kimliği rapor kapağında |
 | Senaryo kartı | [`kanit/senaryo.txt`](kanit/senaryo.txt) |
 
-##  Ne kuruldu ?
+## Ne kuruldu?
 
 200 sensörün sıcaklık, nem ve titreşim ölçümlerini gerçek zamanlı izleyen, anomalileri ve susan sensörleri yakalayan, geçmişe dönük sensör sağlığı analizi yapan bir telemetri hattı:
 
@@ -211,6 +211,6 @@ Kapsayıcılar `kit/` klasörünü `/kit` olarak görür; bu yüzden Spark işle
 | `kit/docker-compose.yml` | `araclar` ve `spark` servislerine `../analiz:/analiz` ve `../kanit:/kanit` bağlantıları eklendi | Analiz betikleri kapsayıcıda (Kafka ve S3'e erişerek) çalışsın, ölçümleri doğrudan `kanit/olcumler.csv`'ye yazsın; bilgisayara Kafka/S3/Mongo istemcisi kurmak gerekmesin (yalnızca çizim betikleri ana makinede çalışır, bkz. Gereksinimler). |
 | `kit/is/toplu_is.py` | Kitin iskeleti bizim toplu hattımızla değiştirildi; orijinali değişmeden `kit/is/toplu_is_iskelet.py` olarak duruyor | Toplu hat (Adım 8, Bölüm 7) bu dosyada; `kit/is/` altındaki diğer `.py` dosyaları bizim eklediğimiz işler. `kit/araclar/` (üretici, senaryo, doğrulama) kitteki hâliyle, değiştirilmedi. |
 
-## Yapay zekâ kullanımı.
+## Yapay zekâ kullanımı
 
 Rapordaki "Yapay Zekâ Kullanım Beyanı" bölümüne bakın ([`rapor/RAPOR.md`](rapor/RAPOR.md) → Bölüm 12).
