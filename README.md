@@ -14,7 +14,7 @@
 | Teslim commit'i | `teslim` etiketi; kimliği rapor kapağında |
 | Senaryo kartı | [`kanit/senaryo.txt`](kanit/senaryo.txt) |
 
-## Ne kuruldu?
+##  Ne kuruldu ?
 
 200 sensörün sıcaklık, nem ve titreşim ölçümlerini gerçek zamanlı izleyen, anomalileri ve susan sensörleri yakalayan, geçmişe dönük sensör sağlığı analizi yapan bir telemetri hattı:
 
